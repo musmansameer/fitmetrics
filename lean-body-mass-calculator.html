@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean Body Mass Calculator — Boer Formula &amp; Body Fat Method | FitMetrics</title>
+<meta name="description" content="Free lean body mass calculator using the Boer formula, or your measured body fat percentage for a sharper result. US and metric units.">
+<link rel="canonical" href="https://fitmetrics.example/lean-body-mass-calculator">
+<meta property="og:title" content="Lean Body Mass Calculator">
+<meta property="og:description" content="Find your lean body mass — everything you weigh that isn't fat — two ways.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/lean-body-mass-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Lean Body Mass Calculator","url":"https://fitmetrics.example/lean-body-mass-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Lean body mass calculator using the Boer formula or a measured body fat percentage."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is lean body mass?","acceptedAnswer":{"@type":"Answer","text":"Lean body mass is everything you weigh except fat: muscle, bone, organs, skin, and body water. It is the metabolically active tissue that drives your resting calorie burn, which is why it matters for both fitness and nutrition planning."}},
+{"@type":"Question","name":"How is lean body mass calculated?","acceptedAnswer":{"@type":"Answer","text":"Two common ways: prediction equations like the Boer formula, which estimate from height, weight, and sex, or subtraction from a measured body fat percentage — lean mass equals total weight times one minus body fat fraction. The second is more accurate if the body fat measurement is good."}},
+{"@type":"Question","name":"What is a good lean body mass percentage?","acceptedAnswer":{"@type":"Answer","text":"Lean mass is simply the inverse of body fat, so typical healthy figures are roughly 76 to 86 percent of body weight for men and 69 to 79 percent for women, with athletes higher."}},
+{"@type":"Question","name":"Why does lean body mass matter for dieting?","acceptedAnswer":{"@type":"Answer","text":"Lean mass drives your metabolism and is the tissue you want to keep while cutting. Tracking it separately from total weight shows whether a diet is burning fat or costing muscle, and it feeds more precise formulas like Katch-McArdle for calorie needs."}},
+{"@type":"Question","name":"Can I increase lean body mass?","acceptedAnswer":{"@type":"Answer","text":"Yes — through resistance training with adequate protein, typically 0.7 to 1 gram per pound of body weight, and enough calories. Muscle is the main component of lean mass you can meaningfully change."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html" aria-current="page">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Lean Body Mass Calculator</h1>
+    <p class="sub">Everything you weigh that isn't fat — muscle, bone, organs, and water. Estimated by formula, or precisely from your body fat percentage if you know it.</p>
+    <p class="reviewed">Boer formula + body-fat method <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Weight (lb)</label>
+            <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="170">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="173">
+          </div>
+          <div class="field">
+            <label for="wkg">Weight (kg)</label>
+            <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="77">
+          </div>
+        </div>
+        <div class="field">
+          <label for="bf">Body fat % <span style="font-weight:400;color:var(--muted)">(optional — sharper result)</span></label>
+          <input id="bf" type="number" inputmode="decimal" min="3" max="60" placeholder="e.g. 20">
+          <p class="hint">Don't know it? <a href="body-fat-calculator.html">Measure it with a tape</a> in two minutes.</p>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your lean body mass</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Boer formula estimate</span><b id="rBoer">—</b></div>
+          <div class="r-row"><span>From your body fat %</span><b id="rBf">add body fat %</b></div>
+          <div class="r-row"><span>Lean mass as % of weight</span><b id="rPct">—</b></div>
+          <div class="r-row"><span>Fat mass</span><b id="rFat">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What lean body mass tells you</h2>
+  <p>Step on a scale and you get one number for two very different tissues. Lean body mass splits them: it's your muscle, bone, organs, skin, and water — everything except stored fat. That distinction matters because lean tissue is where your metabolism lives. It's the reason two people at the same weight can burn very different calories at rest, and it's the number that reveals whether a diet is actually working or just shrinking you indiscriminately.</p>
+
+  <h2>Two ways to calculate it</h2>
+  <h3>Boer formula (no measurements needed)</h3>
+  <p>Published for clinical use, Boer predicts lean mass from height, weight, and sex — the estimate this page shows by default:</p>
+  <div class="formula">Men: LBM = 0.407×kg + 0.267×cm − 19.2<br>Women: LBM = 0.252×kg + 0.473×cm − 48.3</div>
+  <h3>From body fat percentage (sharper)</h3>
+  <p>If you've measured your body fat — the <a href="body-fat-calculator.html">Navy tape method</a> takes two minutes — lean mass is simple subtraction, and it reflects <em>your</em> composition rather than a population average:</p>
+  <div class="formula">LBM = weight × (1 − body fat ÷ 100)</div>
+  <p>When both numbers appear above and disagree, trust the body-fat version — Boer can't see whether you lift, and it drifts most for very muscular and very lean people.</p>
+
+  <h2>Why track it while dieting</h2>
+  <p>The scale can't tell a good cut from a bad one; lean mass can. Losing 10 lb with lean mass held steady means 10 lb of fat gone — a clean result. Losing 10 lb with 4 of them lean means the diet is eating muscle, which lowers your <a href="bmr-calculator.html">resting burn</a> and sets up the rebound. The two protective levers are consistent: <a href="protein-calculator.html">protein around 1 g per pound</a> and resistance training through the deficit. Re-measure every few weeks and let the lean number, not the scale, grade your diet.</p>
+
+  <h2>Feeding the precision forward</h2>
+  <p>Your lean mass unlocks better numbers elsewhere: the Katch-McArdle formula in the <a href="bmr-calculator.html">BMR calculator</a> computes metabolism from lean tissue directly, and some athletes set protein by lean mass rather than total weight. It's the upgrade path from population estimates to numbers fitted to your actual body.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is lean body mass?</summary><div class="a"><p>Everything you weigh except fat — muscle, bone, organs, and water. It's the tissue that drives resting metabolism.</p></div></details>
+    <details><summary>How is it calculated?</summary><div class="a"><p>By prediction formula (Boer, from height/weight/sex) or by subtraction from measured body fat — the latter is sharper.</p></div></details>
+    <details><summary>What's a good lean mass percentage?</summary><div class="a"><p>Roughly 76–86% of weight for men and 69–79% for women in healthy ranges; athletes run higher.</p></div></details>
+    <details><summary>Why does it matter for dieting?</summary><div class="a"><p>It shows whether weight loss is fat or muscle, and it feeds precise formulas like Katch-McArdle.</p></div></details>
+    <details><summary>Can I increase it?</summary><div class="a"><p>Yes — resistance training plus ~0.7–1 g protein per pound. Muscle is the changeable component.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>Measure the input that sharpens this</span></a>
+      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>Katch-McArdle runs on your lean mass</span></a>
+      <a class="rel-card" href="protein-calculator.html"><b>Protein Calculator</b><span>Feed the tissue you're protecting</span></a>
+      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Cut fat, keep the lean</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Formula estimates approximate lab methods like DEXA. For clinical body composition needs, consult a healthcare provider.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function fmt(kg){return us?(kg*2.20462).toFixed(1)+" lb":kg.toFixed(1)+" kg"}
+  function calc(){
+    var kg,cm,bf=+$('bf').value||0;
+    if(us){cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;kg=(+$('wlb').value||0)/2.20462;}
+    else{cm=+$('hcm').value||0;kg=+$('wkg').value||0;}
+    if(kg<20||cm<90){$('rNum').textContent="—";$('rCat').innerHTML="";$('rBoer').textContent="—";$('rBf').textContent="add body fat %";$('rPct').textContent=$('rFat').textContent="—";$('rNote').textContent="";return;}
+    var boer=male?(0.407*kg+0.267*cm-19.2):(0.252*kg+0.473*cm-48.3);
+    var main=boer, fromBf=null;
+    $('rBoer').textContent=fmt(boer);
+    if(bf>=3&&bf<=60){
+      fromBf=kg*(1-bf/100);
+      $('rBf').textContent=fmt(fromBf);
+      main=fromBf;
+    }else{$('rBf').textContent="add body fat %";}
+    main=Math.min(main,kg);
+    $('rNum').textContent=fmt(main);
+    var pct=main/kg*100;
+    $('rPct').textContent=pct.toFixed(1)+" %";
+    $('rFat').textContent=fmt(Math.max(0,kg-main));
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+(fromBf!==null?'From your body fat %':'Boer estimate')+'</span>';
+    $('rNote').textContent=fromBf!==null?"This uses your measured composition — the more reliable of the two methods.":"Add your body fat % for a result fitted to your actual composition rather than a population formula.";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['hft','hin','wlb','hcm','wkg','bf'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

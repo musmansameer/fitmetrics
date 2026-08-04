@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macro Calculator — Daily Protein, Carbs &amp; Fat for Cutting or Bulking | FitMetrics</title>
+<meta name="description" content="Free macro calculator. Get daily grams of protein, carbs, and fat for weight loss, maintenance, or muscle gain — built on your TDEE, in US or metric units.">
+<link rel="canonical" href="https://fitmetrics.example/macro-calculator">
+<meta property="og:title" content="Macro Calculator — Protein, Carbs &amp; Fat Targets">
+<meta property="og:description" content="Daily macros for cutting, maintaining, or bulking. Results as you type.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/macro-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Macro Calculator","url":"https://fitmetrics.example/macro-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Macronutrient calculator producing daily protein, carbohydrate, and fat targets for cutting, maintenance, or bulking."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How are macros calculated?","acceptedAnswer":{"@type":"Answer","text":"First your daily calorie target is set from your TDEE and goal. Protein is assigned by body weight (about 0.8 to 1 gram per pound), fat is assigned as roughly 25 percent of calories, and carbohydrates fill the remaining calories. Protein and carbs contain 4 calories per gram; fat contains 9."}},
+{"@type":"Question","name":"How much protein do I need to build muscle?","acceptedAnswer":{"@type":"Answer","text":"Research supports 0.7 to 1 gram per pound of body weight per day for people doing resistance training. More than that shows no additional muscle-building benefit for most people."}},
+{"@type":"Question","name":"Do I need to hit my macros exactly?","acceptedAnswer":{"@type":"Answer","text":"No. Within about 5 to 10 grams of each target is close enough. Total calories and protein matter most; carbs and fat can flex against each other day to day."}},
+{"@type":"Question","name":"Should carbs be low to lose weight?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Fat loss is driven by the calorie deficit, not by carb restriction specifically. Low-carb works for people who find it easier to stick to, but studies show similar fat loss when calories and protein are matched."}},
+{"@type":"Question","name":"What macro split is best for cutting?","acceptedAnswer":{"@type":"Answer","text":"Keep protein high, around 1 gram per pound, to protect muscle in a deficit, keep fat at roughly 20 to 30 percent of calories for hormone health, and give the rest to carbs to fuel training."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html" aria-current="page">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Macro Calculator</h1>
+    <p class="sub">Turn your calorie target into daily grams of protein, carbs, and fat — matched to your goal, whether that's cutting, maintaining, or building muscle.</p>
+    <p class="reviewed">Mifflin-St Jeor + evidence-based protein targets <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" type="number" inputmode="numeric" min="15" max="90" value="30">
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="3" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Weight (lb)</label>
+            <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="90" max="230" value="173">
+          </div>
+          <div class="field">
+            <label for="wkg">Weight (kg)</label>
+            <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+          </div>
+        </div>
+        <div class="field">
+          <label for="act">Activity level</label>
+          <select id="act">
+            <option value="1.2">Sedentary — desk job, little exercise</option>
+            <option value="1.375">Lightly active — exercise 1–3 days/week</option>
+            <option value="1.55" selected>Moderately active — exercise 3–5 days/week</option>
+            <option value="1.725">Very active — hard exercise 6–7 days/week</option>
+            <option value="1.9">Extra active — physical job + daily training</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="goal">Goal</label>
+          <select id="goal">
+            <option value="-500">Cut — lose ~1 lb/week</option>
+            <option value="-250">Slow cut — lose ~0.5 lb/week</option>
+            <option value="0" selected>Maintain weight</option>
+            <option value="250">Lean bulk — gain ~0.5 lb/week</option>
+            <option value="500">Bulk — gain ~1 lb/week</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your daily target</p>
+        <p class="r-num" id="rNum">— <small>cal/day</small></p>
+        <div class="ratio-bar" aria-hidden="true">
+          <div id="barP" style="background:var(--go);width:30%"></div>
+          <div id="barC" style="background:var(--mid);width:45%"></div>
+          <div id="barF" style="background:var(--under);width:25%"></div>
+        </div>
+        <p class="legend"><span><i style="background:var(--go)"></i>Protein</span><span><i style="background:var(--mid)"></i>Carbs</span><span><i style="background:var(--under)"></i>Fat</span></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Protein</span><b id="rP">—</b></div>
+          <div class="r-row"><span>Carbs</span><b id="rC">—</b></div>
+          <div class="r-row"><span>Fat</span><b id="rF">—</b></div>
+          <div class="r-row"><span>Per meal (4 meals)</span><b id="rMeal">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What are macros?</h2>
+  <p>Macronutrients are the three nutrients your body needs in large amounts: protein, carbohydrates, and fat. Every food is some mix of them, and each contributes energy at a fixed rate — protein and carbs at 4 calories per gram, fat at 9. "Counting macros" simply means hitting daily gram targets for all three instead of tracking calories alone. The advantage: two diets with identical calories can produce very different results depending on where those calories come from, especially how much protein they carry.</p>
+
+  <h2>How this calculator sets your numbers</h2>
+  <ol>
+    <li><strong>Calorie target.</strong> Your <a href="tdee-calculator.html">TDEE</a> is estimated with the Mifflin-St Jeor equation and your activity level, then adjusted for your goal — from a 500-calorie deficit for a standard cut to a 500 surplus for a full bulk.</li>
+    <li><strong>Protein by body weight.</strong> Roughly 0.8–1 g per pound of body weight, weighted higher when cutting — a deficit without high protein costs muscle, not just fat.</li>
+    <li><strong>Fat at ~25% of calories.</strong> Enough to support hormone production; going far below 20% for long stretches is where problems start.</li>
+    <li><strong>Carbs fill the rest.</strong> Carbs are the flexible macro — they fund your training and daily energy with whatever calories remain.</li>
+  </ol>
+
+  <h2>Reading your split</h2>
+  <p>Don't be surprised if your protein target looks high — for a 160 lb person cutting, ~150 g of protein is normal and it's the single most protective choice you can make in a deficit: it preserves muscle, blunts hunger (protein is the most satiating macro), and burns more calories in digestion than carbs or fat do. Practically, ~30–40 g per meal across 4 meals gets you there: a chicken breast, a serving of Greek yogurt, a scoop of whey, and eggs cover most of it.</p>
+  <p>Precision matters less than people think. Within 5–10 g of each target is a hit. Calories and protein are the two numbers to guard; carbs and fat can trade against each other freely depending on whether you feel better fueled by one or the other.</p>
+
+  <h2>Adjusting over time</h2>
+  <p>Your targets are a starting estimate, not a contract. Run them for two to three weeks while tracking your morning weight, then compare the trend to your goal: if a cut isn't moving, drop 100–200 calories (from carbs/fat, never protein); if a bulk is adding weight too fast, trim the surplus. And recalculate every 10–15 lb of change — a lighter or heavier body has a different <a href="tdee-calculator.html">TDEE</a>, and yesterday's numbers slowly stop fitting.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How are macros calculated?</summary><div class="a"><p>Calories from your TDEE and goal; protein by body weight (~0.8–1 g/lb); fat at ~25% of calories; carbs fill the remainder. Protein and carbs = 4 cal/g, fat = 9.</p></div></details>
+    <details><summary>How much protein builds muscle?</summary><div class="a"><p>0.7–1 g per pound of body weight daily is the evidence-backed range for people who lift. More adds little.</p></div></details>
+    <details><summary>Do I need to hit macros exactly?</summary><div class="a"><p>No — within 5–10 g is fine. Calories and protein matter most.</p></div></details>
+    <details><summary>Should carbs be low to lose weight?</summary><div class="a"><p>Only if it helps you stick to your calories. With calories and protein matched, low-carb and higher-carb diets lose similar fat.</p></div></details>
+    <details><summary>Best macro split for cutting?</summary><div class="a"><p>Protein high (~1 g/lb), fat 20–30% of calories, carbs take the rest to fuel training.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>The calorie number behind this split</span></a>
+      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>Track composition, not just weight</span></a>
+      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>Your resting burn</span></a>
+      <a class="rel-card" href="bmi-calculator.html"><b>BMI Calculator</b><span>Your weight category by height</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Nutrition needs vary with health conditions and medications. These targets are general starting points — consult a registered dietitian for personalized plans.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function calc(){
+    var kg,cm,lb,age=+$('age').value||0,f=+$('act').value,adj=+$('goal').value;
+    if(us){
+      cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;
+      lb=+$('wlb').value||0; kg=lb/2.20462;
+    }else{
+      cm=+$('hcm').value||0;
+      kg=+$('wkg').value||0; lb=kg*2.20462;
+    }
+    if(kg<20||cm<90||age<10){$('rNum').innerHTML="— <small>cal/day</small>";$('rP').textContent=$('rC').textContent=$('rF').textContent=$('rMeal').textContent="—";$('rNote').textContent="";return;}
+    var bmr=10*kg+6.25*cm-5*age+(male?5:-161);
+    var cal=Math.max(1200,Math.round(bmr*f+adj));
+    var pPerLb = adj<0 ? 1.0 : (adj>0 ? 0.9 : 0.8);
+    var p=Math.round(lb*pPerLb);
+    var fat=Math.round(cal*0.25/9);
+    var carbs=Math.max(0,Math.round((cal-p*4-fat*9)/4));
+    $('rNum').innerHTML=cal.toLocaleString()+" <small>cal/day</small>";
+    $('rP').textContent=p+" g  ·  "+(p*4).toLocaleString()+" cal";
+    $('rC').textContent=carbs+" g  ·  "+(carbs*4).toLocaleString()+" cal";
+    $('rF').textContent=fat+" g  ·  "+(fat*9).toLocaleString()+" cal";
+    $('rMeal').textContent=Math.round(p/4)+"P / "+Math.round(carbs/4)+"C / "+Math.round(fat/4)+"F g";
+    var tp=p*4/cal*100, tf=fat*9/cal*100, tc=Math.max(0,100-tp-tf);
+    $('barP').style.width=tp.toFixed(1)+"%";
+    $('barC').style.width=tc.toFixed(1)+"%";
+    $('barF').style.width=tf.toFixed(1)+"%";
+    $('rNote').textContent = adj<0 ? "Cutting split: protein is set high (~1 g/lb) to protect muscle in the deficit." : adj>0 ? "Bulking split: a modest surplus with ~0.9 g/lb protein keeps most of the gain lean." : "Maintenance split: hold here, or pick a goal above to generate a cut or bulk plan.";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['age','hft','hin','wlb','hcm','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('act').addEventListener('change',calc);
+  $('goal').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

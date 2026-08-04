@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Intake Calculator — How Much Water to Drink Per Day | FitMetrics</title>
+<meta name="description" content="Free daily water intake calculator based on your weight, exercise, and climate. Get your target in ounces, cups, liters, and standard water bottles.">
+<link rel="canonical" href="https://fitmetrics.example/water-intake-calculator">
+<meta property="og:title" content="Water Intake Calculator — Your Daily Target">
+<meta property="og:description" content="How much water you should drink per day, in ounces, cups, liters, and bottles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/water-intake-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Water Intake Calculator","url":"https://fitmetrics.example/water-intake-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Daily water intake calculator adjusted for body weight, exercise, and climate, with results in ounces, cups, liters, and bottles."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much water should I drink a day?","acceptedAnswer":{"@type":"Answer","text":"A practical baseline is half an ounce to one ounce per pound of body weight, adjusted for exercise and climate — for a 160-pound adult, roughly 80 to 110 ounces from all beverages and food combined. Needs vary, and thirst plus pale-yellow urine are reliable everyday guides."}},
+{"@type":"Question","name":"Is the 8 glasses a day rule true?","acceptedAnswer":{"@type":"Answer","text":"Eight 8-ounce glasses (64 oz) is a memorable rule of thumb, not a scientific requirement. It underestimates needs for larger or active people and overestimates for smaller sedentary ones — weight-based targets fit individuals better."}},
+{"@type":"Question","name":"Does coffee count toward water intake?","acceptedAnswer":{"@type":"Answer","text":"Yes. Despite the caffeine-dehydration myth, coffee, tea, milk, and other beverages contribute net fluid. About 20 percent of daily water also comes from food, especially fruits and vegetables."}},
+{"@type":"Question","name":"How much extra water do I need when exercising?","acceptedAnswer":{"@type":"Answer","text":"A common guideline is roughly 12 to 16 additional ounces per 30 minutes of exercise, more in heat or heavy sweat. Weighing yourself before and after a session shows actual sweat loss — each pound lost is about 16 ounces of fluid to replace."}},
+{"@type":"Question","name":"Can you drink too much water?","acceptedAnswer":{"@type":"Answer","text":"Yes — drinking large volumes rapidly can dilute blood sodium (hyponatremia), which is dangerous. Spreading intake across the day and letting thirst guide during endurance events avoids the risk for healthy people."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html" aria-current="page">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Water Intake Calculator</h1>
+    <p class="sub">Your daily water target from body weight, exercise, and climate — in ounces, cups, liters, and how many bottles that actually is.</p>
+    <p class="reviewed">Weight-based hydration guidelines <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="field" id="usFields">
+          <label for="wlb">Weight (lb)</label>
+          <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+        </div>
+        <div class="field" id="mFields" hidden>
+          <label for="wkg">Weight (kg)</label>
+          <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+        </div>
+        <div class="field">
+          <label for="ex">Exercise per day</label>
+          <select id="ex">
+            <option value="0" selected>None / light movement</option>
+            <option value="30">~30 minutes</option>
+            <option value="60">~60 minutes</option>
+            <option value="90">~90 minutes</option>
+            <option value="120">2+ hours</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cl">Climate</label>
+          <select id="cl">
+            <option value="1" selected>Temperate</option>
+            <option value="1.1">Hot / humid</option>
+            <option value="1.05">High altitude</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your daily water target</p>
+        <p class="r-num" id="rNum">— <small>oz</small></p>
+        <p class="r-cat"><span class="pill" style="background:var(--go)">From all drinks + food</span></p>
+        <div class="r-rows">
+          <div class="r-row"><span>In cups (8 oz)</span><b id="rCups">—</b></div>
+          <div class="r-row"><span>In liters</span><b id="rL">—</b></div>
+          <div class="r-row"><span>Standard 16.9 oz bottles</span><b id="rBot">—</b></div>
+          <div class="r-row"><span>Per waking hour (16 h)</span><b id="rHr">—</b></div>
+        </div>
+        <p class="r-note" id="rNote">Roughly 20% of this typically comes from food — the visible drinking target is a bit lower than the headline number.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>How much water you really need</h2>
+  <p>The famous "8 glasses a day" is a slogan, not science — 64 ounces fits almost nobody exactly. Fluid needs scale primarily with body size, then with how much you sweat. This calculator uses the practical weight-based convention — roughly half an ounce to an ounce per pound of body weight — then adds exercise and climate adjustments. The result is a target for <em>total</em> fluid: all beverages count, and about a fifth typically arrives through food, especially fruit and vegetables.</p>
+
+  <h2>The adjustments that matter</h2>
+  <ul>
+    <li><strong>Exercise:</strong> figure an extra 12–16 oz per 30 minutes of training, more with heavy sweat. For precision, weigh yourself before and after a session — each pound lost is ~16 oz of fluid to replace.</li>
+    <li><strong>Heat and humidity:</strong> hot climates raise baseline losses through sweat even at rest; the calculator's climate setting adds roughly 10%.</li>
+    <li><strong>Altitude, illness, pregnancy, and alcohol</strong> all push needs up further — treat the number here as a floor on those days.</li>
+  </ul>
+
+  <h2>Two myths worth retiring</h2>
+  <p><strong>"Coffee dehydrates you."</strong> It doesn't, net — the mild diuretic effect of caffeine is smaller than the fluid the cup delivers, so coffee and tea count toward your total. <strong>"If you're thirsty, it's already too late."</strong> Thirst is actually a well-calibrated system for everyday life; the better everyday check is urine color — pale yellow means you're fine, dark amber means drink.</p>
+
+  <h2>Hydration and your other numbers</h2>
+  <p>Water swings are the main reason daily scale readings mislead people in a <a href="calorie-deficit-calculator.html">calorie deficit</a> — a salty dinner or a hard workout can move the scale 2–4 lb overnight with zero fat change, which is why multi-week trends beat daily readings. Hydration also nudges appetite (thirst is commonly misread as hunger) and supports training performance, both of which quietly help any plan built on your <a href="tdee-calculator.html">TDEE</a> succeed.</p>
+  <p>One safety note in the other direction: more isn't always better. Drinking very large volumes rapidly can dilute blood sodium — hyponatremia — which is genuinely dangerous. Spread intake across the day; there's no prize for finishing your target by noon.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How much water per day?</summary><div class="a"><p>Roughly 0.5–1 oz per pound of body weight from all sources, adjusted for exercise and climate — that's what this tool computes.</p></div></details>
+    <details><summary>Is "8 glasses a day" true?</summary><div class="a"><p>It's a memorable rule of thumb, not a requirement — weight-based targets fit individuals far better.</p></div></details>
+    <details><summary>Does coffee count?</summary><div class="a"><p>Yes — net fluid from coffee and tea is positive, and ~20% of intake comes from food.</p></div></details>
+    <details><summary>How much extra when exercising?</summary><div class="a"><p>~12–16 oz per 30 minutes; each pound of sweat lost is ~16 oz to replace.</p></div></details>
+    <details><summary>Can you drink too much?</summary><div class="a"><p>Yes — rapid large volumes risk hyponatremia. Spread intake through the day.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Your daily calorie burn</span></a>
+      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Why water explains scale swings</span></a>
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Protein, carbs &amp; fat targets</span></a>
+      <a class="rel-card" href="bmi-calculator.html"><b>BMI Calculator</b><span>Your weight category by height</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Fluid needs change with medical conditions, medications (like diuretics), pregnancy, and kidney or heart issues — follow professional guidance in those cases.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true;
+  function calc(){
+    var lb = us ? (+$('wlb').value||0) : (+$('wkg').value||0)*2.20462;
+    var ex=+$('ex').value, cl=+$('cl').value;
+    if(lb<40){$('rNum').innerHTML="— <small>oz</small>";['rCups','rL','rBot','rHr'].forEach(function(i){$(i).textContent="—"});return;}
+    var oz=(lb*0.55 + ex/30*14) * cl;
+    oz=Math.round(oz);
+    $('rNum').innerHTML=oz+" <small>oz</small>";
+    $('rCups').textContent=Math.round(oz/8)+" cups";
+    $('rL').textContent=(oz*0.0295735).toFixed(1)+" L";
+    $('rBot').textContent=(oz/16.9).toFixed(1)+" bottles";
+    $('rHr').textContent="~"+Math.round(oz/16)+" oz/hour";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  ['wlb','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('ex').addEventListener('change',calc);
+  $('cl').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

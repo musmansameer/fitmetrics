@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body Fat Calculator — US Navy Tape Method | FitMetrics</title>
+<meta name="description" content="Free body fat percentage calculator using the US Navy tape method. Get your body fat %, fat mass, lean mass, and category with just a tape measure.">
+<link rel="canonical" href="https://fitmetrics.example/body-fat-calculator">
+<meta property="og:title" content="Body Fat Calculator — Navy Tape Method">
+<meta property="og:description" content="Estimate your body fat percentage with a tape measure. Fat mass, lean mass, and category included.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/body-fat-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Body Fat Calculator","url":"https://fitmetrics.example/body-fat-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Body fat percentage calculator using the US Navy circumference method, with fat mass, lean mass, and fitness categories."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How accurate is the Navy body fat method?","acceptedAnswer":{"@type":"Answer","text":"The Navy circumference method is typically within 3 to 4 percentage points of lab methods like DEXA for most body types. Its real strength is consistency: measured the same way each time, it tracks changes in body fat reliably, which matters more than the absolute number."}},
+{"@type":"Question","name":"What is a healthy body fat percentage?","acceptedAnswer":{"@type":"Answer","text":"Commonly used fitness ranges are roughly 14 to 24 percent for men and 21 to 31 percent for women, with athletes below that and essential fat minimums around 2 to 5 percent for men and 10 to 13 percent for women."}},
+{"@type":"Question","name":"How do I measure my waist and neck correctly?","acceptedAnswer":{"@type":"Answer","text":"Measure the neck just below the larynx, tape sloping slightly downward at the front. Measure the waist at the navel for men and at the narrowest point for women, at the end of a normal exhale without sucking in. Keep the tape snug but not compressing skin."}},
+{"@type":"Question","name":"Why does the women's formula include hips?","acceptedAnswer":{"@type":"Answer","text":"Women store proportionally more fat in the hips and thighs, so the Navy equation adds a hip measurement to capture that distribution. The male equation uses only neck and waist because abdominal storage dominates in men."}},
+{"@type":"Question","name":"Is body fat percentage better than BMI?","acceptedAnswer":{"@type":"Answer","text":"They answer different questions. BMI relates weight to height; body fat percentage describes what that weight is made of. Body fat is the better indicator for individuals, especially muscular people whom BMI misclassifies, but it requires measurements BMI doesn't."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html" aria-current="page">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Body Fat Calculator</h1>
+    <p class="sub">Estimate your body fat percentage with nothing but a tape measure, using the US Navy circumference method — plus your fat mass, lean mass, and category.</p>
+    <p class="reviewed">US Navy circumference method <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units (in / lb)</button>
+          <button type="button" id="uM" aria-pressed="false">Metric (cm / kg)</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div class="field">
+          <label for="h">Height (<span class="uL">in</span>)</label>
+          <input id="h" type="number" inputmode="decimal" min="0" value="68">
+        </div>
+        <div class="field">
+          <label for="neck">Neck (<span class="uL">in</span>)</label>
+          <input id="neck" type="number" inputmode="decimal" min="0" value="15">
+          <p class="hint">Just below the Adam's apple, tape sloping slightly down at the front.</p>
+        </div>
+        <div class="field">
+          <label for="waist">Waist (<span class="uL">in</span>)</label>
+          <input id="waist" type="number" inputmode="decimal" min="0" value="34">
+          <p class="hint">Men: at the navel. Women: at the narrowest point. Normal exhale, don't suck in.</p>
+        </div>
+        <div class="field" id="hipField" hidden>
+          <label for="hip">Hips (<span class="uL">in</span>)</label>
+          <input id="hip" type="number" inputmode="decimal" min="0" value="38">
+          <p class="hint">At the widest point.</p>
+        </div>
+        <div class="field">
+          <label for="w">Weight (<span class="uW">lb</span>) <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+          <input id="w" type="number" inputmode="decimal" min="0" placeholder="for fat &amp; lean mass">
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your body fat</p>
+        <p class="r-num" id="rNum">— <small>%</small></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="gauge" aria-hidden="true">
+          <div class="gauge-track" id="gTrack"></div>
+          <div class="gauge-ticks" id="gTicks"></div>
+        </div>
+        <div class="r-rows">
+          <div class="r-row"><span>Fat mass</span><b id="rFat">add weight</b></div>
+          <div class="r-row"><span>Lean mass</span><b id="rLean">add weight</b></div>
+        </div>
+        <p class="r-note" id="rNote">Tip: measure at the same time of day, three times each, and average. Consistency beats precision.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>How the Navy method works</h2>
+  <p>Developed for the US military to assess thousands of service members without lab equipment, the Navy method estimates body fat from circumference measurements — neck and waist for men, with hips added for women — plus height. The insight behind it: where your body is thick and where it's thin encodes information about fat distribution that height and weight alone can't see. It's the reason this method can tell apart a muscular and an overfat person of identical <a href="bmi-calculator.html">BMI</a>.</p>
+  <div class="formula">Men: BF% = 495 ÷ (1.0324 − 0.19077·log₁₀(waist − neck) + 0.15456·log₁₀(height)) − 450<br>Women: BF% = 495 ÷ (1.29579 − 0.35004·log₁₀(waist + hip − neck) + 0.221·log₁₀(height)) − 450</div>
+  <p>Against lab standards like DEXA scans, the method typically lands within 3–4 percentage points. That's good, not perfect — but its real value is <strong>tracking change</strong>: measured the same way every two weeks, it reliably shows whether your composition is moving the right direction, which is worth more than any single perfectly-accurate reading.</p>
+
+  <h2>Body fat categories</h2>
+  <table class="tbl">
+    <thead><tr><th>Category</th><th>Men</th><th>Women</th></tr></thead>
+    <tbody>
+      <tr><td><span class="zone" style="background:var(--under)"></span>Essential fat</td><td>2–5%</td><td>10–13%</td></tr>
+      <tr><td><span class="zone" style="background:var(--go)"></span>Athletes</td><td>6–13%</td><td>14–20%</td></tr>
+      <tr><td><span class="zone" style="background:var(--go)"></span>Fitness</td><td>14–17%</td><td>21–24%</td></tr>
+      <tr><td><span class="zone" style="background:var(--mid)"></span>Average</td><td>18–24%</td><td>25–31%</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>Obese</td><td>25%+</td><td>32%+</td></tr>
+    </tbody>
+  </table>
+  <p>Note that women's ranges sit roughly 8–10 points above men's at every level — that's biology, not fitness. Essential fat (the minimum needed for hormones, organs, and cell function) is simply higher for women, and comparing across sexes is meaningless.</p>
+
+  <h2>Measuring correctly (this is 90% of accuracy)</h2>
+  <ul>
+    <li><strong>Neck:</strong> just below the larynx, tape angled slightly downward toward the front. Don't flare your neck muscles.</li>
+    <li><strong>Waist:</strong> men at navel level, women at the narrowest point. Measure at the end of a normal exhale — sucking in is the most common way people cheat themselves into a bad baseline.</li>
+    <li><strong>Hips (women):</strong> the widest point, feet together.</li>
+    <li><strong>Every time:</strong> same time of day (morning is best), tape snug against skin but not compressing it, three readings averaged.</li>
+  </ul>
+
+  <h2>What to do with your number</h2>
+  <p>Two immediate uses. First, feed it into the <a href="bmr-calculator.html">BMR calculator</a> — knowing your body fat unlocks the Katch-McArdle formula, which computes your metabolism from lean mass and is more accurate for lean or muscular people. Second, use fat mass and lean mass (add your weight above) as your real progress metrics: a cut that drops 10 lb of fat mass while holding lean mass steady is a success; the same scale loss split evenly between fat and muscle is a diet to fix — usually by raising <a href="macro-calculator.html">protein</a> and adding resistance training.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How accurate is the Navy method?</summary><div class="a"><p>Typically within 3–4 points of DEXA. Measured consistently, it tracks change very reliably — which is the number that matters.</p></div></details>
+    <details><summary>What's a healthy body fat percentage?</summary><div class="a"><p>Roughly 14–24% for men and 21–31% for women covers the fitness-to-average range; athletes run lower.</p></div></details>
+    <details><summary>How do I measure waist and neck correctly?</summary><div class="a"><p>Neck just below the larynx; waist at the navel (men) or narrowest point (women), on a normal exhale, tape snug but not tight.</p></div></details>
+    <details><summary>Why do women measure hips too?</summary><div class="a"><p>Women store proportionally more fat at the hips and thighs, so the equation needs that measurement to capture distribution.</p></div></details>
+    <details><summary>Is body fat % better than BMI?</summary><div class="a"><p>For individuals, usually yes — it describes what your weight is made of, which BMI can't. They work best together.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>Use your body fat % for a sharper estimate</span></a>
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Protein targets that protect lean mass</span></a>
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Your daily calorie burn</span></a>
+      <a class="rel-card" href="bmi-calculator.html"><b>BMI Calculator</b><span>The other half of the picture</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Circumference methods estimate — they don't diagnose. For clinical body composition assessment, ask a healthcare provider about DEXA or similar testing.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  var Z={
+    m:{lo:2,hi:40,zones:[[2,6,'var(--under)'],[6,18,'var(--go)'],[18,25,'var(--mid)'],[25,40,'var(--hot)']],ticks:[6,18,25]},
+    f:{lo:10,hi:45,zones:[[10,14,'var(--under)'],[14,25,'var(--go)'],[25,32,'var(--mid)'],[32,45,'var(--hot)']],ticks:[14,25,32]}
+  };
+  function buildGauge(){
+    var z=male?Z.m:Z.f, span=z.hi-z.lo, t=$('gTrack'), k=$('gTicks');
+    var html='';
+    z.zones.forEach(function(s){html+='<span style="width:'+(((s[1]-s[0])/span)*100).toFixed(2)+'%;background:'+s[2]+'"></span>'});
+    html+='<i class="gauge-marker" id="rMark" style="left:50%"></i>';
+    t.innerHTML=html;
+    k.innerHTML=z.ticks.map(function(v){return '<span style="left:'+(((v-z.lo)/span)*100).toFixed(2)+'%">'+v+'</span>'}).join('');
+  }
+  function cat(bf){
+    if(male){
+      if(bf<6)return{t:"Essential fat",c:"var(--under)"};
+      if(bf<14)return{t:"Athlete",c:"var(--go)"};
+      if(bf<18)return{t:"Fitness",c:"var(--go)"};
+      if(bf<25)return{t:"Average",c:"var(--mid)"};
+      return{t:"Obese range",c:"var(--hot)"};
+    }
+    if(bf<14)return{t:"Essential fat",c:"var(--under)"};
+    if(bf<21)return{t:"Athlete",c:"var(--go)"};
+    if(bf<25)return{t:"Fitness",c:"var(--go)"};
+    if(bf<32)return{t:"Average",c:"var(--mid)"};
+    return{t:"Obese range",c:"var(--hot)"};
+  }
+  function calc(){
+    var toCm=us?2.54:1;
+    var h=(+$('h').value||0)*toCm, n=(+$('neck').value||0)*toCm, w=(+$('waist').value||0)*toCm, hip=(+$('hip').value||0)*toCm;
+    var wt=+$('w').value||0;
+    var bf=null;
+    if(h>90&&n>15&&w>40){
+      if(male){
+        if(w-n>0) bf=495/(1.0324-0.19077*Math.log10(w-n)+0.15456*Math.log10(h))-450;
+      }else{
+        if(hip>40&&(w+hip-n)>0) bf=495/(1.29579-0.35004*Math.log10(w+hip-n)+0.221*Math.log10(h))-450;
+      }
+    }
+    if(bf===null||!isFinite(bf)||bf<=0||bf>70){
+      $('rNum').innerHTML="— <small>%</small>";$('rCat').innerHTML="";
+      $('rFat').textContent=$('rLean').textContent="add weight";return;
+    }
+    var c=cat(bf);
+    $('rNum').innerHTML=bf.toFixed(1)+" <small>%</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:'+c.c+'">'+c.t+'</span>';
+    var z=male?Z.m:Z.f;
+    var pos=Math.min(Math.max(bf,z.lo),z.hi);
+    var mk=document.getElementById('rMark');
+    if(mk)mk.style.left=(((pos-z.lo)/(z.hi-z.lo))*100).toFixed(2)+"%";
+    if(wt>0){
+      var fm=wt*bf/100, lm=wt-fm, u=us?" lb":" kg";
+      $('rFat').textContent=fm.toFixed(1)+u;
+      $('rLean').textContent=lm.toFixed(1)+u;
+    }else{
+      $('rFat').textContent=$('rLean').textContent="add weight";
+    }
+  }
+  function setUnitLabels(){
+    document.querySelectorAll('.uL').forEach(function(e){e.textContent=us?"in":"cm"});
+    document.querySelectorAll('.uW').forEach(function(e){e.textContent=us?"lb":"kg"});
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){
+    var wasUs=us; us=v; setUnitLabels();
+    if(wasUs!==us){
+      var f=us?(1/2.54):2.54, fw=us?(1/0.453592):0.453592;
+      ['h','neck','waist','hip'].forEach(function(id){var el=$(id);if(el.value)el.value=((+el.value)*f).toFixed(1)});
+      if($('w').value)$('w').value=((+$('w').value)*fw).toFixed(1);
+    }
+  });
+  seg('sM','sF',function(v){male=v;$('hipField').hidden=v;buildGauge()});
+  ['h','neck','waist','hip','w'].forEach(function(id){$(id).addEventListener('input',calc)});
+  buildGauge();
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

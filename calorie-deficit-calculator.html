@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calorie Deficit Calculator — Daily Calories &amp; Goal Date for Weight Loss | FitMetrics</title>
+<meta name="description" content="Free calorie deficit calculator. Enter your stats and goal weight to get your exact daily calorie target, weekly loss rate, and estimated goal date.">
+<link rel="canonical" href="https://fitmetrics.example/calorie-deficit-calculator">
+<meta property="og:title" content="Calorie Deficit Calculator — Your Daily Target &amp; Goal Date">
+<meta property="og:description" content="Exact daily calories for your deficit, plus the date you'll reach your goal weight.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/calorie-deficit-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Calorie Deficit Calculator","url":"https://fitmetrics.example/calorie-deficit-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calorie deficit calculator that produces a daily calorie target, weekly weight loss rate, and estimated goal date from your TDEE and goal weight."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a calorie deficit?","acceptedAnswer":{"@type":"Answer","text":"A calorie deficit means eating fewer calories than your body burns in a day (your TDEE). The shortfall is supplied from stored energy — mostly body fat — which is what produces weight loss. It is the mechanism behind every diet that works, regardless of the foods involved."}},
+{"@type":"Question","name":"How big should my calorie deficit be?","acceptedAnswer":{"@type":"Answer","text":"250 to 500 calories per day is the standard sustainable range, producing roughly 0.5 to 1 pound of loss per week. Deficits beyond 750 calories accelerate muscle loss, hunger, and rebound risk for most people."}},
+{"@type":"Question","name":"How long will it take to lose 20 pounds?","acceptedAnswer":{"@type":"Answer","text":"At a 500-calorie daily deficit, roughly one pound per week — so about 20 weeks, or five months. A 250-calorie deficit doubles the timeline. This calculator estimates your specific goal date from your numbers."}},
+{"@type":"Question","name":"Why did my weight loss stall in a deficit?","acceptedAnswer":{"@type":"Answer","text":"As you lose weight your TDEE falls, shrinking a fixed deficit. Water retention can also mask fat loss for weeks. Recalculate your target every 10 to 15 pounds and judge progress by two to three week trends, not daily readings."}},
+{"@type":"Question","name":"Is 1200 calories a day safe?","acceptedAnswer":{"@type":"Answer","text":"1200 is a commonly used floor for women and 1500 for men, but appropriate minimums vary by body size and health status. This calculator will not suggest targets below 1200, and very low targets are best supervised by a professional."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html" aria-current="page">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Calorie Deficit Calculator</h1>
+    <p class="sub">Pick a goal weight and a pace — get your exact daily calorie target, weekly loss rate, and the estimated date you'll arrive.</p>
+    <p class="reviewed">Mifflin-St Jeor + 3,500 cal/lb model <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" type="number" inputmode="numeric" min="15" max="90" value="30">
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="duo">
+            <div class="field">
+              <label for="wlb">Current weight (lb)</label>
+              <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="190">
+            </div>
+            <div class="field">
+              <label for="glb">Goal weight (lb)</label>
+              <input id="glb" type="number" inputmode="decimal" min="50" max="700" value="170">
+            </div>
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="173">
+          </div>
+          <div class="duo">
+            <div class="field">
+              <label for="wkg">Current weight (kg)</label>
+              <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="86">
+            </div>
+            <div class="field">
+              <label for="gkg">Goal weight (kg)</label>
+              <input id="gkg" type="number" inputmode="decimal" min="25" max="320" value="77">
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="act">Activity level</label>
+          <select id="act">
+            <option value="1.2">Sedentary — desk job, little exercise</option>
+            <option value="1.375">Lightly active — exercise 1–3 days/week</option>
+            <option value="1.55" selected>Moderately active — exercise 3–5 days/week</option>
+            <option value="1.725">Very active — hard exercise 6–7 days/week</option>
+            <option value="1.9">Extra active — physical job + daily training</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pace">Deficit size</label>
+          <select id="pace">
+            <option value="250">Gentle — 250 cal/day (~0.5 lb/week)</option>
+            <option value="500" selected>Standard — 500 cal/day (~1 lb/week)</option>
+            <option value="750">Aggressive — 750 cal/day (~1.5 lb/week)</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Eat this daily</p>
+        <p class="r-num" id="rNum">— <small>cal/day</small></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Your maintenance (TDEE)</span><b id="rTdee">—</b></div>
+          <div class="r-row"><span>Weekly loss</span><b id="rWk">—</b></div>
+          <div class="r-row"><span>Weight to lose</span><b id="rTot">—</b></div>
+          <div class="r-row"><span>Estimated goal date</span><b id="rDate">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>How a calorie deficit works</h2>
+  <p>Every diet that has ever produced fat loss — keto, fasting, low-fat, points systems — works through the same mechanism: consuming less energy than the body spends, so the difference is drawn from stored fat. Your daily spend is your <a href="tdee-calculator.html">TDEE</a>; a deficit is any intake below it. Since a pound of body fat stores roughly 3,500 calories, a 500-calorie daily deficit works out to about one pound per week. That model isn't perfectly linear in real life, but it's accurate enough to plan with — and this calculator applies it to your specific numbers.</p>
+
+  <h2>Choosing your pace honestly</h2>
+  <p>The best deficit is the one you can hold for the whole timeline, and the evidence is lopsided in favor of moderation. At 250–500 calories, hunger stays manageable, training performance holds, and muscle is largely protected if <a href="protein-calculator.html">protein stays high</a>. Beyond ~750, the costs stack quickly: more muscle lost per pound, mounting fatigue, and the rebound pattern that undoes most aggressive diets. If your gentle-pace goal date above feels far away, remember that arriving six weeks later — and staying — beats arriving early and round-tripping by spring.</p>
+
+  <h2>Why the scale will lie to you (temporarily)</h2>
+  <p>In a real deficit, weight loss arrives in stair-steps, not a straight line. Water masks fat: a salty meal, a hard workout, or hormonal cycles can hold 2–4 lb of water for days while fat loss continues underneath. The fix is procedural — weigh daily, average weekly, judge nothing on less than a two-to-three week trend. And recalculate here every 10–15 lb lost: your lighter body burns less, so yesterday's 500-calorie deficit quietly becomes 350 unless you update the target.</p>
+
+  <h2>Making the deficit livable</h2>
+  <p>The mechanics are calories; the success factors are behavioral. High protein is the closest thing to a cheat code — it protects muscle and blunts hunger more than carbs or fat per calorie (get your gram target from the <a href="macro-calculator.html">macro calculator</a>). Fiber and food volume (vegetables, fruit, potatoes) buy fullness cheaply. Liquid calories spend your budget without registering. And resistance training tells your body to route the loss toward fat rather than muscle — a deficit without lifting loses more of the wrong tissue.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a calorie deficit?</summary><div class="a"><p>Eating below your TDEE so stored fat covers the shortfall — the mechanism behind all effective diets.</p></div></details>
+    <details><summary>How big should my deficit be?</summary><div class="a"><p>250–500 cal/day for most people (~0.5–1 lb/week). Beyond 750, muscle loss and rebound risk climb.</p></div></details>
+    <details><summary>How long to lose 20 pounds?</summary><div class="a"><p>About 20 weeks at a 500-calorie deficit; 40 at 250. Your specific date is estimated above.</p></div></details>
+    <details><summary>Why has my loss stalled?</summary><div class="a"><p>TDEE falls as you shrink, and water retention masks fat loss. Recalculate every 10–15 lb and judge by multi-week trends.</p></div></details>
+    <details><summary>Is 1,200 calories safe?</summary><div class="a"><p>It's a common floor (1,500 for men), and this tool won't go below 1,200. Very low targets belong under professional supervision.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Split your deficit calories into P/C/F</span></a>
+      <a class="rel-card" href="protein-calculator.html"><b>Protein Calculator</b><span>Protect muscle while you cut</span></a>
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>The maintenance number behind this</span></a>
+      <a class="rel-card" href="ideal-weight-calculator.html"><b>Ideal Weight Calculator</b><span>Sanity-check your goal weight</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Weight loss timelines are estimates from population formulas. If you have a medical condition, take medications, or plan a large loss, involve a healthcare provider.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function calc(){
+    var kg,cm,goalKg,age=+$('age').value||0,f=+$('act').value,def=+$('pace').value;
+    if(us){
+      cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;
+      kg=(+$('wlb').value||0)/2.20462;
+      goalKg=(+$('glb').value||0)/2.20462;
+    }else{
+      cm=+$('hcm').value||0;
+      kg=+$('wkg').value||0;
+      goalKg=+$('gkg').value||0;
+    }
+    if(kg<20||cm<90||age<10||goalKg<20){reset();return;}
+    var toLoseKg=kg-goalKg;
+    if(toLoseKg<=0){
+      $('rNum').innerHTML="— <small>cal/day</small>";
+      $('rCat').innerHTML='<span class="pill" style="background:var(--go)">Goal is at or above current weight</span>';
+      $('rTdee').textContent=$('rWk').textContent=$('rTot').textContent=$('rDate').textContent="—";
+      $('rNote').innerHTML='This tool plans deficits. To gain weight, the <a href="tdee-calculator.html">TDEE calculator</a> has your surplus targets.';
+      return;
+    }
+    var bmr=10*kg+6.25*cm-5*age+(male?5:-161);
+    var tdee=bmr*f;
+    var floor=male?1500:1200;
+    var target=Math.round(tdee-def);
+    var clamped=false;
+    if(target<floor){target=floor;clamped=true;def=Math.round(tdee-floor);}
+    if(def<=0){reset();$('rNote').textContent="Your maintenance is already near the safe minimum — a supervised plan is the right path here.";return;}
+    var wkLb=def*7/3500;
+    var toLoseLb=toLoseKg*2.20462;
+    var weeks=toLoseLb/wkLb;
+    var d=new Date(); d.setDate(d.getDate()+Math.round(weeks*7));
+    $('rNum').innerHTML=target.toLocaleString()+" <small>cal/day</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:'+(def>=700?'var(--mid)':'var(--go)')+'">'+(clamped?'Capped at safe floor':def+' cal/day deficit')+'</span>';
+    $('rTdee').textContent=Math.round(tdee).toLocaleString()+" cal";
+    $('rWk').textContent="~"+wkLb.toFixed(1)+" lb ("+(wkLb/2.20462).toFixed(1)+" kg)";
+    $('rTot').textContent=us?Math.round(toLoseLb)+" lb":toLoseKg.toFixed(1)+" kg";
+    $('rDate').textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+" (~"+Math.round(weeks)+" wks)";
+    $('rNote').textContent=clamped?"Your chosen pace would go below the safe calorie floor, so the target is capped — the timeline reflects the capped deficit.":"Recalculate every 10–15 lb lost: your TDEE drops as you do, and the target needs to follow.";
+  }
+  function reset(){
+    $('rNum').innerHTML="— <small>cal/day</small>";$('rCat').innerHTML="";
+    ['rTdee','rWk','rTot','rDate'].forEach(function(i){$(i).textContent="—"});
+    $('rNote').textContent="";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['age','hft','hin','wlb','glb','hcm','wkg','gkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('act').addEventListener('change',calc);
+  $('pace').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

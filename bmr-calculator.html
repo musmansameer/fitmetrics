@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMR Calculator — Basal Metabolic Rate (Mifflin-St Jeor &amp; Katch-McArdle) | FitMetrics</title>
+<meta name="description" content="Free BMR calculator using Mifflin-St Jeor, with the Katch-McArdle formula for lean mass if you know your body fat percentage. US and metric units.">
+<link rel="canonical" href="https://fitmetrics.example/bmr-calculator">
+<meta property="og:title" content="BMR Calculator — Your Resting Metabolic Rate">
+<meta property="og:description" content="Find the calories your body burns at complete rest, with two published formulas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/bmr-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics BMR Calculator","url":"https://fitmetrics.example/bmr-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Basal metabolic rate calculator with Mifflin-St Jeor and Katch-McArdle formulas, in US and metric units."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is BMR?","acceptedAnswer":{"@type":"Answer","text":"Basal metabolic rate is the number of calories your body burns at complete rest just to keep you alive — powering your heart, brain, breathing, and cell repair. It typically accounts for 60 to 70 percent of the calories most people burn in a day."}},
+{"@type":"Question","name":"Should I eat at my BMR to lose weight?","acceptedAnswer":{"@type":"Answer","text":"No. BMR is your resting burn, not a calorie target. Eating at BMR creates an uncontrolled deficit equal to your entire activity burn. Set targets from your TDEE instead — typically 250 to 500 calories below it."}},
+{"@type":"Question","name":"Which BMR formula is most accurate?","acceptedAnswer":{"@type":"Answer","text":"Mifflin-St Jeor is the most accurate general-purpose equation for modern populations. If you know your body fat percentage, Katch-McArdle can be more accurate because it calculates from lean body mass, which is what actually drives resting metabolism."}},
+{"@type":"Question","name":"Why is my BMR lower as I age?","acceptedAnswer":{"@type":"Answer","text":"Resting metabolism declines slowly with age, largely because of gradual muscle loss. The equation reflects this with an age term. Resistance training that preserves muscle mass is the most effective way to slow the decline."}},
+{"@type":"Question","name":"Can I increase my BMR?","acceptedAnswer":{"@type":"Answer","text":"Meaningfully, yes — by building muscle. Each pound of muscle raises resting burn modestly, and the training itself adds activity burn on top. Crash dieting does the opposite: it lowers BMR by costing you muscle."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html" aria-current="page">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>BMR Calculator</h1>
+    <p class="sub">Your basal metabolic rate — the calories your body burns at complete rest. Add your body fat percentage (optional) to unlock the more precise lean-mass formula.</p>
+    <p class="reviewed">Mifflin-St Jeor &amp; Katch-McArdle equations <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" type="number" inputmode="numeric" min="15" max="90" value="30">
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="3" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Weight (lb)</label>
+            <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="90" max="230" value="173">
+          </div>
+          <div class="field">
+            <label for="wkg">Weight (kg)</label>
+            <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+          </div>
+        </div>
+        <div class="field">
+          <label for="bf">Body fat % <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+          <input id="bf" type="number" inputmode="decimal" min="3" max="60" placeholder="e.g. 20">
+          <p class="hint">Don't know it? <a href="body-fat-calculator.html">Estimate it here</a> — unlocks the Katch-McArdle result.</p>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your BMR</p>
+        <p class="r-num" id="rNum">— <small>cal/day</small></p>
+        <p class="r-cat"><span class="pill" style="background:var(--go)">Burned at complete rest</span></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Mifflin-St Jeor</span><b id="rMsj">—</b></div>
+          <div class="r-row"><span>Katch-McArdle (lean mass)</span><b id="rKm">add body fat %</b></div>
+          <div class="r-row"><span>Per hour, at rest</span><b id="rHr">—</b></div>
+        </div>
+        <p class="r-note">This is <em>not</em> a calorie target. For that, take your <a href="tdee-calculator.html">TDEE</a> — BMR × your activity level.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is BMR?</h2>
+  <p>Basal metabolic rate is the energy cost of being alive: the calories your body spends over 24 hours keeping your heart beating, lungs breathing, brain running, body temperature stable, and cells repairing — with zero movement on top. For most people it's the biggest slice of daily burn, around 60–70% of the total. Everything you do beyond lying still gets added to it, which is why BMR is the foundation number that <a href="tdee-calculator.html">TDEE</a> and every calorie plan are built on.</p>
+
+  <h2>The two formulas this calculator uses</h2>
+  <h3>Mifflin-St Jeor (default)</h3>
+  <p>Published in 1990 and validated repeatedly since, this is the equation the American Dietetic Association identified as the most reliable for the general population:</p>
+  <div class="formula">Men: BMR = 10×kg + 6.25×cm − 5×age + 5<br>Women: BMR = 10×kg + 6.25×cm − 5×age − 161</div>
+  <h3>Katch-McArdle (if you know your body fat %)</h3>
+  <p>Muscle drives resting metabolism; fat contributes little. Katch-McArdle ignores sex and age and calculates directly from lean body mass, which makes it the better formula for lean or muscular people whose composition differs from average:</p>
+  <div class="formula">BMR = 370 + 21.6 × lean body mass (kg)</div>
+  <p>The catch is that its accuracy depends entirely on how good your body fat estimate is — measure it with the <a href="body-fat-calculator.html">Navy tape method</a> rather than guessing.</p>
+
+  <h2>Why two people the same size burn different amounts</h2>
+  <p>Two adults with identical height, weight, and age can differ in resting burn by hundreds of calories. The main drivers: <strong>muscle mass</strong> (the reason Katch-McArdle exists), <strong>sex</strong> (men average more lean mass, hence the +5 vs −161 terms), <strong>age</strong> (metabolism drifts down as muscle is gradually lost), genetics, and hormonal factors like thyroid function. This is also why crash dieting backfires — aggressive deficits burn through muscle, permanently lowering the BMR you'll have when the diet ends.</p>
+
+  <h2>The mistake to avoid: eating at your BMR</h2>
+  <p>A common error is treating BMR as a weight-loss calorie target. It isn't. If your BMR is 1,600 and your daily life burns 2,400, eating 1,600 puts you 800 calories under — an aggressive, unplanned deficit that costs muscle and rarely lasts. The correct sequence: BMR → multiply by activity to get <a href="tdee-calculator.html">TDEE</a> → subtract a controlled 250–500 → split the result into <a href="macro-calculator.html">macros</a>.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is BMR?</summary><div class="a"><p>The calories your body burns at complete rest to stay alive — typically 60–70% of your total daily burn.</p></div></details>
+    <details><summary>Should I eat at my BMR to lose weight?</summary><div class="a"><p>No — that creates an uncontrolled deficit equal to your whole activity burn. Set targets from TDEE instead.</p></div></details>
+    <details><summary>Which BMR formula is most accurate?</summary><div class="a"><p>Mifflin-St Jeor for most people; Katch-McArdle if you have a good body fat measurement, since it works from lean mass.</p></div></details>
+    <details><summary>Why does BMR drop with age?</summary><div class="a"><p>Mostly gradual muscle loss. Resistance training is the best way to slow it.</p></div></details>
+    <details><summary>Can I raise my BMR?</summary><div class="a"><p>Yes — build muscle. Crash dieting does the opposite by costing you muscle.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Turn BMR into your real daily burn</span></a>
+      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>Unlock the Katch-McArdle formula</span></a>
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Protein, carbs &amp; fat targets</span></a>
+      <a class="rel-card" href="bmi-calculator.html"><b>BMI Calculator</b><span>Your weight category by height</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Metabolic rate varies with health conditions, medications, and genetics. These formulas estimate population averages — consult a professional for individual guidance.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function calc(){
+    var kg,cm,age=+$('age').value||0,bf=+$('bf').value||0;
+    if(us){
+      cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;
+      kg=(+$('wlb').value||0)/2.20462;
+    }else{
+      cm=+$('hcm').value||0;
+      kg=+$('wkg').value||0;
+    }
+    if(kg<20||cm<90||age<10){$('rNum').innerHTML="— <small>cal/day</small>";$('rMsj').textContent="—";$('rKm').textContent="add body fat %";$('rHr').textContent="—";return;}
+    var msj=10*kg+6.25*cm-5*age+(male?5:-161);
+    var main=msj;
+    $('rMsj').textContent=Math.round(msj).toLocaleString()+" cal";
+    if(bf>=3&&bf<=60){
+      var km=370+21.6*(kg*(1-bf/100));
+      $('rKm').textContent=Math.round(km).toLocaleString()+" cal";
+      main=km;
+    }else{
+      $('rKm').textContent="add body fat %";
+    }
+    $('rNum').innerHTML=Math.round(main).toLocaleString()+" <small>cal/day</small>";
+    $('rHr').textContent=Math.round(main/24)+" cal";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['age','hft','hin','wlb','hcm','wkg','bf'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

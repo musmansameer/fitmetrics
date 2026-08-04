@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMI Calculator — Check Your Body Mass Index (US Units) | FitMetrics</title>
+<meta name="description" content="Free BMI calculator for adults. Enter your height and weight in US or metric units to get your body mass index, weight category, and healthy weight range instantly.">
+<link rel="canonical" href="https://fitmetrics.example/bmi-calculator">
+<meta property="og:title" content="BMI Calculator — Check Your Body Mass Index">
+<meta property="og:description" content="Instant BMI, weight category, and your healthy weight range. No signup, results as you type.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/bmi-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics BMI Calculator","url":"https://fitmetrics.example/bmi-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free body mass index calculator for adults with US and metric units, weight categories, and healthy weight range."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a healthy BMI for adults?","acceptedAnswer":{"@type":"Answer","text":"For adults 20 and older, a BMI between 18.5 and 24.9 is classified as the healthy weight range. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is classified as obesity."}},
+{"@type":"Question","name":"How do I calculate BMI with pounds and inches?","acceptedAnswer":{"@type":"Answer","text":"Multiply your weight in pounds by 703, then divide by your height in inches squared. For example, at 160 lb and 68 inches: 160 × 703 ÷ (68 × 68) = 24.3."}},
+{"@type":"Question","name":"Is BMI accurate for muscular people?","acceptedAnswer":{"@type":"Answer","text":"BMI does not distinguish muscle from fat, so very muscular people can be classified as overweight while carrying little body fat. Pairing BMI with a body fat percentage estimate gives a more complete picture."}},
+{"@type":"Question","name":"Does BMI differ for men and women?","acceptedAnswer":{"@type":"Answer","text":"The adult BMI formula and categories are the same for men and women. However, women naturally carry more body fat than men at the same BMI, which is one of the known limitations of the index."}},
+{"@type":"Question","name":"What BMI is considered obese?","acceptedAnswer":{"@type":"Answer","text":"A BMI of 30 or higher is classified as obesity. It is further divided into Class 1 (30 to 34.9), Class 2 (35 to 39.9), and Class 3 (40 and above), sometimes called severe obesity."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html" aria-current="page">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>BMI Calculator</h1>
+    <p class="sub">Enter your height and weight to get your body mass index, your weight category, and the healthy weight range for your height — instantly, as you type.</p>
+    <p class="reviewed">Formulas per CDC &amp; WHO adult standards <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="3" max="7" value="5" aria-label="Height feet"> 
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Weight (lb)</label>
+            <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="90" max="230" value="173">
+          </div>
+          <div class="field">
+            <label for="wkg">Weight (kg)</label>
+            <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+          </div>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your BMI</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="gauge" aria-hidden="true">
+          <div class="gauge-track">
+            <span style="width:16.07%;background:var(--under)"></span>
+            <span style="width:23.21%;background:var(--go)"></span>
+            <span style="width:17.86%;background:var(--mid)"></span>
+            <span style="width:42.86%;background:var(--hot)"></span>
+            <i class="gauge-marker" id="rMark" style="left:40%"></i>
+          </div>
+          <div class="gauge-ticks">
+            <span style="left:16.07%">18.5</span>
+            <span style="left:39.29%">25</span>
+            <span style="left:57.14%">30</span>
+          </div>
+        </div>
+        <div class="r-rows">
+          <div class="r-row"><span>Healthy weight for your height</span><b id="rRange">—</b></div>
+          <div class="r-row"><span>Distance to healthy range</span><b id="rDist">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is BMI?</h2>
+  <p>Body mass index (BMI) is a screening number that relates your weight to your height. Health agencies including the CDC and WHO use it as a quick, population-level way to sort adults into weight categories that correlate with health risk. It takes ten seconds to calculate and requires nothing but a scale and a tape measure — which is exactly why it remains the most widely used body metric in the world, despite its well-known limitations.</p>
+  <p>BMI is not a diagnosis. It cannot see how much of your weight is muscle, where your body stores fat, or how fit you are. Treat it as a first data point, and pair it with a <a href="body-fat-calculator.html">body fat percentage estimate</a> and a waist measurement for a much more complete picture.</p>
+
+  <h2>How BMI is calculated</h2>
+  <p>The formula divides weight by height squared. In metric units it is weight in kilograms divided by height in meters squared. For US units, a conversion factor of 703 is applied:</p>
+  <div class="formula">BMI = 703 × weight (lb) ÷ height (in)²<br>BMI = weight (kg) ÷ height (m)²</div>
+  <p>Example: a 5'8" adult weighing 160 lb is 68 inches tall. 160 × 703 ÷ (68 × 68) = <strong>24.3</strong>, which lands at the top of the healthy range.</p>
+
+  <h2>BMI categories for adults</h2>
+  <p>These categories apply to adults 20 and older, and are the same for men and women:</p>
+  <table class="tbl">
+    <thead><tr><th>BMI</th><th>Category</th></tr></thead>
+    <tbody>
+      <tr><td><span class="zone" style="background:var(--under)"></span>Below 18.5</td><td>Underweight</td></tr>
+      <tr><td><span class="zone" style="background:var(--go)"></span>18.5 – 24.9</td><td>Healthy weight</td></tr>
+      <tr><td><span class="zone" style="background:var(--mid)"></span>25.0 – 29.9</td><td>Overweight</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>30.0 – 34.9</td><td>Obesity, Class 1</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>35.0 – 39.9</td><td>Obesity, Class 2</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>40.0 and above</td><td>Obesity, Class 3</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What BMI gets wrong — and how to correct for it</h2>
+  <p>BMI's blind spot is body composition. Muscle is denser than fat, so a 5'10" lifter at 200 lb and a sedentary adult at the same height and weight get the identical BMI of 28.7 — "overweight" — while carrying completely different health risk. The reverse problem also exists: older adults can sit in the "healthy" BMI range while carrying low muscle mass and high body fat.</p>
+  <p>Three quick corrections make the number far more useful:</p>
+  <ul>
+    <li><strong>Add body fat percentage.</strong> The <a href="body-fat-calculator.html">Navy tape method</a> takes two minutes and separates muscle from fat mass.</li>
+    <li><strong>Measure your waist.</strong> A waist over 40 inches (men) or 35 inches (women) signals elevated risk regardless of BMI.</li>
+    <li><strong>Track the trend, not the snapshot.</strong> BMI moving steadily up or down over months tells you more than any single reading.</li>
+  </ul>
+
+  <h2>From BMI to a plan</h2>
+  <p>If your result is outside the healthy range and you want to change it, the sequence is: find your <a href="tdee-calculator.html">TDEE (maintenance calories)</a>, set a modest deficit or surplus from that number, and split those calories into <a href="macro-calculator.html">protein, carbs, and fat targets</a>. A sustainable rate of change is 0.5–1% of body weight per week — faster than that and you're mostly losing water and muscle, not fat.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a healthy BMI for adults?</summary><div class="a"><p>For adults 20 and older, 18.5 to 24.9 is the healthy weight range. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is classified as obesity.</p></div></details>
+    <details><summary>How do I calculate BMI with pounds and inches?</summary><div class="a"><p>Multiply your weight in pounds by 703, then divide by your height in inches squared. At 160 lb and 68 inches: 160 × 703 ÷ 4,624 = 24.3.</p></div></details>
+    <details><summary>Is BMI accurate for muscular people?</summary><div class="a"><p>No — BMI can't tell muscle from fat, so muscular people often read as "overweight" with low body fat. Cross-check with a body fat percentage estimate.</p></div></details>
+    <details><summary>Does BMI differ for men and women?</summary><div class="a"><p>The formula and categories are identical for both. Women naturally carry more body fat at the same BMI, which is one of the index's known limitations.</p></div></details>
+    <details><summary>What BMI is considered obese?</summary><div class="a"><p>30 or higher. Class 1 is 30–34.9, Class 2 is 35–39.9, and Class 3 is 40 and above.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Find the calories you burn per day</span></a>
+      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>See what BMI can't — your composition</span></a>
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Turn calories into protein, carbs &amp; fat</span></a>
+      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>Your resting metabolic rate</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> BMI is a screening tool, not a diagnosis. Results here are for general information — talk to a healthcare provider before making decisions about your weight or health.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true;
+  var LO=14,HI=42,SPAN=HI-LO;
+  function cat(b){
+    if(b<18.5)return{t:"Underweight",c:"var(--under)"};
+    if(b<25)return{t:"Healthy weight",c:"var(--go)"};
+    if(b<30)return{t:"Overweight",c:"var(--mid)"};
+    if(b<35)return{t:"Obesity · Class 1",c:"var(--hot)"};
+    if(b<40)return{t:"Obesity · Class 2",c:"var(--hot)"};
+    return{t:"Obesity · Class 3",c:"var(--hot)"};
+  }
+  function calc(){
+    var hIn,wLb;
+    if(us){
+      hIn=(+$('hft').value||0)*12+(+$('hin').value||0);
+      wLb=+$('wlb').value||0;
+    }else{
+      hIn=(+$('hcm').value||0)/2.54;
+      wLb=(+$('wkg').value||0)*2.20462;
+    }
+    if(hIn<36||wLb<40){$('rNum').textContent="—";$('rCat').innerHTML="";$('rRange').textContent="—";$('rDist').textContent="—";$('rNote').textContent="";return;}
+    var bmi=703*wLb/(hIn*hIn);
+    var c=cat(bmi);
+    $('rNum').textContent=bmi.toFixed(1);
+    $('rCat').innerHTML='<span class="pill" style="background:'+c.c+'">'+c.t+'</span>';
+    var pos=Math.min(Math.max(bmi,LO),HI);
+    $('rMark').style.left=(((pos-LO)/SPAN)*100).toFixed(2)+"%";
+    var loLb=18.5*hIn*hIn/703, hiLb=24.9*hIn*hIn/703;
+    var rng = us ? Math.round(loLb)+" – "+Math.round(hiLb)+" lb" : Math.round(loLb/2.20462)+" – "+Math.round(hiLb/2.20462)+" kg";
+    $('rRange').textContent=rng;
+    var dist="", note="";
+    if(bmi<18.5){var d=loLb-wLb;dist="+"+(us?Math.round(d)+" lb":Math.round(d/2.20462)+" kg")+" to reach it";note="You're below the healthy range. A modest calorie surplus with adequate protein is the standard approach — see the TDEE calculator for your starting number.";}
+    else if(bmi<25){dist="You're in it ✓";note="You're in the healthy range for your height. To maintain, eat at your TDEE; to change body composition, the macro calculator is your next stop.";}
+    else{var d2=wLb-hiLb;dist="−"+(us?Math.round(d2)+" lb":Math.round(d2/2.20462)+" kg")+" to reach it";note="You're above the healthy range. A sustainable pace is 0.5–1% of body weight per week — start from your TDEE and set a moderate deficit.";}
+    $('rDist').textContent=dist;
+    $('rNote').textContent=note;
+  }
+  function setUnits(u){
+    us=u;
+    $('uUS').setAttribute('aria-pressed',u);
+    $('uM').setAttribute('aria-pressed',!u);
+    $('usFields').hidden=!u;
+    $('mFields').hidden=u;
+    calc();
+  }
+  $('uUS').onclick=function(){setUnits(true)};
+  $('uM').onclick=function(){setUnits(false)};
+  ['hft','hin','wlb','hcm','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

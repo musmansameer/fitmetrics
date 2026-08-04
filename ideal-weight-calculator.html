@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideal Weight Calculator — Devine, Robinson, Miller &amp; Hamwi Formulas | FitMetrics</title>
+<meta name="description" content="Free ideal weight calculator. Compare four published formulas (Devine, Robinson, Miller, Hamwi) plus the healthy BMI range for your height, in US or metric units.">
+<link rel="canonical" href="https://fitmetrics.example/ideal-weight-calculator">
+<meta property="og:title" content="Ideal Weight Calculator — Four Formulas Compared">
+<meta property="og:description" content="Your ideal body weight by Devine, Robinson, Miller, and Hamwi, plus the healthy BMI range.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/ideal-weight-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Ideal Weight Calculator","url":"https://fitmetrics.example/ideal-weight-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Ideal body weight calculator comparing the Devine, Robinson, Miller, and Hamwi formulas with the healthy BMI range."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is ideal body weight calculated?","acceptedAnswer":{"@type":"Answer","text":"The classic formulas assign a base weight for 5 feet of height and add a fixed amount per additional inch. Devine, for example, gives men 50 kg plus 2.3 kg per inch over 5 feet, and women 45.5 kg plus 2.3 kg per inch. Different formulas use slightly different constants, which is why results vary by a few pounds."}},
+{"@type":"Question","name":"Which ideal weight formula is most accurate?","acceptedAnswer":{"@type":"Answer","text":"None is more 'correct' — they are statistical conventions, with Devine originally created for drug dosing. The most honest reading is the range across all four formulas together with the healthy BMI band, rather than any single number."}},
+{"@type":"Question","name":"Does ideal weight account for muscle mass?","acceptedAnswer":{"@type":"Answer","text":"No. Height-based formulas ignore body composition entirely, so muscular people will healthily exceed every formula's output. Body fat percentage is the better metric in that case."}},
+{"@type":"Question","name":"Is ideal weight different for men and women?","acceptedAnswer":{"@type":"Answer","text":"Yes — every classic formula uses a lower base weight for women, reflecting average differences in frame and lean mass at the same height."}},
+{"@type":"Question","name":"What if my weight is far from the ideal range?","acceptedAnswer":{"@type":"Answer","text":"Treat the range as a long-term reference, not a deadline. A sustainable approach targets 0.5 to 1 percent of body weight per week using a moderate calorie deficit or surplus set from your TDEE."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html" aria-current="page">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Ideal Weight Calculator</h1>
+    <p class="sub">Four published formulas answer the same question differently — so we show you all of them, plus the healthy BMI range, and let the spread tell the honest story.</p>
+    <p class="reviewed">Devine · Robinson · Miller · Hamwi <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Current weight (lb) <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+            <input id="wlb" type="number" inputmode="decimal" min="50" max="700" placeholder="to compare">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="173">
+          </div>
+          <div class="field">
+            <label for="wkg">Current weight (kg) <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+            <input id="wkg" type="number" inputmode="decimal" min="25" max="320" placeholder="to compare">
+          </div>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Ideal weight range (all formulas)</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Devine</span><b id="rDev">—</b></div>
+          <div class="r-row"><span>Robinson</span><b id="rRob">—</b></div>
+          <div class="r-row"><span>Miller</span><b id="rMil">—</b></div>
+          <div class="r-row"><span>Hamwi</span><b id="rHam">—</b></div>
+          <div class="r-row"><span>Healthy BMI range (18.5–24.9)</span><b id="rBmi">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>Why four formulas instead of one</h2>
+  <p>"Ideal body weight" sounds like a medical fact, but it's a family of statistical conventions. The most famous, the Devine formula (1974), wasn't even created for health guidance — it was built to standardize drug dosages by body size. Robinson (1983) and Miller (1983) revised its constants against actuarial data; Hamwi (1964) predates them all as a clinician's quick rule of thumb. They differ by a few pounds for the same person, and that spread is the point: any single "ideal weight" number carries false precision. The range across all four, cross-checked against the healthy <a href="bmi-calculator.html">BMI</a> band, is the honest answer.</p>
+  <div class="formula">Devine — Men: 50 kg + 2.3 kg per inch over 5 ft · Women: 45.5 kg + 2.3<br>Robinson — Men: 52 + 1.9 · Women: 49 + 1.7<br>Miller — Men: 56.2 + 1.41 · Women: 53.1 + 1.36<br>Hamwi — Men: 48 + 2.7 · Women: 45.5 + 2.2</div>
+
+  <h2>What these formulas can't see</h2>
+  <p>Height-based formulas are blind to composition. A muscular 5'10" lifter can healthily weigh 25 lb above every formula's output; a sedentary person can match Devine exactly while carrying high body fat and low muscle. Frame size, age, and ethnicity all shift what a genuinely healthy weight looks like for an individual. If your result feels wrong for your build, it probably is — check your <a href="body-fat-calculator.html">body fat percentage</a> instead, which measures what weight alone can't.</p>
+
+  <h2>Using the range well</h2>
+  <p>The best use of ideal weight is as a long-horizon reference point, not a target with a deadline. If your current weight is outside the range and you want to move toward it: set a moderate deficit or surplus from your <a href="tdee-calculator.html">TDEE</a>, aim for 0.5–1% of body weight per week, and let <a href="macro-calculator.html">protein targets</a> protect your muscle along the way. People who arrive slowly tend to stay; crash approaches almost always round-trip.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is ideal body weight calculated?</summary><div class="a"><p>Each formula assigns a base weight at 5 ft and adds a fixed amount per inch — Devine adds 2.3 kg/inch, for example. Different constants produce slightly different answers.</p></div></details>
+    <details><summary>Which formula is most accurate?</summary><div class="a"><p>None is definitively "right" — they're conventions. Read the range across all four plus the healthy BMI band.</p></div></details>
+    <details><summary>Does ideal weight account for muscle?</summary><div class="a"><p>No. Muscular people healthily exceed every formula — body fat percentage is the better check.</p></div></details>
+    <details><summary>Why is it different for men and women?</summary><div class="a"><p>Every formula uses a lower base for women, reflecting average lean-mass differences at the same height.</p></div></details>
+    <details><summary>What if I'm far from the range?</summary><div class="a"><p>Treat it as a long-term reference. Move 0.5–1% of body weight per week from a TDEE-based target.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Plan the path to your target weight</span></a>
+      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>The composition check formulas can't do</span></a>
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Your daily calorie burn</span></a>
+      <a class="rel-card" href="bmi-calculator.html"><b>BMI Calculator</b><span>Your weight category by height</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Ideal weight formulas are statistical references, not individual prescriptions. Discuss weight goals with a healthcare provider.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function fmt(kg){return us?Math.round(kg*2.20462)+" lb":Math.round(kg)+" kg"}
+  function calc(){
+    var hIn, cur;
+    if(us){hIn=(+$('hft').value||0)*12+(+$('hin').value||0);cur=(+$('wlb').value||0)/2.20462;}
+    else{hIn=(+$('hcm').value||0)/2.54;cur=+$('wkg').value||0;}
+    if(hIn<48){$('rNum').textContent="—";$('rCat').innerHTML="";['rDev','rRob','rMil','rHam','rBmi'].forEach(function(i){$(i).textContent="—"});$('rNote').textContent="";return;}
+    var over=Math.max(0,hIn-60);
+    var dev=male?50+2.3*over:45.5+2.3*over;
+    var rob=male?52+1.9*over:49+1.7*over;
+    var mil=male?56.2+1.41*over:53.1+1.36*over;
+    var ham=male?48+2.7*over:45.5+2.2*over;
+    var all=[dev,rob,mil,ham];
+    var lo=Math.min.apply(null,all), hi=Math.max.apply(null,all);
+    $('rNum').textContent=fmt(lo)+" – "+fmt(hi);
+    $('rDev').textContent=fmt(dev);
+    $('rRob').textContent=fmt(rob);
+    $('rMil').textContent=fmt(mil);
+    $('rHam').textContent=fmt(ham);
+    var bLo=18.5*hIn*hIn/703/2.20462, bHi=24.9*hIn*hIn/703/2.20462;
+    $('rBmi').textContent=fmt(bLo)+" – "+fmt(bHi);
+    if(cur>20){
+      var mid=(lo+hi)/2, diff=cur-mid;
+      var d=us?Math.round(Math.abs(diff)*2.20462)+" lb":Math.round(Math.abs(diff))+" kg";
+      if(Math.abs(diff)<2.3){$('rCat').innerHTML='<span class="pill" style="background:var(--go)">At the formula range</span>';$('rNote').textContent="You're right at the middle of the formula range for your height.";}
+      else if(diff>0){$('rCat').innerHTML='<span class="pill" style="background:var(--mid)">'+d+' above range midpoint</span>';$('rNote').textContent="Remember: formulas can't see muscle. If you train, check body fat % before treating this as a gap to close.";}
+      else{$('rCat').innerHTML='<span class="pill" style="background:var(--under)">'+d+' below range midpoint</span>';$('rNote').textContent="If gaining is the goal, a 250–500 calorie surplus from your TDEE with adequate protein is the standard approach.";}
+    }else{$('rCat').innerHTML="";$('rNote').textContent="Add your current weight to see how you compare.";}
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['hft','hin','wlb','hcm','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fitmetrics.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://fitmetrics.example/bmi-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://fitmetrics.example/body-fat-calculator</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/lean-body-mass-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://fitmetrics.example/ideal-weight-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://fitmetrics.example/tdee-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://fitmetrics.example/bmr-calculator</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/maintenance-calorie-calculator</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/calorie-deficit-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://fitmetrics.example/calories-burned-walking</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/calories-burned-running</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/calories-burned-cycling</loc><priority>0.7</priority></url>
+  <url><loc>https://fitmetrics.example/steps-to-calories</loc><priority>0.8</priority></url>
+  <url><loc>https://fitmetrics.example/macro-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://fitmetrics.example/protein-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://fitmetrics.example/water-intake-calculator</loc><priority>0.7</priority></url>
+</urlset>

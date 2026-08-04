@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calories Burned Running Calculator — By Weight, Pace &amp; Time | FitMetrics</title>
+<meta name="description" content="Free calculator for calories burned running, from your weight, running pace, and duration — MET-based, with per-mile and per-30-minute breakdowns.">
+<link rel="canonical" href="https://fitmetrics.example/calories-burned-running">
+<meta property="og:title" content="Calories Burned Running Calculator">
+<meta property="og:description" content="How many calories your run burned — by weight, pace, and time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitmetrics.example/calories-burned-running">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitMetrics Calories Burned Running Calculator","url":"https://fitmetrics.example/calories-burned-running","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculates calories burned running from body weight, pace, and duration using MET values."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many calories does running a mile burn?","acceptedAnswer":{"@type":"Answer","text":"Roughly 0.75 to 0.8 calories per pound of body weight per mile — about 120 to 125 calories per mile at 160 pounds. Unlike most exercise, this is nearly pace-independent: running faster burns more per minute but finishes the mile sooner."}},
+{"@type":"Question","name":"How many calories does a 30-minute run burn?","acceptedAnswer":{"@type":"Answer","text":"At an easy 5 mph jog, a 160-pound runner burns roughly 315 calories in 30 minutes; at 7 mph it is closer to 420, and at 9 mph around 490. Body weight scales all of these proportionally."}},
+{"@type":"Question","name":"Does running burn more calories than walking?","acceptedAnswer":{"@type":"Answer","text":"Per minute, substantially more — roughly double to triple. Per mile, running still wins but by a smaller margin, about 25 to 30 percent, because running is mechanically less efficient than walking at covering distance."}},
+{"@type":"Question","name":"Do I keep burning calories after a run?","acceptedAnswer":{"@type":"Answer","text":"Yes, but modestly. The afterburn effect (EPOC) adds roughly 6 to 15 percent of the workout's burn for typical steady runs — meaningful but far smaller than fitness marketing suggests. Hard interval sessions sit at the top of that range."}},
+{"@type":"Question","name":"Why does my watch show different calories than this?","acceptedAnswer":{"@type":"Answer","text":"Watches blend heart rate models with motion data and frequently overestimate, especially in heat or under stress when heart rate rises without extra work. MET-based numbers are conservative and safer to plan nutrition around."}}
+]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="calories-burned-running.html" aria-current="page">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Calories Burned Running</h1>
+    <p class="sub">What your run really cost — from your weight, pace, and minutes on the road, using published MET values with per-mile and per-30-minute breakdowns.</p>
+    <p class="reviewed">Compendium of Physical Activities METs <span class="dot"></span> Reviewed by [Name], Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="field" id="usFields">
+          <label for="wlb">Weight (lb)</label>
+          <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+        </div>
+        <div class="field" id="mFields" hidden>
+          <label for="wkg">Weight (kg)</label>
+          <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+        </div>
+        <div class="field">
+          <label for="pace">Running pace</label>
+          <select id="pace">
+            <option value="8.3" data-mph="5" selected>Easy jog — 5 mph (12:00/mile)</option>
+            <option value="9.8" data-mph="6">Steady — 6 mph (10:00/mile)</option>
+            <option value="11.0" data-mph="7">Moderate — 7 mph (8:34/mile)</option>
+            <option value="11.8" data-mph="8">Quick — 8 mph (7:30/mile)</option>
+            <option value="12.8" data-mph="9">Fast — 9 mph (6:40/mile)</option>
+            <option value="14.5" data-mph="10">Very fast — 10 mph (6:00/mile)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mins">Duration (minutes)</label>
+          <input id="mins" type="number" inputmode="numeric" min="5" max="600" value="30">
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Calories burned</p>
+        <p class="r-num" id="rNum">— <small>cal</small></p>
+        <p class="r-cat"><span class="pill" style="background:var(--go)" id="rPill">This run</span></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Distance covered</span><b id="rDist">—</b></div>
+          <div class="r-row"><span>Per 30 minutes</span><b id="r30">—</b></div>
+          <div class="r-row"><span>Per mile</span><b id="rMile">—</b></div>
+          <div class="r-row"><span>+ Afterburn (EPOC, ~10%)</span><b id="rEpoc">—</b></div>
+        </div>
+        <p class="r-note">Flat-ground estimate. Hills, trails, and interval work push the true cost higher.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>How running burn is calculated</h2>
+  <p>Like our <a href="calories-burned-walking.html">walking calculator</a>, this uses MET values from the Compendium of Physical Activities — the reference dataset behind most exercise research. Running at 5 mph costs about 8.3 METs (8.3× your resting burn); at 10 mph it's 14.5:</p>
+  <div class="formula">Calories = MET × 3.5 × weight (kg) ÷ 200 × minutes</div>
+  <p>Body weight scales everything: at the same pace and time, a 200 lb runner burns 25% more than a 160 lb runner, because every stride lifts and lands more mass.</p>
+
+  <h2>The per-mile rule every runner should know</h2>
+  <p>Running has an unusual property: calories per mile barely change with pace. Faster running burns more per <em>minute</em>, but you finish the mile in fewer minutes — the two nearly cancel. The result is a clean rule of thumb: <strong>roughly 0.75–0.8 calories per pound of body weight per mile</strong>, or about 120 cal/mile at 160 lb. Planning by distance is therefore more reliable than planning by time: a 5-mile route costs what it costs, whether you're fresh and fast or tired and slow.</p>
+
+  <h2>Running vs walking, honestly</h2>
+  <p>Per minute, running roughly doubles or triples walking's burn — that's its real advantage when time is short. Per mile the gap narrows to ~25–30%, because walking is mechanically the more efficient way to cover ground. The practical takeaway isn't that one is better: running is the time-efficient tool, walking is the recovery-free daily volume tool, and a <a href="calorie-deficit-calculator.html">deficit</a> protected by both beats either alone.</p>
+
+  <h2>The afterburn, without the marketing</h2>
+  <p>EPOC — the elevated burn after you stop — is real but routinely oversold. For steady runs it adds roughly 6–15% of the session's cost (shown in the results panel at 10%); hard intervals reach the top of that range. It's a nice bonus on top of your <a href="tdee-calculator.html">TDEE</a>, not a second workout. If your watch claims dramatically more than the numbers here, trust the conservative figure when deciding how much to eat — heart-rate-based estimates inflate in heat, stress, and dehydration.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>Calories burned running a mile?</summary><div class="a"><p>~0.75–0.8 cal per lb of body weight — about 120 cal/mile at 160 lb, nearly regardless of pace.</p></div></details>
+    <details><summary>Calories in a 30-minute run?</summary><div class="a"><p>~315 cal at 5 mph for 160 lb; ~420 at 7 mph; ~490 at 9 mph.</p></div></details>
+    <details><summary>Does running beat walking?</summary><div class="a"><p>Per minute, by 2–3×; per mile, by ~25–30%. Different tools for different jobs.</p></div></details>
+    <details><summary>Is the afterburn real?</summary><div class="a"><p>Yes — roughly 6–15% extra for typical runs. Real, modest, not a second workout.</p></div></details>
+    <details><summary>Why does my watch disagree?</summary><div class="a"><p>HR-based models often overestimate. Plan nutrition on the conservative MET number.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="calories-burned-walking.html"><b>Calories Burned Walking</b><span>The daily-volume counterpart</span></a>
+      <a class="rel-card" href="calories-burned-cycling.html"><b>Calories Burned Cycling</b><span>Joint-friendly alternative</span></a>
+      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Your full daily burn</span></a>
+      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Fuel the training</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Exercise energy costs are population estimates. Clear new training programs with a professional if you have health conditions.</p>
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="body-fat-calculator.html">Body Fat Calculator</a>
+      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
+      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="tdee-calculator.html">TDEE Calculator</a>
+      <a href="bmr-calculator.html">BMR Calculator</a>
+      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
+      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="calories-burned-walking.html">Calories Burned Walking</a>
+      <a href="calories-burned-running.html">Calories Burned Running</a>
+      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
+      <a href="steps-to-calories.html">Steps to Calories</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="macro-calculator.html">Macro Calculator</a>
+      <a href="protein-calculator.html">Protein Calculator</a>
+      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true;
+  function calc(){
+    var lb = us ? (+$('wlb').value||0) : (+$('wkg').value||0)*2.20462;
+    var kg=lb/2.20462;
+    var sel=$('pace'), met=+sel.value, mph=+sel.options[sel.selectedIndex].dataset.mph;
+    var mins=+$('mins').value||0;
+    if(lb<40||mins<1){$('rNum').innerHTML="— <small>cal</small>";['rDist','r30','rMile','rEpoc'].forEach(function(i){$(i).textContent="—"});return;}
+    var cal=met*3.5*kg/200*mins;
+    var miles=mph*mins/60;
+    $('rNum').innerHTML=Math.round(cal)+" <small>cal</small>";
+    $('rPill').textContent=mins+" min at "+mph+" mph";
+    $('rDist').textContent=miles.toFixed(2)+" mi ("+(miles*1.60934).toFixed(2)+" km)";
+    $('r30').textContent=Math.round(met*3.5*kg/200*30)+" cal";
+    $('rMile').textContent=miles>0?Math.round(cal/miles)+" cal":"—";
+    $('rEpoc').textContent="~"+Math.round(cal*0.10)+" cal";
+  }
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  ['wlb','wkg','mins'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('pace').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
