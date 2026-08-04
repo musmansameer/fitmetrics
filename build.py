@@ -33,6 +33,16 @@ CLUSTERS = [
     ]),
 ]
 
+# Trust / company pages — shown in the footer and crawlable from every page.
+TRUST = [
+    ("about.html",              "About"),
+    ("methodology.html",        "How we calculate"),
+    ("contact.html",            "Contact"),
+    ("medical-disclaimer.html", "Medical disclaimer"),
+    ("privacy-policy.html",     "Privacy policy"),
+    ("terms.html",              "Terms of use"),
+]
+
 BRAND = "FitMetrics"
 
 
@@ -69,6 +79,8 @@ def foot_html():
     for label, _full, _lede, items in CLUSTERS:
         links = "\n".join(f'      <a href="{href}">{name}</a>' for href, name, _d in items)
         cols.append(f'    <div>\n      <h4>{label}</h4>\n{links}\n    </div>')
+    trust = "\n".join(f'      <a href="{href}">{name}</a>' for href, name in TRUST)
+    cols.append(f'    <div>\n      <h4>Site</h4>\n{trust}\n    </div>')
     cols = "\n".join(cols)
     return f'''<footer class="site-foot">
   <div class="foot-in">
@@ -82,15 +94,31 @@ def foot_html():
 </footer>'''
 
 
+HEAD_RE = re.compile(r'<header class="site-head">.*?</header>', re.S)
+FOOT_RE = re.compile(r'<footer class="site-foot">.*?</footer>', re.S)
+
+
 def main():
     foot = foot_html()
     for path in sorted(glob.glob("*.html")):
         s = open(path).read()
-        if "<!--NAVHERE-->" not in s:
-            print("  skip (no placeholder):", path)
+        nav = nav_html(os.path.basename(path))
+
+        # First build uses the placeholders; every rebuild after that
+        # replaces the block that is already in the file.
+        if "<!--NAVHERE-->" in s:
+            s = s.replace("<!--NAVHERE-->", nav)
+        elif HEAD_RE.search(s):
+            s = HEAD_RE.sub(lambda m: nav, s, count=1)
+        else:
+            print("  skip (no header):", path)
             continue
-        s = s.replace("<!--NAVHERE-->", nav_html(os.path.basename(path)))
-        s = s.replace("<!--FOOTHERE-->", foot)
+
+        if "<!--FOOTHERE-->" in s:
+            s = s.replace("<!--FOOTHERE-->", foot)
+        elif FOOT_RE.search(s):
+            s = FOOT_RE.sub(lambda m: foot, s, count=1)
+
         if "nav.js" not in s:
             s = s.replace("</body>", '<script src="nav.js"></script>\n</body>')
         open(path, "w").write(s)

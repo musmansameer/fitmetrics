@@ -16,4 +16,10 @@
   <url><loc>https://fitmetrics.example/macro-calculator</loc><priority>0.9</priority></url>
   <url><loc>https://fitmetrics.example/protein-calculator</loc><priority>0.9</priority></url>
   <url><loc>https://fitmetrics.example/water-intake-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://fitmetrics.example/about</loc><priority>0.5</priority></url>
+  <url><loc>https://fitmetrics.example/methodology</loc><priority>0.6</priority></url>
+  <url><loc>https://fitmetrics.example/contact</loc><priority>0.4</priority></url>
+  <url><loc>https://fitmetrics.example/medical-disclaimer</loc><priority>0.4</priority></url>
+  <url><loc>https://fitmetrics.example/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://fitmetrics.example/terms</loc><priority>0.3</priority></url>
 </urlset>

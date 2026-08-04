@@ -122,7 +122,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 /* Disclaimer + footer */
 .disclaim{max-width:760px;margin:36px auto 0;padding:14px 18px;background:#EEF3F0;border-left:4px solid var(--mid);border-radius:8px;font-size:.84rem;color:#41504B}
 .site-foot{background:var(--ink);color:#AFC2BB;margin-top:48px}
-.foot-in{max-width:1080px;margin:0 auto;padding:30px 20px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:22px;font-size:.86rem}
+.foot-in{max-width:1080px;margin:0 auto;padding:30px 20px;display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:22px;font-size:.86rem}
+@media(max-width:1000px){.foot-in{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:860px){.foot-in{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.foot-in{grid-template-columns:1fr}}
 .foot-in h4{font-family:var(--display);color:#fff;font-size:.95rem;margin-bottom:10px}
