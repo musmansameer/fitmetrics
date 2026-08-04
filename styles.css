@@ -31,9 +31,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .logo{font-family:var(--display);font-weight:700;font-size:1.25rem;color:#fff;text-decoration:none;letter-spacing:-.02em}
 .logo b{color:var(--go)}
 .site-nav{display:flex;gap:4px;flex-wrap:wrap}
-.site-nav a{color:#CBD8D3;text-decoration:none;font-size:.86rem;padding:6px 10px;border-radius:8px}
-.site-nav a:hover{background:rgba(255,255,255,.1);color:#fff}
-.site-nav a[aria-current="page"]{background:var(--go);color:#fff;font-weight:600}
+.site-nav>a{color:#CBD8D3;text-decoration:none;font-size:.86rem;padding:6px 10px;border-radius:8px}
+.site-nav>a:hover{background:rgba(255,255,255,.1);color:#fff}
+.site-nav>a[aria-current="page"]{background:var(--go);color:#fff;font-weight:600}
 
 /* Layout */
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -138,11 +138,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .nav-btn .car{font-size:.7em;opacity:.7}
 .nav-btn:hover,.nav-group.open .nav-btn{background:rgba(255,255,255,.1);color:#fff}
 .mega{position:absolute;top:calc(100% + 6px);left:0;min-width:290px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 44px rgba(16,34,30,.2);padding:8px;display:none;z-index:60}
+/* invisible bridge across the 6px gap so the cursor never leaves the hover area */
+.mega::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
 .nav-group.open .mega{display:block}
 @media(hover:hover) and (min-width:861px){.nav-group:hover .mega{display:block}}
+/* last dropdown would run off the right edge — anchor it to the right instead */
+.nav-group:last-of-type .mega{left:auto;right:0}
 .mega a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
 .mega a span{display:block;font-weight:400;font-size:.77rem;color:var(--muted);margin-top:1px}
-.mega a:hover{background:var(--paper)}
+.mega a:hover{background:#E8F0EC;color:var(--ink)}
+.mega a:hover span{color:#4A5B56}
 .mega a[aria-current="page"]{background:#E7F5EF;color:var(--go-dark)}
 .nav-all{color:#CBD8D3;text-decoration:none;font-size:.86rem;padding:7px 10px;border-radius:8px}
 .nav-all:hover{background:rgba(255,255,255,.1);color:#fff}
@@ -153,9 +158,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   .site-nav.open{display:flex}
   .nav-btn{width:100%;justify-content:space-between;padding:11px 10px;font-size:.95rem}
   .mega{position:static;box-shadow:none;border:0;background:rgba(255,255,255,.06);border-radius:10px;margin:2px 0 6px}
+  .mega::before{display:none}
+  .nav-group:last-of-type .mega{right:auto}
   .mega a{color:#E8F2EE}
   .mega a span{color:#9FB4AC}
-  .mega a:hover{background:rgba(255,255,255,.08)}
+  .mega a:hover{background:rgba(255,255,255,.08);color:#fff}
+  .mega a:hover span{color:#9FB4AC}
   .mega a[aria-current="page"]{background:rgba(14,159,110,.25);color:#fff}
   .nav-all{padding:11px 10px;font-size:.95rem}
 }
