@@ -185,3 +185,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .hub-note h2{font-family:var(--display);font-size:1.3rem;margin-bottom:8px}
 .hub-note p{color:#33423D;margin-bottom:10px}
 #rWarn{color:var(--hot);font-weight:600;margin-top:8px}
+
+/* Cookie consent banner */
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:999;max-width:560px;margin:0 auto;background:var(--ink);color:#EAF2EE;border-radius:var(--radius);padding:18px 20px;box-shadow:0 12px 40px rgba(16,34,30,.35);font-size:.95rem;line-height:1.5}
+.cookie-bar p{margin:0 0 14px}
+.cookie-bar a{color:#7FE3BC;text-decoration:underline}
+.cookie-btns{display:flex;gap:10px;justify-content:flex-end}
+.cookie-btns button{font-family:var(--display);font-size:.95rem;font-weight:600;border-radius:10px;padding:10px 22px;cursor:pointer}
+.cookie-accept{background:var(--go);border:1.5px solid var(--go);color:#fff}
+.cookie-accept:hover{background:var(--go-dark)}
+.cookie-reject{background:transparent;border:1.5px solid #5B6B66;color:#EAF2EE}
+.cookie-reject:hover{border-color:#EAF2EE}
+.cookie-settings{background:none;border:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+@media (max-width:560px){.cookie-btns{justify-content:stretch}.cookie-btns button{flex:1}}
