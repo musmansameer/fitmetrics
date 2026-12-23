@@ -52,7 +52,7 @@ def nav_html(current):
         links = []
         for href, name, desc in items:
             cur = ' aria-current="page"' if href == current else ''
-            links.append(f'        <a href="{href}"{cur}>{name}<span>{desc}</span></a>')
+            links.append(f'        <a href="/{href[:-5]}"{cur}>{name}<span>{desc}</span></a>')
         links = "\n".join(links)
         groups.append(
             f'      <div class="nav-group">\n'
@@ -77,9 +77,9 @@ def nav_html(current):
 def foot_html():
     cols = []
     for label, _full, _lede, items in CLUSTERS:
-        links = "\n".join(f'      <a href="{href}">{name}</a>' for href, name, _d in items)
+        links = "\n".join(f'      <a href="/{href[:-5]}">{name}</a>' for href, name, _d in items)
         cols.append(f'    <div>\n      <h4>{label}</h4>\n{links}\n    </div>')
-    trust = "\n".join(f'      <a href="{href}">{name}</a>' for href, name in TRUST)
+    trust = "\n".join(f'      <a href="/{href[:-5]}">{name}</a>' for href, name in TRUST)
     cols.append(f'    <div>\n      <h4>Site</h4>\n{trust}\n    </div>')
     cols = "\n".join(cols)
     return f'''<footer class="site-foot">

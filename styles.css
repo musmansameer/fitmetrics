@@ -184,3 +184,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .hub-note .inner{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
 .hub-note h2{font-family:var(--display);font-size:1.3rem;margin-bottom:8px}
 .hub-note p{color:#33423D;margin-bottom:10px}
+#rWarn{color:var(--hot);font-weight:600;margin-top:8px}
