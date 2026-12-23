@@ -209,3 +209,22 @@
     a.insertBefore(ic,a.firstChild);
   });
 })();
+
+/* Guides link in nav + footer */
+(function(){
+  var nav=document.querySelector('.site-nav');
+  if(nav&&!nav.querySelector('a[href="/guides"]')){
+    var a=document.createElement('a');
+    a.className='nav-all'; a.href='/guides'; a.textContent='Guides';
+    if(location.pathname==='/guides'||location.pathname.indexOf('/guides/')===0)a.setAttribute('aria-current','page');
+    nav.appendChild(a);
+  }
+  document.querySelectorAll('.foot-in > div').forEach(function(col){
+    var h=col.querySelector('h4');
+    if(h&&h.textContent.trim()==='Site'&&!col.querySelector('a[href="/guides"]')){
+      var a=document.createElement('a');
+      a.href='/guides'; a.textContent='Guides';
+      col.insertBefore(a,col.children[1]||null);
+    }
+  });
+})();

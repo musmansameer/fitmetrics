@@ -266,3 +266,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .card-tag{position:absolute;top:14px;right:14px;font-family:var(--display);font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--acc-bg,#EEF3F0);color:var(--acc,var(--go-dark))}
 .cluster-sec .eyebrow{color:var(--acc,var(--go-dark))}
 .mega a .mega-ic{display:inline-flex;vertical-align:-3px;margin-right:7px;color:var(--acc,var(--go-dark))}
+
+/* ===== Guides ===== */
+.crumbs{font-size:.84rem;color:var(--muted);padding:20px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--go-dark);text-decoration:underline}
+.guide-cta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--ink);color:#EAF2EE;border-radius:var(--radius);padding:20px 22px;margin:26px 0}
+.guide-cta b{font-family:var(--display);font-size:1.08rem;display:block}
+.guide-cta span{font-size:.9rem;color:#B9CCC4}
+.guide-cta a{background:var(--go);color:#fff;text-decoration:none;font-family:var(--display);font-weight:600;padding:11px 20px;border-radius:10px;white-space:nowrap}
+.guide-cta a:hover{background:var(--go-dark)}
+.refs{font-size:.88rem;color:var(--muted)}
+.refs li{margin-bottom:4px}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:16px}
