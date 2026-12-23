@@ -92,3 +92,56 @@
     base.appendChild(sep); base.appendChild(link);
   }
 })();
+
+/* Layout polish: favicon, table scroll wrap, homepage search, mobile sticky result. */
+(function(){
+  if(!document.querySelector('link[rel="icon"]')){
+    var fav=document.createElement('link');
+    fav.rel='icon'; fav.type='image/svg+xml'; fav.href='/favicon.svg';
+    document.head.appendChild(fav);
+  }
+  document.querySelectorAll('table.tbl').forEach(function(t){
+    if(t.parentElement.classList.contains('tbl-wrap'))return;
+    var w=document.createElement('div'); w.className='tbl-wrap';
+    t.parentNode.insertBefore(w,t); w.appendChild(t);
+  });
+  var search=document.getElementById('calcSearch');
+  if(search){
+    var cards=[].slice.call(document.querySelectorAll('.cluster-sec .rel-card'));
+    var sections=[].slice.call(document.querySelectorAll('.cluster-sec'));
+    var none=document.getElementById('noResults');
+    search.addEventListener('input',function(){
+      var q=search.value.trim().toLowerCase(), any=false;
+      cards.forEach(function(c){
+        var hit=!q||c.textContent.toLowerCase().indexOf(q)>-1;
+        c.style.display=hit?'':'none'; if(hit)any=true;
+      });
+      sections.forEach(function(s){
+        var visible=[].some.call(s.querySelectorAll('.rel-card'),function(c){return c.style.display!=='none';});
+        s.style.display=visible?'':'none';
+      });
+      if(none)none.style.display=any?'none':'block';
+    });
+  }
+  var result=document.querySelector('.calc-result'), num=document.getElementById('rNum');
+  if(result&&num){
+    var label=result.querySelector('.r-label'), cat=document.getElementById('rCat');
+    var bar=document.createElement('div');
+    bar.className='sticky-result'; bar.setAttribute('aria-hidden','true');
+    bar.innerHTML='<span class="sr-label"></span><span class="sr-num"></span><span class="sr-cat"></span>';
+    document.body.appendChild(bar);
+    document.body.classList.add('has-sticky-result');
+    function sync(){
+      bar.querySelector('.sr-label').textContent=label?label.textContent:'Result';
+      bar.querySelector('.sr-num').textContent=num.textContent.trim();
+      bar.querySelector('.sr-cat').textContent=cat?cat.textContent.trim():'';
+    }
+    sync();
+    new MutationObserver(sync).observe(result,{subtree:true,childList:true,characterData:true});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){
+        bar.classList.toggle('show',!es[0].isIntersecting);
+      },{threshold:0.15}).observe(result);
+    }else{bar.classList.add('show');}
+  }
+})();
