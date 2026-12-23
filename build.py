@@ -13,23 +13,30 @@ CLUSTERS = [
         ("body-fat-calculator.html",      "Body Fat Calculator",        "Navy tape method, no equipment"),
         ("lean-body-mass-calculator.html","Lean Body Mass Calculator",  "Everything you weigh that isn't fat"),
         ("ideal-weight-calculator.html",  "Ideal Weight Calculator",    "Four formulas, honestly compared"),
+        ("waist-ratio-calculator.html",   "Waist Ratio Calculator",     "Waist-to-hip &amp; waist-to-height"),
     ]),
     ("Calories", "Calories &amp; metabolism", "How much energy your body actually uses in a day.", [
         ("tdee-calculator.html",                "TDEE Calculator",            "Total daily energy expenditure"),
         ("bmr-calculator.html",                 "BMR Calculator",             "Your resting metabolic rate"),
         ("maintenance-calorie-calculator.html", "Maintenance Calories",       "Calories to stay the same weight"),
         ("calorie-deficit-calculator.html",     "Calorie Deficit Calculator", "Daily target &amp; goal date"),
+        ("calorie-surplus-calculator.html",     "Calorie Surplus Calculator", "Eat to gain, with a goal date"),
     ]),
     ("Activity", "Activity &amp; burn", "What your walking, running, and riding actually cost.", [
         ("calories-burned-walking.html", "Calories Burned Walking", "By weight, pace &amp; time"),
         ("calories-burned-running.html", "Calories Burned Running", "Per mile and per session"),
         ("calories-burned-cycling.html", "Calories Burned Cycling", "Road or stationary riding"),
         ("steps-to-calories.html",       "Steps to Calories",       "Convert your daily step count"),
+        ("running-pace-calculator.html",  "Running Pace Calculator",  "Pace, splits &amp; race projections"),
+        ("heart-rate-zone-calculator.html","Heart Rate Zone Calculator","Your five training zones in bpm"),
     ]),
     ("Nutrition", "Nutrition &amp; intake", "Turning calorie targets into food you can actually eat.", [
         ("macro-calculator.html",       "Macro Calculator",       "Protein, carbs &amp; fat in grams"),
         ("protein-calculator.html",     "Protein Calculator",     "Daily grams by goal"),
         ("water-intake-calculator.html","Water Intake Calculator","Daily hydration target"),
+    ]),
+    ("Strength", "Strength &amp; lifting", "What the bar is telling you, in numbers you can program.", [
+        ("one-rep-max-calculator.html", "One Rep Max Calculator", "Estimate your max from any set"),
     ]),
 ]
 
