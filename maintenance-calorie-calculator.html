@@ -36,36 +36,36 @@
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
-        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
-        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
-        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
-        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
-        <a href="maintenance-calorie-calculator.html" aria-current="page">Maintenance Calories<span>Calories to stay the same weight</span></a>
-        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator" aria-current="page">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
-        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
-        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
-        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
-        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
-        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
         </div>
       </div>
       <a class="nav-all" href="/">All calculators</a>
@@ -133,6 +133,7 @@
       <div class="calc-result" aria-live="polite">
         <p class="r-label">Your maintenance calories</p>
         <p class="r-num" id="rNum">— <small>cal/day</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
         <p class="r-cat"><span class="pill" style="background:var(--go)">Weight stays stable here</span></p>
         <div class="r-rows">
           <div class="r-row"><span>Per week</span><b id="rWk">—</b></div>
@@ -147,7 +148,7 @@
 
 <article class="content">
   <h2>What "maintenance" really means</h2>
-  <p>Maintenance calories are the intake at which energy in equals energy out — the level where your weight neither rises nor falls. It's the same quantity the <a href="tdee-calculator.html">TDEE calculator</a> estimates; "maintenance" is simply the goal-framed name for it. Everything in nutrition planning hangs off this number: a <a href="calorie-deficit-calculator.html">cut</a> is maintenance minus something, a bulk is maintenance plus something, and a diet break is maintenance itself.</p>
+  <p>Maintenance calories are the intake at which energy in equals energy out — the level where your weight neither rises nor falls. It's the same quantity the <a href="/tdee-calculator">TDEE calculator</a> estimates; "maintenance" is simply the goal-framed name for it. Everything in nutrition planning hangs off this number: a <a href="/calorie-deficit-calculator">cut</a> is maintenance minus something, a bulk is maintenance plus something, and a diet break is maintenance itself.</p>
 
   <h2>The estimate vs your true maintenance</h2>
   <p>The formula gets you close — typically within 10% — but your <em>true</em> maintenance is found empirically, and the process takes three weeks: eat the calculated number consistently, weigh yourself each morning, and compare weekly averages. Flat trend? The number is yours. Drifting up or down by more than half a pound a week? Adjust intake 100–200 calories in the opposite direction and re-test. This one-time calibration turns every future cut and bulk from guesswork into arithmetic.</p>
@@ -156,7 +157,7 @@
   <p>Eating at maintenance deliberately is one of the most underused tools in fitness. After a long cut, a 2–6 week maintenance phase lets weight stabilize, hunger hormones and training energy recover, and dramatically cuts rebound risk compared with celebrating straight back into surplus. Lifters use maintenance phases between bulk and cut cycles for the same reason. And for anyone happy with their weight, maintenance paired with progressive training is body recomposition's slow-but-real path — losing fat and gaining muscle at a stable scale weight.</p>
 
   <h2>Why your maintenance won't sit still</h2>
-  <p>Maintenance scales with the body it maintains. Lose 15 lb and it drops — the main reason diets "stop working" on old numbers. Gain muscle and it rises, since lean tissue burns more at rest (see <a href="lean-body-mass-calculator.html">lean body mass</a>). Activity changes move it immediately. Recalculate here after every 10–15 lb of change or any lifestyle shift, and treat the output as this season's number, not a lifetime constant.</p>
+  <p>Maintenance scales with the body it maintains. Lose 15 lb and it drops — the main reason diets "stop working" on old numbers. Gain muscle and it rises, since lean tissue burns more at rest (see <a href="/lean-body-mass-calculator">lean body mass</a>). Activity changes move it immediately. Recalculate here after every 10–15 lb of change or any lifestyle shift, and treat the output as this season's number, not a lifetime constant.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -170,10 +171,10 @@
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
-      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Maintenance minus a plan</span></a>
-      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Split maintenance into P/C/F</span></a>
-      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Cut &amp; bulk targets in one view</span></a>
-      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>The resting share, isolated</span></a>
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>Maintenance minus a plan</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Split maintenance into P/C/F</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Cut &amp; bulk targets in one view</span></a>
+      <a class="rel-card" href="/bmr-calculator"><b>BMR Calculator</b><span>The resting share, isolated</span></a>
     </div>
   </section>
 </article>
@@ -188,39 +189,39 @@
     </div>
     <div>
       <h4>Body</h4>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="body-fat-calculator.html">Body Fat Calculator</a>
-      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
-      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
     </div>
     <div>
       <h4>Calories</h4>
-      <a href="tdee-calculator.html">TDEE Calculator</a>
-      <a href="bmr-calculator.html">BMR Calculator</a>
-      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
-      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
     </div>
     <div>
       <h4>Activity</h4>
-      <a href="calories-burned-walking.html">Calories Burned Walking</a>
-      <a href="calories-burned-running.html">Calories Burned Running</a>
-      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
-      <a href="steps-to-calories.html">Steps to Calories</a>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
     </div>
     <div>
       <h4>Nutrition</h4>
-      <a href="macro-calculator.html">Macro Calculator</a>
-      <a href="protein-calculator.html">Protein Calculator</a>
-      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
     </div>
     <div>
       <h4>Site</h4>
-      <a href="about.html">About</a>
-      <a href="methodology.html">How we calculate</a>
-      <a href="contact.html">Contact</a>
-      <a href="medical-disclaimer.html">Medical disclaimer</a>
-      <a href="privacy-policy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
     </div>
   </div>
   <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
@@ -229,11 +230,29 @@
 (function(){
   var $=function(id){return document.getElementById(id)};
   var us=true, male=true;
+  
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
   function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
     var kg,cm,age=+$('age').value||0,f=+$('act').value;
     if(us){cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;kg=(+$('wlb').value||0)/2.20462;}
     else{cm=+$('hcm').value||0;kg=+$('wkg').value||0;}
-    if(kg<20||cm<90||age<10){$('rNum').innerHTML="— <small>cal/day</small>";$('rWk').textContent=$('rBmr').textContent=$('rAct').textContent="—";return;}
+    if(kg<20||kg>320||cm<90||cm>240||age<10||age>100){warn();$('rNum').innerHTML="— <small>cal/day</small>";$('rWk').textContent=$('rBmr').textContent=$('rAct').textContent="—";return;}
     var bmr=10*kg+6.25*cm-5*age+(male?5:-161);
     var tdee=bmr*f;
     $('rNum').innerHTML=Math.round(tdee).toLocaleString()+" <small>cal/day</small>";
@@ -242,7 +261,7 @@
     $('rAct').textContent=Math.round(tdee-bmr).toLocaleString()+" cal ("+Math.round((tdee-bmr)/tdee*100)+"%)";
   }
   function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
-  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
   seg('sM','sF',function(v){male=v});
   ['age','hft','hin','wlb','hcm','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
   $('act').addEventListener('change',calc);

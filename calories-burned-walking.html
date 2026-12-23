@@ -36,36 +36,36 @@
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
-        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
-        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
-        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
-        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
-        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
-        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="calories-burned-walking.html" aria-current="page">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
-        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
-        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
-        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/calories-burned-walking" aria-current="page">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
-        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
-        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
         </div>
       </div>
       <a class="nav-all" href="/">All calculators</a>
@@ -114,6 +114,7 @@
       <div class="calc-result" aria-live="polite">
         <p class="r-label">Calories burned</p>
         <p class="r-num" id="rNum">— <small>cal</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
         <p class="r-cat"><span class="pill" style="background:var(--go)" id="rPill">This walk</span></p>
         <div class="r-rows">
           <div class="r-row"><span>Distance covered</span><b id="rDist">—</b></div>
@@ -141,10 +142,10 @@
   </ul>
 
   <h2>Walking's quiet superpower for weight loss</h2>
-  <p>No single walk burns impressive numbers — that's the wrong lens. Walking's edge is that it's repeatable daily with zero recovery cost, doesn't spike hunger the way hard cardio can, and stacks: a 45-minute daily walk adds roughly 1,300–1,600 calories a week to your <a href="tdee-calculator.html">TDEE</a> at typical weights — close to half a pound of fat weekly, from an activity you can sustain indefinitely. That reliability is why walking volume is the first lever coaches pull to protect a <a href="calorie-deficit-calculator.html">calorie deficit</a> without cutting food further.</p>
+  <p>No single walk burns impressive numbers — that's the wrong lens. Walking's edge is that it's repeatable daily with zero recovery cost, doesn't spike hunger the way hard cardio can, and stacks: a 45-minute daily walk adds roughly 1,300–1,600 calories a week to your <a href="/tdee-calculator">TDEE</a> at typical weights — close to half a pound of fat weekly, from an activity you can sustain indefinitely. That reliability is why walking volume is the first lever coaches pull to protect a <a href="/calorie-deficit-calculator">calorie deficit</a> without cutting food further.</p>
 
   <h2>About your tracker's bigger number</h2>
-  <p>Validation studies consistently find wrist trackers overestimate walking burn — often by 20–50%. If you eat back tracker calories, that error quietly erases deficits. MET math runs conservative; when planning nutrition, the smaller number is the safer one to trust. Counting steps instead? The <a href="steps-to-calories.html">steps-to-calories converter</a> works the same math from your step count.</p>
+  <p>Validation studies consistently find wrist trackers overestimate walking burn — often by 20–50%. If you eat back tracker calories, that error quietly erases deficits. MET math runs conservative; when planning nutrition, the smaller number is the safer one to trust. Counting steps instead? The <a href="/steps-to-calories">steps-to-calories converter</a> works the same math from your step count.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -158,10 +159,10 @@
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
-      <a class="rel-card" href="steps-to-calories.html"><b>Steps to Calories</b><span>Same math, from your step count</span></a>
-      <a class="rel-card" href="calories-burned-running.html"><b>Calories Burned Running</b><span>When the walk becomes a run</span></a>
-      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Where this burn fits in your day</span></a>
-      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Put the burn to work</span></a>
+      <a class="rel-card" href="/steps-to-calories"><b>Steps to Calories</b><span>Same math, from your step count</span></a>
+      <a class="rel-card" href="/calories-burned-running"><b>Calories Burned Running</b><span>When the walk becomes a run</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Where this burn fits in your day</span></a>
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>Put the burn to work</span></a>
     </div>
   </section>
 </article>
@@ -176,39 +177,39 @@
     </div>
     <div>
       <h4>Body</h4>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="body-fat-calculator.html">Body Fat Calculator</a>
-      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
-      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
     </div>
     <div>
       <h4>Calories</h4>
-      <a href="tdee-calculator.html">TDEE Calculator</a>
-      <a href="bmr-calculator.html">BMR Calculator</a>
-      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
-      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
     </div>
     <div>
       <h4>Activity</h4>
-      <a href="calories-burned-walking.html">Calories Burned Walking</a>
-      <a href="calories-burned-running.html">Calories Burned Running</a>
-      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
-      <a href="steps-to-calories.html">Steps to Calories</a>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
     </div>
     <div>
       <h4>Nutrition</h4>
-      <a href="macro-calculator.html">Macro Calculator</a>
-      <a href="protein-calculator.html">Protein Calculator</a>
-      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
     </div>
     <div>
       <h4>Site</h4>
-      <a href="about.html">About</a>
-      <a href="methodology.html">How we calculate</a>
-      <a href="contact.html">Contact</a>
-      <a href="medical-disclaimer.html">Medical disclaimer</a>
-      <a href="privacy-policy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
     </div>
   </div>
   <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
@@ -217,12 +218,30 @@
 (function(){
   var $=function(id){return document.getElementById(id)};
   var us=true;
+  
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
   function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
     var lb = us ? (+$('wlb').value||0) : (+$('wkg').value||0)*2.20462;
     var kg=lb/2.20462;
     var sel=$('pace'), met=+sel.value, mph=+sel.options[sel.selectedIndex].dataset.mph;
     var mins=+$('mins').value||0;
-    if(lb<40||mins<1){$('rNum').innerHTML="— <small>cal</small>";['rDist','r30','rMile','rSteps'].forEach(function(i){$(i).textContent="—"});return;}
+    if(lb<40||lb>710||mins<1||mins>1440){warn();$('rNum').innerHTML="— <small>cal</small>";['rDist','r30','rMile','rSteps'].forEach(function(i){$(i).textContent="—"});return;}
     var cal=met*3.5*kg/200*mins;
     var miles=mph*mins/60;
     $('rNum').innerHTML=Math.round(cal)+" <small>cal</small>";
@@ -233,7 +252,7 @@
     $('rSteps').textContent="~"+Math.round(miles*2100).toLocaleString();
   }
   function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
-  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
   ['wlb','wkg','mins'].forEach(function(id){$(id).addEventListener('input',calc)});
   $('pace').addEventListener('change',calc);
   calc();
