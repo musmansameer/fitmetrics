@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running Pace Calculator — Pace, Speed & Race Projections | FitMetrics</title>
+<meta name="description" content="Free running pace calculator. Enter distance and time to get pace per mile and per km, speed, and projected 5K, 10K, half marathon and marathon finish times.">
+<link rel="canonical" href="https://fitbodymetric.com/running-pace-calculator">
+<meta property="og:title" content="Running Pace Calculator — Pace & Projections">
+<meta property="og:description" content="Pace per mile and km, speed, and race-time projections from any run.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/running-pace-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitMetrics Running Pace Calculator", "url": "https://fitbodymetric.com/running-pace-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Running pace calculator converting distance and time into pace, speed, and projected race finish times."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate running pace?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your total time by the distance. A 27-minute 3-mile run is 9:00 per mile. This calculator does it for miles or kilometres and shows both, plus your speed in mph and km/h."}}, {"@type": "Question", "name": "What is a good running pace?", "acceptedAnswer": {"@type": "Answer", "text": "It depends entirely on experience and distance. Many recreational runners train between 9:00 and 11:00 per mile; a sub-30-minute 5K means about 9:39 per mile, and a 4-hour marathon about 9:09 per mile. Your easy pace should feel conversational whatever the number."}}, {"@type": "Question", "name": "Can I predict my marathon time from a 5K?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly, but not by simple multiplication \u2014 pace slows as distance grows. This calculator's projections apply a standard fatigue slowdown, so a fast 5K projects a realistic marathon rather than a fantasy one. Long-run training still decides the real result."}}, {"@type": "Question", "name": "How do I convert pace per mile to pace per km?", "acceptedAnswer": {"@type": "Answer", "text": "Divide by 1.609. A 9:00 mile is about 5:36 per kilometre; an 8:00 mile is about 4:58 per km. The calculator shows both so you never have to do this mid-run."}}, {"@type": "Question", "name": "What pace should easy runs be?", "acceptedAnswer": {"@type": "Answer", "text": "Slow enough to hold a conversation \u2014 typically 1 to 2 minutes per mile slower than your 5K race pace, in heart rate Zone 2. Most runners do easy days too fast and hard days too slow."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator" aria-current="page">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Running Pace Calculator</h1>
+    <p class="sub">Turn any run into pace per mile and per kilometre, speed, and honest projections for 5K through marathon.</p>
+    <p class="reviewed">Distance ÷ time, with fatigue-adjusted projections <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="duo">
+          <div class="field">
+            <label for="dist">Distance</label>
+            <input id="dist" type="number" inputmode="decimal" min="0.1" max="200" value="3">
+          </div>
+          <div class="field">
+            <label for="unit">Unit</label>
+            <select id="unit">
+              <option value="mi" selected>Miles</option>
+              <option value="km">Kilometres</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Time</label>
+          <div class="duo">
+            <input id="th" type="number" inputmode="numeric" min="0" max="48" value="0" aria-label="Hours">
+            <input id="tm" type="number" inputmode="numeric" min="0" max="59" value="27" aria-label="Minutes">
+          </div>
+          <p class="hint">hours / minutes</p>
+        </div>
+        <div class="field">
+          <label for="ts">Seconds</label>
+          <input id="ts" type="number" inputmode="numeric" min="0" max="59" value="0">
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your pace</p>
+        <p class="r-num" id="rNum">— <small>/ mile</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Pace per kilometre</span><b id="rPaceKm">—</b></div>
+          <div class="r-row"><span>Speed</span><b id="rSpeed">—</b></div>
+          <div class="r-row"><span>Projected 5K / 10K</span><b id="rShort">—</b></div>
+          <div class="r-row"><span>Projected half / marathon</span><b id="rLong">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>Pace is the runner's native language</h2>
+  <p>Distance and time tell you what happened; pace tells you how hard it was and what it predicts. Divide time by distance and a run becomes comparable to every other run you have done — and to the race you are training for. This calculator shows pace per mile and per kilometre side by side (divide by 1.609 to convert), your speed, and what the same fitness projects across the standard race distances.</p>
+
+  <h2>Projections, with the slowdown included</h2>
+  <p>Naively multiplying your 5K pace by marathon distance produces a finish time almost nobody achieves, because pace decays as distance grows — glycogen, heat, and muscle damage all tax the later miles. The projections here apply a standard fatigue exponent (the Riegel model), so each longer distance assumes a slightly slower pace. Treat them as a fitness check, not a promise: a marathon projection only holds if the long runs actually happened.</p>
+  <table class="tbl">
+    <thead><tr><th>Goal</th><th>Required pace</th></tr></thead>
+    <tbody>
+      <tr><td>Sub-25:00 5K</td><td>8:03 / mile · 5:00 / km</td></tr>
+      <tr><td>Sub-50:00 10K</td><td>8:03 / mile · 5:00 / km</td></tr>
+      <tr><td>Sub-2:00 half marathon</td><td>9:09 / mile · 5:41 / km</td></tr>
+      <tr><td>Sub-4:00 marathon</td><td>9:09 / mile · 5:41 / km</td></tr>
+      <tr><td>Sub-3:00 marathon</td><td>6:52 / mile · 4:16 / km</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Use pace with heart rate, not instead of it</h2>
+  <p>Pace drifts with heat, hills, wind, and fatigue; heart rate shows what the effort actually cost. The combination is the point: run your easy days at a conversational pace in <a href="/heart-rate-zone-calculator">Zone 2</a>, and over weeks you will watch the pace at that same heart rate get faster — the clearest sign fitness is improving. After the run, the <a href="/calories-burned-running">calories burned running</a> calculator prices the session, and <a href="/water-intake-calculator">water intake</a> covers replacing what you sweated out.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How do I calculate running pace?</summary><div class="a"><p>Divide your total time by the distance. A 27-minute 3-mile run is 9:00 per mile. This calculator does it for miles or kilometres and shows both, plus your speed in mph and km/h.</p></div></details>
+    <details><summary>What is a good running pace?</summary><div class="a"><p>It depends entirely on experience and distance. Many recreational runners train between 9:00 and 11:00 per mile; a sub-30-minute 5K means about 9:39 per mile, and a 4-hour marathon about 9:09 per mile. Your easy pace should feel conversational whatever the number.</p></div></details>
+    <details><summary>Can I predict my marathon time from a 5K?</summary><div class="a"><p>Roughly, but not by simple multiplication — pace slows as distance grows. This calculator's projections apply a standard fatigue slowdown, so a fast 5K projects a realistic marathon rather than a fantasy one. Long-run training still decides the real result.</p></div></details>
+    <details><summary>How do I convert pace per mile to pace per km?</summary><div class="a"><p>Divide by 1.609. A 9:00 mile is about 5:36 per kilometre; an 8:00 mile is about 4:58 per km. The calculator shows both so you never have to do this mid-run.</p></div></details>
+    <details><summary>What pace should easy runs be?</summary><div class="a"><p>Slow enough to hold a conversation — typically 1 to 2 minutes per mile slower than your 5K race pace, in heart rate Zone 2. Most runners do easy days too fast and hard days too slow.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/heart-rate-zone-calculator"><b>Heart Rate Zone Calculator</b><span>Your five training zones in bpm</span></a>
+      <a class="rel-card" href="/calories-burned-running"><b>Calories Burned Running</b><span>Per mile and per session</span></a>
+      <a class="rel-card" href="/steps-to-calories"><b>Steps to Calories</b><span>Convert your daily step count</span></a>
+      <a class="rel-card" href="/water-intake-calculator"><b>Water Intake Calculator</b><span>Daily hydration target</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Race projections assume proper training for the distance. Build mileage gradually and consult a professional if running causes pain.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function fmtT(sec){sec=Math.round(sec);var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+    function p(n){return (n<10?"0":"")+n;}
+    return h>0?h+":"+p(m)+":"+p(s):m+":"+p(s);}
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var dist=+$('dist').value||0, unit=$('unit').value;
+    var sec=(+$('th').value||0)*3600+(+$('tm').value||0)*60+(+$('ts').value||0);
+    var km=unit==="mi"?dist*1.60934:dist;
+    if(dist<0.1||dist>200||sec<30||sec>172800){warn();$('rNum').innerHTML="— <small>/ mile</small>";$('rCat').innerHTML="";['rPaceKm','rSpeed','rShort','rLong'].forEach(function(i){$(i).textContent="—"});$('rNote').textContent="";return;}
+    var paceMi=sec/(km/1.60934), paceKm=sec/km;
+    function proj(dKm){return sec*Math.pow(dKm/km,1.06);}
+    $('rNum').innerHTML=fmtT(paceMi)+" <small>/ mile</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+fmtT(sec)+' for '+dist+' '+unit+'</span>';
+    $('rPaceKm').textContent=fmtT(paceKm)+" / km";
+    $('rSpeed').textContent=(km/(sec/3600)/1.60934).toFixed(1)+" mph · "+(km/(sec/3600)).toFixed(1)+" km/h";
+    $('rShort').textContent=fmtT(proj(5))+" / "+fmtT(proj(10));
+    $('rLong').textContent=fmtT(proj(21.0975))+" / "+fmtT(proj(42.195));
+    $('rNote').textContent="Projections include a fatigue slowdown for longer distances — they assume you train for the distance, not just extrapolate.";
+  }
+  ['dist','th','tm','ts'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('unit').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

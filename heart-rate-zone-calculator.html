@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart Rate Zone Calculator — Your 5 Training Zones in BPM | FitMetrics</title>
+<meta name="description" content="Free heart rate zone calculator. Enter your age and resting heart rate to get your max HR and all five training zones using the Tanaka formula and Karvonen method.">
+<link rel="canonical" href="https://fitbodymetric.com/heart-rate-zone-calculator">
+<meta property="og:title" content="Heart Rate Zone Calculator — Your Five Zones">
+<meta property="og:description" content="Max heart rate and five training zones from your age and resting HR.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/heart-rate-zone-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitMetrics Heart Rate Zone Calculator", "url": "https://fitbodymetric.com/heart-rate-zone-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Heart rate training zone calculator using the Tanaka max-HR formula and Karvonen heart-rate-reserve method."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is max heart rate calculated?", "acceptedAnswer": {"@type": "Answer", "text": "The Tanaka formula \u2014 208 minus 0.7 \u00d7 age \u2014 predicts max heart rate better than the old 220-minus-age rule, especially over 40. It is still an estimate: individual max heart rates vary by roughly \u00b110 bpm around the prediction."}}, {"@type": "Question", "name": "What is the Karvonen method?", "acceptedAnswer": {"@type": "Answer", "text": "Karvonen zones use heart rate reserve \u2014 max HR minus resting HR \u2014 and add your resting rate back. Because it accounts for fitness (fitter people have lower resting rates), it personalises zones better than simple percentages of max."}}, {"@type": "Question", "name": "Which zone burns the most fat?", "acceptedAnswer": {"@type": "Answer", "text": "Zone 2 burns the highest proportion of fat, but higher zones burn more total calories per minute. For weight loss, total energy spent and consistency matter more than the zone \u2014 pick the intensity you will actually repeat."}}, {"@type": "Question", "name": "How do I measure my resting heart rate?", "acceptedAnswer": {"@type": "Answer", "text": "Check first thing in the morning, before getting out of bed, on a few different days and average the readings. A wrist wearable's overnight or waking value is close enough for zone-setting."}}, {"@type": "Question", "name": "Why does my watch show different zones?", "acceptedAnswer": {"@type": "Answer", "text": "Watches use their own max-HR estimates and zone boundaries, and wrist sensors lag during intervals. If your watch lets you set max HR manually, enter the value from this calculator so both agree."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator" aria-current="page">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Heart Rate Zone Calculator</h1>
+    <p class="sub">Your max heart rate and all five training zones in bpm — personalised with your resting heart rate, not just your age.</p>
+    <p class="reviewed">Tanaka max-HR + Karvonen reserve method <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" type="number" inputmode="numeric" min="10" max="100" value="30">
+        </div>
+        <div class="field">
+          <label for="rest">Resting heart rate (bpm)</label>
+          <input id="rest" type="number" inputmode="numeric" min="30" max="120" value="60">
+          <p class="hint">Morning, before getting up — leave blank for simple % of max</p>
+        </div>
+        <div class="field">
+          <label for="method">Max HR formula</label>
+          <select id="method">
+            <option value="tanaka" selected>Tanaka — 208 − 0.7 × age (recommended)</option>
+            <option value="classic">Classic — 220 − age</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your estimated max heart rate</p>
+        <p class="r-num" id="rNum">— <small>bpm</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Zone 1 · Recovery (50–60%)</span><b id="rZ1">—</b></div>
+          <div class="r-row"><span>Zone 2 · Endurance (60–70%)</span><b id="rZ2">—</b></div>
+          <div class="r-row"><span>Zone 3 · Tempo (70–80%)</span><b id="rZ3">—</b></div>
+          <div class="r-row"><span>Zone 4 · Threshold (80–90%)</span><b id="rZ4">—</b></div>
+          <div class="r-row"><span>Zone 5 · VO2 max (90–100%)</span><b id="rZ5">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>Why zones beat guessing</h2>
+  <p>Most people train in a grey zone: too hard to build endurance, too easy to build speed. Heart rate zones fix that by giving each session a job. Easy days stay genuinely easy in Zone 2, where you build the aerobic base that everything else stands on. Hard days go properly hard in Zones 4–5, where fitness actually moves. The number that anchors it all is your max heart rate — this calculator estimates it with the Tanaka formula (208 − 0.7 × age), which research shows tracks real measured maxes better than the familiar 220-minus-age, particularly past 40.</p>
+
+  <h2>The five zones, honestly</h2>
+  <table class="tbl">
+    <thead><tr><th>Zone</th><th>Effort</th><th>What it's for</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Recovery</td><td>Very easy</td><td>Warm-ups, cool-downs, active recovery</td></tr>
+      <tr><td>2 · Endurance</td><td>Conversational</td><td>Aerobic base, fat metabolism, most of your volume</td></tr>
+      <tr><td>3 · Tempo</td><td>Comfortably hard</td><td>Steady-state fitness — use sparingly</td></tr>
+      <tr><td>4 · Threshold</td><td>Hard, short sentences</td><td>Lactate threshold, race pace for 10K–half marathon</td></tr>
+      <tr><td>5 · VO2 max</td><td>Maximal</td><td>Intervals, top-end speed — minutes, not miles</td></tr>
+    </tbody>
+  </table>
+  <p>Endurance coaches converge on roughly 80% of training time in Zones 1–2 and 20% in Zones 4–5, with little in the middle. If every run feels moderately hard, you are probably living in Zone 3 — the zone that feels productive and adapts least.</p>
+
+  <h2>Karvonen: zones that know your fitness</h2>
+  <p>Simple percentages of max treat a trained athlete and a beginner of the same age identically. The Karvonen method fixes that using heart rate reserve: subtract your resting heart rate from your max, take the percentage of that reserve, then add resting back. Enter your resting rate above and the zones shift to fit you — as your fitness improves and resting HR falls, recalculate and watch the zones move. Pair this with the <a href="/running-pace-calculator">running pace calculator</a> to see what pace each zone currently buys you, and the <a href="/calories-burned-running">calories burned running</a> tool for what the session costs.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is max heart rate calculated?</summary><div class="a"><p>The Tanaka formula — 208 minus 0.7 × age — predicts max heart rate better than the old 220-minus-age rule, especially over 40. It is still an estimate: individual max heart rates vary by roughly ±10 bpm around the prediction.</p></div></details>
+    <details><summary>What is the Karvonen method?</summary><div class="a"><p>Karvonen zones use heart rate reserve — max HR minus resting HR — and add your resting rate back. Because it accounts for fitness (fitter people have lower resting rates), it personalises zones better than simple percentages of max.</p></div></details>
+    <details><summary>Which zone burns the most fat?</summary><div class="a"><p>Zone 2 burns the highest proportion of fat, but higher zones burn more total calories per minute. For weight loss, total energy spent and consistency matter more than the zone — pick the intensity you will actually repeat.</p></div></details>
+    <details><summary>How do I measure my resting heart rate?</summary><div class="a"><p>Check first thing in the morning, before getting out of bed, on a few different days and average the readings. A wrist wearable's overnight or waking value is close enough for zone-setting.</p></div></details>
+    <details><summary>Why does my watch show different zones?</summary><div class="a"><p>Watches use their own max-HR estimates and zone boundaries, and wrist sensors lag during intervals. If your watch lets you set max HR manually, enter the value from this calculator so both agree.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/running-pace-calculator"><b>Running Pace Calculator</b><span>Pace, splits & race projections</span></a>
+      <a class="rel-card" href="/calories-burned-running"><b>Calories Burned Running</b><span>What the session costs</span></a>
+      <a class="rel-card" href="/calories-burned-cycling"><b>Calories Burned Cycling</b><span>Road or stationary riding</span></a>
+      <a class="rel-card" href="/steps-to-calories"><b>Steps to Calories</b><span>Convert your daily step count</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Heart rate targets are estimates. If you have a heart condition or take medication that affects heart rate, get personal guidance before training by zones.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var $2=$;
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var age=+$('age').value||0, rest=$('rest').value===""?null:(+$('rest').value||0);
+    var max=$('method').value==="tanaka"?208-0.7*age:220-age;
+    if(age<10||age>100||(rest!==null&&(rest<30||rest>120||rest>max-20))){warn();$('rNum').innerHTML="— <small>bpm</small>";$('rCat').innerHTML="";['rZ1','rZ2','rZ3','rZ4','rZ5'].forEach(function(i){$(i).textContent="—"});$('rNote').textContent="";return;}
+    function at(p){return Math.round(rest!==null?rest+(max-rest)*p:max*p);}
+    $('rNum').innerHTML=Math.round(max)+" <small>bpm</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+(rest!==null?"Karvonen zones":"% of max zones")+'</span>';
+    $('rZ1').textContent=at(0.5)+" – "+at(0.6)+" bpm";
+    $('rZ2').textContent=at(0.6)+" – "+at(0.7)+" bpm";
+    $('rZ3').textContent=at(0.7)+" – "+at(0.8)+" bpm";
+    $('rZ4').textContent=at(0.8)+" – "+at(0.9)+" bpm";
+    $('rZ5').textContent=at(0.9)+" – "+Math.round(max)+" bpm";
+    $('rNote').textContent=rest!==null?"Zones use your heart rate reserve (max minus resting), so they reflect your current fitness. Recheck resting HR every few months.":"Add your resting heart rate for Karvonen zones that adjust to your fitness level.";
+  }
+  ['age','rest'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('method').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calorie Surplus Calculator — Eat to Gain Weight, With a Goal Date | FitMetrics</title>
+<meta name="description" content="Free calorie surplus calculator for bulking and healthy weight gain. Get your daily calorie target, weekly gain rate, and estimated goal date from your TDEE.">
+<link rel="canonical" href="https://fitbodymetric.com/calorie-surplus-calculator">
+<meta property="og:title" content="Calorie Surplus Calculator — Your Gaining Target">
+<meta property="og:description" content="Daily calorie target and goal date for healthy weight gain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/calorie-surplus-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitMetrics Calorie Surplus Calculator", "url": "https://fitbodymetric.com/calorie-surplus-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Calorie surplus calculator for weight gain and bulking, based on Mifflin-St Jeor TDEE plus a chosen surplus."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How big should a calorie surplus be?", "acceptedAnswer": {"@type": "Answer", "text": "For most lifters, 250\u2013500 calories above maintenance. Leaner, newer lifters can use the top of that range; experienced lifters gain muscle slowly and do better near 250, where most of the gain is muscle rather than fat."}}, {"@type": "Question", "name": "How fast should I gain weight when bulking?", "acceptedAnswer": {"@type": "Answer", "text": "About 0.25\u20130.5 lb per week for intermediates, up to roughly 1 lb per week for beginners or the underweight. Faster than that and the extra is mostly fat you will diet off later."}}, {"@type": "Question", "name": "How much protein do I need in a surplus?", "acceptedAnswer": {"@type": "Answer", "text": "Around 0.7\u20131.0 grams per pound of body weight. In a surplus protein needs are slightly lower than in a deficit because calories are plentiful \u2014 but hitting the range still decides how much of the gain is muscle."}}, {"@type": "Question", "name": "Why am I not gaining weight in a surplus?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always the surplus is smaller than you think: TDEE estimates err, portions creep down, and activity rises as you eat more. If the scale has not moved in two to three weeks, add 200 calories and recheck \u2014 the calculator is a starting point, the trend is the truth."}}, {"@type": "Question", "name": "Should I bulk if I am already overweight?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. If body fat is high, a period at maintenance or a small deficit while training hard \u2014 recomp \u2014 builds muscle and loses fat simultaneously, especially for beginners. Bulk from a leaner base and more of the gain is muscle."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator" aria-current="page">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Calorie Surplus Calculator</h1>
+    <p class="sub">Pick a goal weight and a pace — get your exact daily calorie target, weekly gain rate, and the estimated date you arrive.</p>
+    <p class="reviewed">Mifflin-St Jeor + 3,500 cal/lb model <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" type="number" inputmode="numeric" min="15" max="90" value="30">
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="duo">
+            <div class="field">
+              <label for="wlb">Current weight (lb)</label>
+              <input id="wlb" type="number" inputmode="decimal" min="50" max="700" value="160">
+            </div>
+            <div class="field">
+              <label for="glb">Goal weight (lb)</label>
+              <input id="glb" type="number" inputmode="decimal" min="50" max="700" value="175">
+            </div>
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="173">
+          </div>
+          <div class="duo">
+            <div class="field">
+              <label for="wkg">Current weight (kg)</label>
+              <input id="wkg" type="number" inputmode="decimal" min="25" max="320" value="73">
+            </div>
+            <div class="field">
+              <label for="gkg">Goal weight (kg)</label>
+              <input id="gkg" type="number" inputmode="decimal" min="25" max="320" value="79">
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="act">Activity level</label>
+          <select id="act">
+            <option value="1.2">Sedentary — desk job, little exercise</option>
+            <option value="1.375">Lightly active — exercise 1–3 days/week</option>
+            <option value="1.55" selected>Moderately active — exercise 3–5 days/week</option>
+            <option value="1.725">Very active — hard exercise 6–7 days/week</option>
+            <option value="1.9">Extra active — physical job + daily training</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pace">Surplus size</label>
+          <select id="pace">
+            <option value="250" selected>Lean — 250 cal/day (~0.5 lb/week)</option>
+            <option value="500">Standard — 500 cal/day (~1 lb/week)</option>
+            <option value="750">Aggressive — 750 cal/day (~1.5 lb/week)</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Eat this daily</p>
+        <p class="r-num" id="rNum">— <small>cal/day</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Your maintenance (TDEE)</span><b id="rTdee">—</b></div>
+          <div class="r-row"><span>Weekly gain</span><b id="rWk">—</b></div>
+          <div class="r-row"><span>Weight to gain</span><b id="rTot">—</b></div>
+          <div class="r-row"><span>Estimated goal date</span><b id="rDate">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>Gaining weight on purpose</h2>
+  <p>Building muscle requires raw material, and raw material means eating above maintenance — a calorie surplus. Your maintenance is your <a href="/tdee-calculator">TDEE</a>; add a controlled amount above it and the scale climbs at a predictable rate, because a pound of gained tissue stores roughly 3,500 calories just as a pound of fat does. This calculator applies that model to your numbers: current weight, goal weight, activity, and the pace you choose.</p>
+
+  <h2>Choosing your pace honestly</h2>
+  <table class="tbl">
+    <thead><tr><th>Surplus</th><th>Gain rate</th><th>Best for</th></tr></thead>
+    <tbody>
+      <tr><td>250 cal/day</td><td>~0.5 lb/week</td><td>Lean bulk — most gain is muscle</td></tr>
+      <tr><td>500 cal/day</td><td>~1 lb/week</td><td>Beginners, underweight, fast metabolism</td></tr>
+      <tr><td>750 cal/day</td><td>~1.5 lb/week</td><td>Hard gainers only — expect fat gain too</td></tr>
+    </tbody>
+  </table>
+  <p>Muscle builds slowly — a trained lifter might add a quarter to half a pound of it per week in a good phase. Eating far beyond that rate does not speed muscle up; it just adds fat you will spend the next phase dieting off. The lean 250-calorie surplus is the default here for a reason. The exceptions are genuine beginners and the underweight, who can partition a bigger surplus into muscle.</p>
+
+  <h2>Making the gain muscle, not just mass</h2>
+  <p>Three things decide what the surplus becomes. Training: progressive resistance work gives the calories somewhere to go — track your strength with the <a href="/one-rep-max-calculator">one rep max calculator</a>. Protein: roughly 0.7–1.0 g per pound daily, which the <a href="/protein-calculator">protein calculator</a> sizes for you. And patience with the scale: weigh weekly, average the readings, and if two to three weeks pass without movement, add 200 calories — your real TDEE was higher than the estimate. Recalculate every 10–15 lb gained, because maintenance rises as you do.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How big should a calorie surplus be?</summary><div class="a"><p>For most lifters, 250–500 calories above maintenance. Leaner, newer lifters can use the top of that range; experienced lifters gain muscle slowly and do better near 250, where most of the gain is muscle rather than fat.</p></div></details>
+    <details><summary>How fast should I gain weight when bulking?</summary><div class="a"><p>About 0.25–0.5 lb per week for intermediates, up to roughly 1 lb per week for beginners or the underweight. Faster than that and the extra is mostly fat you will diet off later.</p></div></details>
+    <details><summary>How much protein do I need in a surplus?</summary><div class="a"><p>Around 0.7–1.0 grams per pound of body weight. In a surplus protein needs are slightly lower than in a deficit because calories are plentiful — but hitting the range still decides how much of the gain is muscle.</p></div></details>
+    <details><summary>Why am I not gaining weight in a surplus?</summary><div class="a"><p>Almost always the surplus is smaller than you think: TDEE estimates err, portions creep down, and activity rises as you eat more. If the scale has not moved in two to three weeks, add 200 calories and recheck — the calculator is a starting point, the trend is the truth.</p></div></details>
+    <details><summary>Should I bulk if I am already overweight?</summary><div class="a"><p>Usually not. If body fat is high, a period at maintenance or a small deficit while training hard — recomp — builds muscle and loses fat simultaneously, especially for beginners. Bulk from a leaner base and more of the gain is muscle.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Daily grams by goal</span></a>
+      <a class="rel-card" href="/one-rep-max-calculator"><b>One Rep Max Calculator</b><span>Estimate your max from any set</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Your calorie budget</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Protein, carbs & fat in grams</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Deliberate weight gain is not appropriate for everyone. If you are underweight for medical reasons, work with a clinician or dietitian.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+
+  function reset(){
+    $('rNum').innerHTML="— <small>cal/day</small>";$('rCat').innerHTML="";
+    ['rTdee','rWk','rTot','rDate'].forEach(function(i){$(i).textContent="—"});
+    $('rNote').textContent="";
+  }
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var kg,cm,goalKg,age=+$('age').value||0,f=+$('act').value,sur=+$('pace').value;
+    if(us){
+      cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;
+      kg=(+$('wlb').value||0)/2.20462;
+      goalKg=(+$('glb').value||0)/2.20462;
+    }else{
+      cm=+$('hcm').value||0;
+      kg=+$('wkg').value||0;
+      goalKg=+$('gkg').value||0;
+    }
+    if(kg<20||kg>320||cm<90||cm>240||age<10||age>100||goalKg<20||goalKg>320){reset();warn();return;}
+    var toGainKg=goalKg-kg;
+    if(toGainKg<=0){
+      $('rNum').innerHTML="— <small>cal/day</small>";
+      $('rCat').innerHTML='<span class="pill" style="background:var(--go)">Goal is at or below current weight</span>';
+      ['rTdee','rWk','rTot','rDate'].forEach(function(i){$(i).textContent="—"});
+      $('rNote').innerHTML='This tool plans surpluses. To lose weight, use the <a href="/calorie-deficit-calculator">calorie deficit calculator</a>.';
+      return;
+    }
+    var bmr=10*kg+6.25*cm-5*age+(male?5:-161);
+    var tdee=bmr*f;
+    var target=Math.round(tdee+sur);
+    var wkLb=sur*7/3500;
+    var toGainLb=toGainKg*2.20462;
+    var weeks=toGainLb/wkLb;
+    var d=new Date(); d.setDate(d.getDate()+Math.round(weeks*7));
+    $('rNum').innerHTML=target.toLocaleString()+" <small>cal/day</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:'+(sur>=700?'var(--mid)':'var(--go)')+'">'+sur+' cal/day surplus</span>';
+    $('rTdee').textContent=Math.round(tdee).toLocaleString()+" cal";
+    $('rWk').textContent="~"+wkLb.toFixed(1)+" lb ("+(wkLb/2.20462).toFixed(1)+" kg)";
+    $('rTot').textContent=us?Math.round(toGainLb)+" lb":toGainKg.toFixed(1)+" kg";
+    $('rDate').textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+" (~"+Math.round(weeks)+" wks)";
+    $('rNote').textContent="Weigh weekly and average it. No movement in 2–3 weeks means your real TDEE is higher — add 200 cal and recheck.";
+  }
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['age','hft','hin','wlb','glb','hcm','wkg','gkg'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('act').addEventListener('change',calc);
+  $('pace').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

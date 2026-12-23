@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Rep Max Calculator — Estimate Your 1RM From Any Set | FitMetrics</title>
+<meta name="description" content="Free one rep max calculator. Enter the weight and reps from a hard set to estimate your 1RM with Epley and Brzycki, plus training percentages from 50% to 95%.">
+<link rel="canonical" href="https://fitbodymetric.com/one-rep-max-calculator">
+<meta property="og:title" content="One Rep Max Calculator — Your Estimated 1RM">
+<meta property="og:description" content="Estimate your one rep max from any set, with percentage training weights.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/one-rep-max-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitMetrics One Rep Max Calculator", "url": "https://fitbodymetric.com/one-rep-max-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "One rep max estimator using the Epley and Brzycki formulas, with percentage-based training weights."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my one rep max without testing it?", "acceptedAnswer": {"@type": "Answer", "text": "Take a hard set you have already done \u2014 ideally 3 to 8 reps close to failure \u2014 and apply a formula. Epley (weight \u00d7 (1 + reps/30)) and Brzycki (weight \u00d7 36/(37 \u2212 reps)) are the two standard estimates; this calculator shows both and averages them."}}, {"@type": "Question", "name": "How accurate is a 1RM estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Within about 5% for most lifters when the set is 10 reps or fewer and genuinely hard. Accuracy falls as reps climb, because endurance starts to matter more than strength \u2014 a 15-rep set makes a poor predictor."}}, {"@type": "Question", "name": "What percentage of 1RM should I train at?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly: 85\u201395% for maximal strength (1\u20135 reps), 70\u201385% for muscle building (6\u201312 reps), and 50\u201370% for endurance and technique work (12+ reps). Percentages are a starting point \u2014 how the set feels on the day matters too."}}, {"@type": "Question", "name": "Should I test my true one rep max?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you compete or genuinely need the number, and then with a spotter, safety arms, and a proper warm-up ramp. For programming training, an estimate from a heavy set of 3\u20135 gives you everything you need at a fraction of the injury risk."}}, {"@type": "Question", "name": "Why do Epley and Brzycki give different answers?", "acceptedAnswer": {"@type": "Answer", "text": "They were fitted on different lifters and lifts. Brzycki tends to read slightly higher at low reps and lower at high reps; Epley is steadier across the range. Averaging the two, as this calculator does, is a reasonable middle estimate."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator" aria-current="page">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>One Rep Max Calculator</h1>
+    <p class="sub">Estimate your one rep max from a set you have already lifted — no max-out day, no spotter roulette. Plus the training weights for every percentage.</p>
+    <p class="reviewed">Epley + Brzycki formulas, averaged <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="field" id="usFields">
+          <label for="wlb">Weight lifted (lb)</label>
+          <input id="wlb" type="number" inputmode="decimal" min="10" max="1500" value="185">
+        </div>
+        <div class="field" id="mFields" hidden>
+          <label for="wkg">Weight lifted (kg)</label>
+          <input id="wkg" type="number" inputmode="decimal" min="5" max="680" value="84">
+        </div>
+        <div class="field">
+          <label for="reps">Reps completed</label>
+          <input id="reps" type="number" inputmode="numeric" min="1" max="20" value="5">
+          <p class="hint">A hard set, close to failure — 3 to 8 reps predicts best</p>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your estimated one rep max</p>
+        <p class="r-num" id="rNum">— <small>lb</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Epley estimate</span><b id="rEpley">—</b></div>
+          <div class="r-row"><span>Brzycki estimate</span><b id="rBrzycki">—</b></div>
+          <div class="r-row"><span>95% / 90% / 85%</span><b id="rHeavy">—</b></div>
+          <div class="r-row"><span>80% / 70% / 60%</span><b id="rTrain">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>Why estimate instead of testing?</h2>
+  <p>A true one rep max test is a skill, a risk, and a full training session spent on a single number. For programming your training you almost never need it: a hard set of 3–8 reps predicts your max closely enough to set percentages, and it doubles as productive training. That is what this calculator does — enter the weight and reps from a set that was genuinely close to failure, and it estimates the heaviest single you could lift today.</p>
+  <p>Two formulas do the work. <strong>Epley</strong> multiplies the weight by (1 + reps ÷ 30); <strong>Brzycki</strong> multiplies it by 36 ÷ (37 − reps). They were fitted on different populations, so they rarely agree to the pound. The headline number averages them, and both individual estimates are shown so you can see the spread — if they differ by more than about 5%, your set was probably too high in reps to predict well.</p>
+
+  <h2>Turning your max into training weights</h2>
+  <table class="tbl">
+    <thead><tr><th>Percentage</th><th>Typical reps</th><th>What it builds</th></tr></thead>
+    <tbody>
+      <tr><td>90–95%</td><td>1–3</td><td>Maximal strength, peaking</td></tr>
+      <tr><td>80–90%</td><td>4–6</td><td>Strength with some muscle</td></tr>
+      <tr><td>70–80%</td><td>8–12</td><td>Muscle building (hypertrophy)</td></tr>
+      <tr><td>60–70%</td><td>12–20</td><td>Endurance, technique, volume</td></tr>
+      <tr><td>50–60%</td><td>Warm-up / speed</td><td>Bar speed, form practice</td></tr>
+    </tbody>
+  </table>
+  <p>Round the percentage weights to whatever plates you actually have — being 2 lb off a target changes nothing. And treat the estimate as a snapshot, not an identity: sleep, food, and fatigue move your true max by several percent day to day, which is why experienced lifters pair percentages with how the warm-up sets feel.</p>
+
+  <h2>Getting an honest estimate</h2>
+  <p>The input set matters more than the formula. Use a set that ended one rep shy of failure or right at it, with the same technique you would use for a heavy single — a bounced, half-range set inflates the estimate. Keep it under 10 reps; beyond that, muscular endurance contaminates the prediction. Re-test with a fresh hard set every training block rather than maxing out, and pair the number with enough food to grow: the <a href="/calorie-surplus-calculator">calorie surplus calculator</a> and <a href="/protein-calculator">protein calculator</a> cover that side.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How do I calculate my one rep max without testing it?</summary><div class="a"><p>Take a hard set you have already done — ideally 3 to 8 reps close to failure — and apply a formula. Epley (weight × (1 + reps/30)) and Brzycki (weight × 36/(37 − reps)) are the two standard estimates; this calculator shows both and averages them.</p></div></details>
+    <details><summary>How accurate is a 1RM estimate?</summary><div class="a"><p>Within about 5% for most lifters when the set is 10 reps or fewer and genuinely hard. Accuracy falls as reps climb, because endurance starts to matter more than strength — a 15-rep set makes a poor predictor.</p></div></details>
+    <details><summary>What percentage of 1RM should I train at?</summary><div class="a"><p>Roughly: 85–95% for maximal strength (1–5 reps), 70–85% for muscle building (6–12 reps), and 50–70% for endurance and technique work (12+ reps). Percentages are a starting point — how the set feels on the day matters too.</p></div></details>
+    <details><summary>Should I test my true one rep max?</summary><div class="a"><p>Only if you compete or genuinely need the number, and then with a spotter, safety arms, and a proper warm-up ramp. For programming training, an estimate from a heavy set of 3–5 gives you everything you need at a fraction of the injury risk.</p></div></details>
+    <details><summary>Why do Epley and Brzycki give different answers?</summary><div class="a"><p>They were fitted on different lifters and lifts. Brzycki tends to read slightly higher at low reps and lower at high reps; Epley is steadier across the range. Averaging the two, as this calculator does, is a reasonable middle estimate.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Feed the muscle you're building</span></a>
+      <a class="rel-card" href="/calorie-surplus-calculator"><b>Calorie Surplus Calculator</b><span>Eat enough to get stronger</span></a>
+      <a class="rel-card" href="/lean-body-mass-calculator"><b>Lean Body Mass Calculator</b><span>What you're actually made of</span></a>
+      <a class="rel-card" href="/body-fat-calculator"><b>Body Fat Calculator</b><span>Tape-measure estimate, no equipment</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Maximal lifting carries injury risk. Warm up thoroughly, use safeties or a spotter for heavy attempts, and stop if you feel pain.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true;
+
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var lb=us?(+$('wlb').value||0):(+$('wkg').value||0)*2.20462;
+    var reps=+$('reps').value||0;
+    if(lb<10||lb>1500||reps<1||reps>20){warn();$('rNum').innerHTML="— <small>"+(us?"lb":"kg")+"</small>";$('rCat').innerHTML="";['rEpley','rBrzycki','rHeavy','rTrain'].forEach(function(i){$(i).textContent="—"});$('rNote').textContent="";return;}
+    var epley=reps===1?lb:lb*(1+reps/30);
+    var brzycki=reps===1?lb:lb*36/(37-reps);
+    var max=(epley+brzycki)/2;
+    function fmt(v){return us?Math.round(v)+" lb":(Math.round(v/2.20462*10)/10)+" kg";}
+    $('rNum').innerHTML=(us?Math.round(max):Math.round(max/2.20462*10)/10)+" <small>"+(us?"lb":"kg")+"</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">Estimated 1RM</span>';
+    $('rEpley').textContent=fmt(epley);
+    $('rBrzycki').textContent=fmt(brzycki);
+    $('rHeavy').textContent=fmt(max*0.95)+" / "+fmt(max*0.90)+" / "+fmt(max*0.85);
+    $('rTrain').textContent=fmt(max*0.80)+" / "+fmt(max*0.70)+" / "+fmt(max*0.60);
+    $('rNote').textContent=reps>10?"Heads up: sets over 10 reps predict max poorly — endurance skews the estimate. A hard set of 3–8 gives a sharper number.":"Round percentage weights to the plates you have. Re-estimate each training block from a fresh hard set.";
+  }
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  ['wlb','wkg','reps'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

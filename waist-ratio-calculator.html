@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waist-to-Hip & Waist-to-Height Ratio Calculator | FitMetrics</title>
+<meta name="description" content="Free waist ratio calculator. Get your waist-to-hip ratio and waist-to-height ratio with WHO risk categories — the measurements BMI cannot see.">
+<link rel="canonical" href="https://fitbodymetric.com/waist-ratio-calculator">
+<meta property="og:title" content="Waist Ratio Calculator — WHR & Waist-to-Height">
+<meta property="og:description" content="Waist-to-hip and waist-to-height ratios with WHO categories.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/waist-ratio-calculator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitMetrics Waist Ratio Calculator", "url": "https://fitbodymetric.com/waist-ratio-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Waist-to-hip ratio and waist-to-height ratio calculator with WHO and NICE risk categories."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a healthy waist-to-hip ratio?", "acceptedAnswer": {"@type": "Answer", "text": "The WHO puts increased risk above 0.90 for men and 0.85 for women. Below those lines, fat distribution is considered lower-risk \u2014 though the ratio says nothing about total body fat."}}, {"@type": "Question", "name": "What is a healthy waist-to-height ratio?", "acceptedAnswer": {"@type": "Answer", "text": "Keep your waist under half your height \u2014 a ratio below 0.5. Between 0.5 and 0.6 signals increased risk, and above 0.6 high risk, in NICE guidance. It works across sexes and ethnicities better than BMI cut-offs."}}, {"@type": "Question", "name": "Where exactly do I measure my waist?", "acceptedAnswer": {"@type": "Answer", "text": "At the narrowest point between your lowest rib and the top of your hip bones, tape level, after breathing out normally \u2014 not sucking in. Hips are measured at the widest point of the buttocks."}}, {"@type": "Question", "name": "Is waist ratio better than BMI?", "acceptedAnswer": {"@type": "Answer", "text": "They answer different questions. BMI estimates total mass for height but cannot tell muscle from fat or where fat sits. Waist ratios capture abdominal fat, which drives metabolic risk. Used together \u2014 as on this site \u2014 they give a fuller picture than either alone."}}, {"@type": "Question", "name": "How do I improve my waist ratio?", "acceptedAnswer": {"@type": "Answer", "text": "The same way you lose visceral fat: a sustained calorie deficit, adequate protein, resistance training, sleep, and less alcohol. Spot reduction does not work; waist size falls as overall fat falls, often early."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator" aria-current="page">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <h1>Waist Ratio Calculator</h1>
+    <p class="sub">Waist-to-hip and waist-to-height ratios — where your fat sits matters as much as how much you carry, and BMI cannot see it.</p>
+    <p class="reviewed">WHO waist-to-hip + NICE waist-to-height thresholds <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div id="usFields">
+          <div class="duo">
+            <div class="field">
+              <label for="wlb">Waist (in)</label>
+              <input id="wlb" type="number" inputmode="decimal" min="15" max="80" value="33">
+            </div>
+            <div class="field">
+              <label for="glb">Hips (in)</label>
+              <input id="glb" type="number" inputmode="decimal" min="15" max="80" value="38">
+            </div>
+          </div>
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="8" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="duo">
+            <div class="field">
+              <label for="wkg">Waist (cm)</label>
+              <input id="wkg" type="number" inputmode="decimal" min="38" max="203" value="84">
+            </div>
+            <div class="field">
+              <label for="gkg">Hips (cm)</label>
+              <input id="gkg" type="number" inputmode="decimal" min="38" max="203" value="97">
+            </div>
+          </div>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="173">
+          </div>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your waist-to-hip ratio</p>
+        <p class="r-num" id="rNum">— <small>WHR</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Waist-to-height ratio</span><b id="rWhtr">—</b></div>
+          <div class="r-row"><span>Waist-to-height category</span><b id="rWhtrCat">—</b></div>
+          <div class="r-row"><span>Waist for a 0.50 ratio</span><b id="rTarget">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>The measurement BMI misses</h2>
+  <p>Two people can share a BMI and carry their fat in completely different places — one around the organs, one under the skin of the hips and thighs — with very different metabolic risk. Abdominal (visceral) fat is the metabolically active kind, linked to insulin resistance and cardiovascular disease, and a tape measure around the waist captures it better than the scale does. That is why the WHO tracks waist-to-hip ratio and why waist-to-height has become the screening number guidelines reach for.</p>
+
+  <h2>Reading your two ratios</h2>
+  <table class="tbl">
+    <thead><tr><th>Measure</th><th>Lower risk</th><th>Increased risk</th></tr></thead>
+    <tbody>
+      <tr><td>Waist-to-hip — men</td><td>≤ 0.90</td><td>&gt; 0.90</td></tr>
+      <tr><td>Waist-to-hip — women</td><td>≤ 0.85</td><td>&gt; 0.85</td></tr>
+      <tr><td>Waist-to-height — everyone</td><td>&lt; 0.50</td><td>0.50–0.59 increased · ≥ 0.60 high</td></tr>
+    </tbody>
+  </table>
+  <p>Waist-to-height has the memorable rule: <em>keep your waist to less than half your height</em>. It needs no sex-specific table and holds up across ethnic groups where BMI cut-offs shift. The calculator shows the exact waist measurement that would put you at 0.50, so the target is a tape-measure number, not an abstraction.</p>
+
+  <h2>Measuring honestly</h2>
+  <p>Waist at the narrowest point between lowest rib and hip bone, tape horizontal, normal exhale, no pulling tight. Hips at the widest point of the buttocks. Measure in the morning before food for consistency, and track monthly — waist size often moves before scale weight does when training starts, because muscle gain can mask fat loss on the scale. For the fuller picture, combine this with <a href="/bmi-calculator">BMI</a> and the <a href="/body-fat-calculator">body fat calculator</a>; if the ratios say lose, the <a href="/calorie-deficit-calculator">calorie deficit calculator</a> turns that into a daily target.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a healthy waist-to-hip ratio?</summary><div class="a"><p>The WHO puts increased risk above 0.90 for men and 0.85 for women. Below those lines, fat distribution is considered lower-risk — though the ratio says nothing about total body fat.</p></div></details>
+    <details><summary>What is a healthy waist-to-height ratio?</summary><div class="a"><p>Keep your waist under half your height — a ratio below 0.5. Between 0.5 and 0.6 signals increased risk, and above 0.6 high risk, in NICE guidance. It works across sexes and ethnicities better than BMI cut-offs.</p></div></details>
+    <details><summary>Where exactly do I measure my waist?</summary><div class="a"><p>At the narrowest point between your lowest rib and the top of your hip bones, tape level, after breathing out normally — not sucking in. Hips are measured at the widest point of the buttocks.</p></div></details>
+    <details><summary>Is waist ratio better than BMI?</summary><div class="a"><p>They answer different questions. BMI estimates total mass for height but cannot tell muscle from fat or where fat sits. Waist ratios capture abdominal fat, which drives metabolic risk. Used together — as on this site — they give a fuller picture than either alone.</p></div></details>
+    <details><summary>How do I improve my waist ratio?</summary><div class="a"><p>The same way you lose visceral fat: a sustained calorie deficit, adequate protein, resistance training, sleep, and less alcohol. Spot reduction does not work; waist size falls as overall fat falls, often early.</p></div></details>
+  </div>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/bmi-calculator"><b>BMI Calculator</b><span>Body mass index & weight category</span></a>
+      <a class="rel-card" href="/body-fat-calculator"><b>Body Fat Calculator</b><span>Navy tape method, no equipment</span></a>
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>Daily target & goal date</span></a>
+      <a class="rel-card" href="/ideal-weight-calculator"><b>Ideal Weight Calculator</b><span>Four formulas, honestly compared</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Ratios are screening tools, not diagnoses. Pregnancy, ascites, and some conditions distort waist measurements — discuss concerns with a clinician.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitMetrics</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var wcm=val('wkg'); if(wcm!==null)set('wlb',Math.round(wcm/2.54*10)/10);
+      var hcm2=val('gkg'); if(hcm2!==null)set('glb',Math.round(hcm2/2.54*10)/10);
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var win=val('wlb'); if(win!==null)set('wkg',Math.round(win*2.54));
+      var hin2=val('glb'); if(hin2!==null)set('gkg',Math.round(hin2*2.54));
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var waist,hip,hIn;
+    if(us){waist=+$('wlb').value||0;hip=+$('glb').value||0;hIn=(+$('hft').value||0)*12+(+$('hin').value||0);}
+    else{waist=(+$('wkg').value||0)/2.54;hip=(+$('gkg').value||0)/2.54;hIn=(+$('hcm').value||0)/2.54;}
+    if(waist<15||waist>80||hip<15||hip>80||hIn<36||hIn>96){warn();$('rNum').innerHTML="— <small>WHR</small>";$('rCat').innerHTML="";['rWhtr','rWhtrCat','rTarget'].forEach(function(i){$(i).textContent="—"});$('rNote').textContent="";return;}
+    var whr=waist/hip, whtr=waist/hIn;
+    var whrLimit=male?0.90:0.85;
+    var ok=whr<=whrLimit;
+    $('rNum').innerHTML=whr.toFixed(2)+" <small>WHR</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:'+(ok?'var(--go)':'var(--mid)')+'">'+(ok?'Within WHO range':'Above WHO '+(male?'0.90':'0.85')+' line')+'</span>';
+    $('rWhtr').textContent=whtr.toFixed(2);
+    $('rWhtrCat').textContent=whtr<0.5?"Healthy — under half your height":(whtr<0.6?"Increased risk (0.50–0.59)":"High risk (≥ 0.60)");
+    var targetIn=hIn*0.5;
+    $('rTarget').textContent=us?targetIn.toFixed(1)+" in":(targetIn*2.54).toFixed(0)+" cm";
+    $('rNote').textContent="Measure waist at the narrowest point, hips at the widest, morning before food. Track monthly — waist often moves before the scale does.";
+  }
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['wlb','glb','hft','hin','wkg','gkg','hcm'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
