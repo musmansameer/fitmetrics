@@ -36,36 +36,36 @@
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
-        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
-        <a href="lean-body-mass-calculator.html" aria-current="page">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
-        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator" aria-current="page">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
-        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
-        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
-        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
-        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
-        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
-        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
-        <a href="protein-calculator.html">Protein Calculator<span>Daily grams by goal</span></a>
-        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
         </div>
       </div>
       <a class="nav-all" href="/">All calculators</a>
@@ -119,12 +119,13 @@
         <div class="field">
           <label for="bf">Body fat % <span style="font-weight:400;color:var(--muted)">(optional — sharper result)</span></label>
           <input id="bf" type="number" inputmode="decimal" min="3" max="60" placeholder="e.g. 20">
-          <p class="hint">Don't know it? <a href="body-fat-calculator.html">Measure it with a tape</a> in two minutes.</p>
+          <p class="hint">Don't know it? <a href="/body-fat-calculator">Measure it with a tape</a> in two minutes.</p>
         </div>
       </div>
       <div class="calc-result" aria-live="polite">
         <p class="r-label">Your lean body mass</p>
         <p class="r-num" id="rNum">—</p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
         <p class="r-cat" id="rCat"></p>
         <div class="r-rows">
           <div class="r-row"><span>Boer formula estimate</span><b id="rBoer">—</b></div>
@@ -147,15 +148,15 @@
   <p>Published for clinical use, Boer predicts lean mass from height, weight, and sex — the estimate this page shows by default:</p>
   <div class="formula">Men: LBM = 0.407×kg + 0.267×cm − 19.2<br>Women: LBM = 0.252×kg + 0.473×cm − 48.3</div>
   <h3>From body fat percentage (sharper)</h3>
-  <p>If you've measured your body fat — the <a href="body-fat-calculator.html">Navy tape method</a> takes two minutes — lean mass is simple subtraction, and it reflects <em>your</em> composition rather than a population average:</p>
+  <p>If you've measured your body fat — the <a href="/body-fat-calculator">Navy tape method</a> takes two minutes — lean mass is simple subtraction, and it reflects <em>your</em> composition rather than a population average:</p>
   <div class="formula">LBM = weight × (1 − body fat ÷ 100)</div>
   <p>When both numbers appear above and disagree, trust the body-fat version — Boer can't see whether you lift, and it drifts most for very muscular and very lean people.</p>
 
   <h2>Why track it while dieting</h2>
-  <p>The scale can't tell a good cut from a bad one; lean mass can. Losing 10 lb with lean mass held steady means 10 lb of fat gone — a clean result. Losing 10 lb with 4 of them lean means the diet is eating muscle, which lowers your <a href="bmr-calculator.html">resting burn</a> and sets up the rebound. The two protective levers are consistent: <a href="protein-calculator.html">protein around 1 g per pound</a> and resistance training through the deficit. Re-measure every few weeks and let the lean number, not the scale, grade your diet.</p>
+  <p>The scale can't tell a good cut from a bad one; lean mass can. Losing 10 lb with lean mass held steady means 10 lb of fat gone — a clean result. Losing 10 lb with 4 of them lean means the diet is eating muscle, which lowers your <a href="/bmr-calculator">resting burn</a> and sets up the rebound. The two protective levers are consistent: <a href="/protein-calculator">protein around 1 g per pound</a> and resistance training through the deficit. Re-measure every few weeks and let the lean number, not the scale, grade your diet.</p>
 
   <h2>Feeding the precision forward</h2>
-  <p>Your lean mass unlocks better numbers elsewhere: the Katch-McArdle formula in the <a href="bmr-calculator.html">BMR calculator</a> computes metabolism from lean tissue directly, and some athletes set protein by lean mass rather than total weight. It's the upgrade path from population estimates to numbers fitted to your actual body.</p>
+  <p>Your lean mass unlocks better numbers elsewhere: the Katch-McArdle formula in the <a href="/bmr-calculator">BMR calculator</a> computes metabolism from lean tissue directly, and some athletes set protein by lean mass rather than total weight. It's the upgrade path from population estimates to numbers fitted to your actual body.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -169,10 +170,10 @@
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
-      <a class="rel-card" href="body-fat-calculator.html"><b>Body Fat Calculator</b><span>Measure the input that sharpens this</span></a>
-      <a class="rel-card" href="bmr-calculator.html"><b>BMR Calculator</b><span>Katch-McArdle runs on your lean mass</span></a>
-      <a class="rel-card" href="protein-calculator.html"><b>Protein Calculator</b><span>Feed the tissue you're protecting</span></a>
-      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>Cut fat, keep the lean</span></a>
+      <a class="rel-card" href="/body-fat-calculator"><b>Body Fat Calculator</b><span>Measure the input that sharpens this</span></a>
+      <a class="rel-card" href="/bmr-calculator"><b>BMR Calculator</b><span>Katch-McArdle runs on your lean mass</span></a>
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Feed the tissue you're protecting</span></a>
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>Cut fat, keep the lean</span></a>
     </div>
   </section>
 </article>
@@ -188,39 +189,39 @@
     </div>
     <div>
       <h4>Body</h4>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="body-fat-calculator.html">Body Fat Calculator</a>
-      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
-      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
     </div>
     <div>
       <h4>Calories</h4>
-      <a href="tdee-calculator.html">TDEE Calculator</a>
-      <a href="bmr-calculator.html">BMR Calculator</a>
-      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
-      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
     </div>
     <div>
       <h4>Activity</h4>
-      <a href="calories-burned-walking.html">Calories Burned Walking</a>
-      <a href="calories-burned-running.html">Calories Burned Running</a>
-      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
-      <a href="steps-to-calories.html">Steps to Calories</a>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
     </div>
     <div>
       <h4>Nutrition</h4>
-      <a href="macro-calculator.html">Macro Calculator</a>
-      <a href="protein-calculator.html">Protein Calculator</a>
-      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
     </div>
     <div>
       <h4>Site</h4>
-      <a href="about.html">About</a>
-      <a href="methodology.html">How we calculate</a>
-      <a href="contact.html">Contact</a>
-      <a href="medical-disclaimer.html">Medical disclaimer</a>
-      <a href="privacy-policy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
     </div>
   </div>
   <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
@@ -231,11 +232,29 @@
   var $=function(id){return document.getElementById(id)};
   var us=true, male=true;
   function fmt(kg){return us?(kg*2.20462).toFixed(1)+" lb":kg.toFixed(1)+" kg"}
+  
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
   function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
     var kg,cm,bf=+$('bf').value||0;
     if(us){cm=((+$('hft').value||0)*12+(+$('hin').value||0))*2.54;kg=(+$('wlb').value||0)/2.20462;}
     else{cm=+$('hcm').value||0;kg=+$('wkg').value||0;}
-    if(kg<20||cm<90){$('rNum').textContent="—";$('rCat').innerHTML="";$('rBoer').textContent="—";$('rBf').textContent="add body fat %";$('rPct').textContent=$('rFat').textContent="—";$('rNote').textContent="";return;}
+    if(kg<20||kg>320||cm<90||cm>240){warn();$('rNum').textContent="—";$('rCat').innerHTML="";$('rBoer').textContent="—";$('rBf').textContent="add body fat %";$('rPct').textContent=$('rFat').textContent="—";$('rNote').textContent="";return;}
     var boer=male?(0.407*kg+0.267*cm-19.2):(0.252*kg+0.473*cm-48.3);
     var main=boer, fromBf=null;
     $('rBoer').textContent=fmt(boer);
@@ -243,7 +262,7 @@
       fromBf=kg*(1-bf/100);
       $('rBf').textContent=fmt(fromBf);
       main=fromBf;
-    }else{$('rBf').textContent="add body fat %";}
+    }else{$('rBf').textContent="add body fat %";if(bf!==0)warn();}
     main=Math.min(main,kg);
     $('rNum').textContent=fmt(main);
     var pct=main/kg*100;
@@ -253,7 +272,7 @@
     $('rNote').textContent=fromBf!==null?"This uses your measured composition — the more reliable of the two methods.":"Add your body fat % for a result fitted to your actual composition rather than a population formula.";
   }
   function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
-  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
   seg('sM','sF',function(v){male=v});
   ['hft','hin','wlb','hcm','wkg','bf'].forEach(function(id){$(id).addEventListener('input',calc)});
   calc();
