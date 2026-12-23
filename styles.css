@@ -253,3 +253,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   .sticky-result .sr-cat{font-size:.85rem;color:#CBD8D3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   body.has-sticky-result{padding-bottom:66px}
 }
+
+/* ===== Per-calculator icons + cluster color accents ===== */
+.cl-body{--acc:#0B7A55;--acc-bg:#E7F5EF}
+.cl-calories{--acc:#B97A0A;--acc-bg:#FDF3E0}
+.cl-activity{--acc:#2E6DA8;--acc-bg:#E8F1F9}
+.cl-nutrition{--acc:#0E7C86;--acc-bg:#E4F4F5}
+.cl-strength{--acc:#C24E1F;--acc-bg:#FCEEE7}
+.rel-card.has-icon{position:relative;border-top:3px solid var(--acc,var(--line));padding:18px 16px 16px}
+.rel-card.has-icon:hover{border-color:var(--acc,var(--go));box-shadow:0 6px 18px rgba(16,34,30,.10)}
+.card-icon{width:42px;height:42px;border-radius:12px;background:var(--acc-bg,#EEF3F0);color:var(--acc,var(--go-dark));display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.card-tag{position:absolute;top:14px;right:14px;font-family:var(--display);font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--acc-bg,#EEF3F0);color:var(--acc,var(--go-dark))}
+.cluster-sec .eyebrow{color:var(--acc,var(--go-dark))}
+.mega a .mega-ic{display:inline-flex;vertical-align:-3px;margin-right:7px;color:var(--acc,var(--go-dark))}

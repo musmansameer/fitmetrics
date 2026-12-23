@@ -145,3 +145,67 @@
     }else{bar.classList.add('show');}
   }
 })();
+
+/* Per-calculator icons + cluster color accents on cards and mega menu. */
+(function(){
+  var ICONS={
+"bmi-calculator":["body",'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9a3.5 3.5 0 0 1 6 0"/><line x1="12" y1="9" x2="13.5" y2="6.5"/>'],
+"body-fat-calculator":["body",'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/>'],
+"lean-body-mass-calculator":["body",'<path d="M6 20v-6a6 6 0 0 1 12 0v6"/><path d="M6 20h12M9 20v-4M15 20v-4"/>'],
+"ideal-weight-calculator":["body",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'],
+"waist-ratio-calculator":["body",'<path d="M4 8c2.5-1.6 5.5-1.6 8 0s5.5 1.6 8 0"/><path d="M4 16c2.5 1.6 5.5 1.6 8 0s5.5-1.6 8 0"/><line x1="12" y1="6" x2="12" y2="18"/>'],
+"tdee-calculator":["calories",'<path d="M12 3c1 3-2 4.5-2 7a4 4 0 0 0 8 0c0-1.5-.5-2.5-1.5-4C15 8 14 9 13.5 10 13 8 12.5 5.5 12 3z"/><path d="M7 21h10"/>'],
+"bmr-calculator":["calories",'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>'],
+"maintenance-calorie-calculator":["calories",'<line x1="12" y1="4" x2="12" y2="20"/><path d="M5 7h14M5 7l-2.5 6a3.5 3.5 0 0 0 5 0L5 7zM19 7l-2.5 6a3.5 3.5 0 0 0 5 0L19 7zM8 20h8"/>'],
+"calorie-deficit-calculator":["calories",'<polyline points="4 6 10 12 13 9 20 16"/><polyline points="15 16 20 16 20 11"/>'],
+"calorie-surplus-calculator":["calories",'<polyline points="4 18 10 12 13 15 20 8"/><polyline points="15 8 20 8 20 13"/>'],
+"calories-burned-walking":["activity",'<path d="M7 4a2 2 0 1 1 0 .01M13 21l-2.5-4L13 13l-1-4-3 2-2.5 1M12 9l3 2 3 1M10.5 17L8 20"/>'],
+"calories-burned-running":["activity",'<polygon points="13 2 5 13 11 13 9 22 19 10 13 10 13 2"/>'],
+"calories-burned-cycling":["activity",'<circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17 10 8h5l3 9M10 8 8.5 5H6M15 8l-1.5-3H11"/>'],
+"steps-to-calories":["activity",'<path d="M8 4c1.8 0 3 2 3 4.5S9.8 13 8 13 5 11 5 8.5 6.2 4 8 4z"/><path d="M16 11c1.8 0 3 2 3 4.5S17.8 20 16 20s-3-2-3-4.5 1.2-4.5 3-4.5z"/>'],
+"running-pace-calculator":["activity",'<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l3 2M9.5 2.5h5M12 2.5v3"/>'],
+"heart-rate-zone-calculator":["activity",'<path d="M12 20s-7-4.3-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.7-9 9-9 9z"/><polyline points="6 12 9.5 12 11 9.5 13 14 14.5 12 18 12"/>'],
+"macro-calculator":["nutrition",'<path d="M12 3a9 9 0 1 0 9 9h-9V3z"/><path d="M15 2.5A9 9 0 0 1 21.5 9H15V2.5z"/>'],
+"protein-calculator":["nutrition",'<path d="M15 4a5 5 0 0 1 5 5c0 2-1 3.5-2.5 4.5L12 19a2.8 2.8 0 0 1-4-4l5.5-5.5C14.5 8 14 6 15 4z"/><circle cx="9" cy="15" r="1" fill="currentColor"/>'],
+"water-intake-calculator":["nutrition",'<path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>'],
+"one-rep-max-calculator":["strength",'<path d="M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/>']
+  };
+  var NEW=["one-rep-max-calculator", "heart-rate-zone-calculator", "running-pace-calculator", "waist-ratio-calculator", "calorie-surplus-calculator"];
+  var POPULAR=["bmi-calculator", "tdee-calculator", "macro-calculator"];
+  function slugOf(a){
+    var href=a.getAttribute('href')||'';
+    return href.replace(/^\//,'').replace(/\/$/,'');
+  }
+  function svg(inner,size){
+    return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+inner+'</svg>';
+  }
+  var onHome=!!document.getElementById('calcSearch');
+  document.querySelectorAll('a.rel-card').forEach(function(card){
+    var slug=slugOf(card), meta=ICONS[slug];
+    if(!meta||card.querySelector('.card-icon'))return;
+    card.classList.add('has-icon','cl-'+meta[0]);
+    var ic=document.createElement('span');
+    ic.className='card-icon'; ic.innerHTML=svg(meta[1],22);
+    card.insertBefore(ic,card.firstChild);
+    if(onHome&&(NEW.indexOf(slug)>-1||POPULAR.indexOf(slug)>-1)){
+      var tag=document.createElement('span');
+      tag.className='card-tag';
+      tag.textContent=NEW.indexOf(slug)>-1?'New':'Popular';
+      card.appendChild(tag);
+    }
+  });
+  document.querySelectorAll('.cluster-sec').forEach(function(sec){
+    var eb=sec.querySelector('.eyebrow');
+    if(!eb)return;
+    var name=eb.textContent.trim().toLowerCase();
+    sec.classList.add('cl-'+name);
+  });
+  document.querySelectorAll('.mega a').forEach(function(a){
+    var meta=ICONS[slugOf(a)];
+    if(!meta||a.querySelector('.mega-ic'))return;
+    a.classList.add('cl-'+meta[0]);
+    var ic=document.createElement('span');
+    ic.className='mega-ic'; ic.innerHTML=svg(meta[1],16);
+    a.insertBefore(ic,a.firstChild);
+  });
+})();
