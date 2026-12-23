@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fitmetrics.example/sitemap.xml
+Sitemap: https://fitbodymetric.com/sitemap.xml
