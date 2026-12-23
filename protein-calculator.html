@@ -36,36 +36,36 @@
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="bmi-calculator.html">BMI Calculator<span>Body mass index &amp; weight category</span></a>
-        <a href="body-fat-calculator.html">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
-        <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
-        <a href="ideal-weight-calculator.html">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="tdee-calculator.html">TDEE Calculator<span>Total daily energy expenditure</span></a>
-        <a href="bmr-calculator.html">BMR Calculator<span>Your resting metabolic rate</span></a>
-        <a href="maintenance-calorie-calculator.html">Maintenance Calories<span>Calories to stay the same weight</span></a>
-        <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="calories-burned-walking.html">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
-        <a href="calories-burned-running.html">Calories Burned Running<span>Per mile and per session</span></a>
-        <a href="calories-burned-cycling.html">Calories Burned Cycling<span>Road or stationary riding</span></a>
-        <a href="steps-to-calories.html">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
         </div>
       </div>
       <div class="nav-group">
         <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
         <div class="mega">
-        <a href="macro-calculator.html">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
-        <a href="protein-calculator.html" aria-current="page">Protein Calculator<span>Daily grams by goal</span></a>
-        <a href="water-intake-calculator.html">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator" aria-current="page">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
         </div>
       </div>
       <a class="nav-all" href="/">All calculators</a>
@@ -117,6 +117,7 @@
       <div class="calc-result" aria-live="polite">
         <p class="r-label">Your daily protein</p>
         <p class="r-num" id="rNum">— <small>g/day</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
         <p class="r-cat" id="rCat"></p>
         <div class="r-rows">
           <div class="r-row"><span>Recommended range</span><b id="rRange">—</b></div>
@@ -141,7 +142,7 @@
       <tr><td>Building muscle</td><td>0.7–1.0 g/lb</td></tr>
     </tbody>
   </table>
-  <p>Notice cutting sits at the <em>top</em>. That surprises people, but it's the most consistent finding in the field: in a <a href="calorie-deficit-calculator.html">calorie deficit</a>, high protein is what determines whether the weight you lose is fat or muscle — and it blunts hunger more per calorie than carbs or fat, which makes the deficit itself easier to hold.</p>
+  <p>Notice cutting sits at the <em>top</em>. That surprises people, but it's the most consistent finding in the field: in a <a href="/calorie-deficit-calculator">calorie deficit</a>, high protein is what determines whether the weight you lose is fat or muscle — and it blunts hunger more per calorie than carbs or fat, which makes the deficit itself easier to hold.</p>
 
   <h2>What your target looks like as food</h2>
   <p>Gram targets feel abstract until you price them in meals. Rough protein contents: a chicken breast ~50 g, a can of tuna ~40 g, 6 oz Greek yogurt ~17 g, three eggs ~18 g, a scoop of whey ~25 g, a cup of lentils ~18 g, a block of firm tofu ~35 g. A 150 g day is a chicken breast at lunch, yogurt and eggs through the morning, fish or meat at dinner — done, no powder required. Powder earns its place as a convenience for the last 25–50 g on busy days, not as a foundation.</p>
@@ -150,7 +151,7 @@
   <p>Total daily intake matters most; distribution is the refinement. The evidence favors spreading protein across 3–5 feedings of roughly 25–45 g each rather than backloading one giant dinner — each protein-rich meal triggers a muscle-building response that a single meal can't repeat all day. The per-meal figure above does this math for you. The "30 g per meal absorption limit" you'll see online is a myth: bigger servings digest fine, they just process more slowly.</p>
 
   <h2>Fitting protein into your full diet</h2>
-  <p>Protein is one lever of three. Once your gram target is set, the <a href="macro-calculator.html">macro calculator</a> builds carbs and fat around it inside your calorie budget, and the <a href="tdee-calculator.html">TDEE calculator</a> sets that budget in the first place. If you train seriously, run the numbers in that order — calories, then protein, then let carbs and fat fill the rest.</p>
+  <p>Protein is one lever of three. Once your gram target is set, the <a href="/macro-calculator">macro calculator</a> builds carbs and fat around it inside your calorie budget, and the <a href="/tdee-calculator">TDEE calculator</a> sets that budget in the first place. If you train seriously, run the numbers in that order — calories, then protein, then let carbs and fat fill the rest.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -164,10 +165,10 @@
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
-      <a class="rel-card" href="macro-calculator.html"><b>Macro Calculator</b><span>Build carbs &amp; fat around this target</span></a>
-      <a class="rel-card" href="calorie-deficit-calculator.html"><b>Calorie Deficit Calculator</b><span>The cut this protein protects</span></a>
-      <a class="rel-card" href="lean-body-mass-calculator.html"><b>Lean Body Mass Calculator</b><span>The tissue you're feeding</span></a>
-      <a class="rel-card" href="tdee-calculator.html"><b>TDEE Calculator</b><span>Your calorie budget</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Build carbs &amp; fat around this target</span></a>
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>The cut this protein protects</span></a>
+      <a class="rel-card" href="/lean-body-mass-calculator"><b>Lean Body Mass Calculator</b><span>The tissue you're feeding</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Your calorie budget</span></a>
     </div>
   </section>
 </article>
@@ -183,39 +184,39 @@
     </div>
     <div>
       <h4>Body</h4>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="body-fat-calculator.html">Body Fat Calculator</a>
-      <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>
-      <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
     </div>
     <div>
       <h4>Calories</h4>
-      <a href="tdee-calculator.html">TDEE Calculator</a>
-      <a href="bmr-calculator.html">BMR Calculator</a>
-      <a href="maintenance-calorie-calculator.html">Maintenance Calories</a>
-      <a href="calorie-deficit-calculator.html">Calorie Deficit Calculator</a>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
     </div>
     <div>
       <h4>Activity</h4>
-      <a href="calories-burned-walking.html">Calories Burned Walking</a>
-      <a href="calories-burned-running.html">Calories Burned Running</a>
-      <a href="calories-burned-cycling.html">Calories Burned Cycling</a>
-      <a href="steps-to-calories.html">Steps to Calories</a>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
     </div>
     <div>
       <h4>Nutrition</h4>
-      <a href="macro-calculator.html">Macro Calculator</a>
-      <a href="protein-calculator.html">Protein Calculator</a>
-      <a href="water-intake-calculator.html">Water Intake Calculator</a>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
     </div>
     <div>
       <h4>Site</h4>
-      <a href="about.html">About</a>
-      <a href="methodology.html">How we calculate</a>
-      <a href="contact.html">Contact</a>
-      <a href="medical-disclaimer.html">Medical disclaimer</a>
-      <a href="privacy-policy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
     </div>
   </div>
   <div class="foot-base">&copy; 2026 FitMetrics. Educational use only &mdash; not a substitute for professional medical advice.</div>
@@ -231,10 +232,28 @@
     cut:{lo:0.8,hi:1.1,main:1.0,pill:"Cutting",note:"High on purpose: in a deficit, protein is what decides whether you lose fat or muscle."},
     gain:{lo:0.7,hi:1.0,main:0.9,pill:"Building muscle",note:"Pair with a modest surplus and progressive lifting — more protein than this shows no added benefit."}
   };
+  
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+      var gkg=val('gkg'); if(gkg!==null)set('glb',Math.round(gkg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+      var glb=val('glb'); if(glb!==null)set('gkg',Math.round(glb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
   function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
     var lb = us ? (+$('wlb').value||0) : (+$('wkg').value||0)*2.20462;
     var meals=+$('meals').value, g=G[$('goal').value];
-    if(lb<40){$('rNum').innerHTML="— <small>g/day</small>";$('rCat').innerHTML="";$('rRange').textContent=$('rMeal').textContent=$('rCal').textContent="—";$('rNote').textContent="";return;}
+    if(lb<40||lb>710){warn();$('rNum').innerHTML="— <small>g/day</small>";$('rCat').innerHTML="";$('rRange').textContent=$('rMeal').textContent=$('rCal').textContent="—";$('rNote').textContent="";return;}
     var main=Math.round(lb*g.main), lo=Math.round(lb*g.lo), hi=Math.round(lb*g.hi);
     $('rNum').innerHTML=main+" <small>g/day</small>";
     $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+g.pill+'</span>';
@@ -244,7 +263,7 @@
     $('rNote').textContent=g.note;
   }
   function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
-  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
   ['wlb','wkg'].forEach(function(id){$(id).addEventListener('input',calc)});
   $('goal').addEventListener('change',calc);
   $('meals').addEventListener('change',calc);
