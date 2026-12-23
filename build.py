@@ -50,7 +50,7 @@ TRUST = [
     ("terms.html",              "Terms of use"),
 ]
 
-BRAND = "FitMetrics"
+BRAND = "FitBodyMetric"
 
 
 def nav_html(current):
@@ -71,7 +71,7 @@ def nav_html(current):
     home_cur = ' aria-current="page"' if current == "index.html" else ''
     return f'''<header class="site-head">
   <div class="head-in">
-    <a class="logo" href="/">Fit<b>Metrics</b></a>
+    <a class="logo" href="/">FitBody<b>Metric</b></a>
     <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
     <nav class="site-nav" id="siteNav" aria-label="Calculators">
 {groups}
