@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plate Calculator — Barbell Plates Per Side (lb &amp;amp; kg) | FitBodyMetric</title>
+<meta name="description" content="Free plate calculator: enter your target barbell weight and bar type to see exactly which plates to load per side in lb or kg, plus the achievable total.">
+<link rel="canonical" href="https://fitbodymetric.com/plate-calculator">
+<meta property="og:title" content="Plate Calculator — Barbell Plates Per Side (lb &amp;amp; kg)">
+<meta property="og:description" content="Which plates go on each side? Enter target weight and bar — get the exact plate combination in lb or kg.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/plate-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Plate Calculator — Barbell Plates Per Side (lb &amp;amp; kg)">
+<meta name="twitter:description" content="Which plates go on each side? Enter target weight and bar — get the exact plate combination in lb or kg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitBodyMetric Plate Calculator", "url": "https://fitbodymetric.com/plate-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free plate calculator: enter your target barbell weight and bar type to see exactly which plates to load per side in lb or kg, plus the achievable total."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many plates is 225 lb?", "acceptedAnswer": {"@type": "Answer", "text": "On a 45 lb bar, 225 lb is two 45 lb plates per side (90 lb per side plus the bar). It is the classic \"two-plate\" milestone for bench, squat and deadlift."}}, {"@type": "Question", "name": "How much does an Olympic barbell weigh?", "acceptedAnswer": {"@type": "Answer", "text": "A men's Olympic bar is 20 kg (about 44–45 lb) and a women's is 15 kg (about 33–35 lb). Specialty bars vary — check the end cap before loading."}}, {"@type": "Question", "name": "What plates do I need for 100 kg?", "acceptedAnswer": {"@type": "Answer", "text": "On a 20 kg bar you need 40 kg per side: 25 + 15. On a 15 kg women's bar it is 42.5 kg per side: 25 + 15 + 2.5."}}, {"@type": "Question", "name": "Why can't I load my exact target weight?", "acceptedAnswer": {"@type": "Answer", "text": "Standard plates only make certain totals — multiples of 5 lb or 2.5 kg with typical sets. The calculator shows the closest loadable weight; fractional plates close the remaining gap."}}, {"@type": "Question", "name": "Do collars count toward the weight?", "acceptedAnswer": {"@type": "Answer", "text": "Competition collars (2.5 kg each) do and are included in meet totals. Light gym spring collars weigh almost nothing and are usually ignored."}}, {"@type": "Question", "name": "Should the heaviest plate go on first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — heaviest innermost, lightest outermost. It keeps the load balanced near the centre of the bar and makes plate changes between sets faster."}}, {"@type": "Question", "name": "How do I convert a kg programme to lb plates?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply kilograms by 2.205 to get pounds, round to the nearest loadable 5 lb, then use the calculator. A 100 kg squat is about 220 lb — load 225 (45 + 45 per side) or 215 for a slightly lighter day."}}, {"@type": "Question", "name": "What warm-up jumps should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Plate-friendly jumps of roughly 40–50 lb (20 kg) work well: bar, 95, 135, 185, then your 225 lb work set. Smaller jumps as you approach heavy singles."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fitbodymetric.com/"}, {"@type": "ListItem", "position": 2, "name": "Strength calculators", "item": "https://fitbodymetric.com/#strength"}, {"@type": "ListItem", "position": 3, "name": "Plate Calculator", "item": "https://fitbodymetric.com/plate-calculator"}]}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">FitBody<b>Metric</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator" aria-current="page">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        <a href="/ffmi-calculator">FFMI Calculator<span>Fat-free mass index &amp; muscularity</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        <a href="/reverse-dieting-calculator">Reverse Dieting Calculator<span>Ramp calories back to maintenance</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        <a href="/calories-burned-swimming">Calories Burned Swimming<span>By stroke, weight &amp; time</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator<span>Eating window &amp; fasting schedule</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        <a href="/plate-calculator" aria-current="page">Plate Calculator<span>Plates per side for any barbell weight</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#strength">Strength calculators</a> &rsaquo; <span>Plate Calculator</span></nav>
+  <h1>Plate Calculator</h1>
+    <p class="sub">Enter your target weight and bar — get the exact plates to load on each side, in pounds or kilograms, no mental maths between sets.</p>
+    <p class="reviewed">Standard lb &amp; kg plate sets, greedy loading <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">Pounds (lb)</button>
+          <button type="button" id="uM" aria-pressed="false">Kilograms (kg)</button>
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="targetLb">Target weight (lb)</label>
+            <input id="targetLb" type="number" inputmode="decimal" min="45" max="1500" value="225">
+          </div>
+          <div class="field">
+            <label for="barLb">Bar weight</label>
+            <select id="barLb">
+              <option value="45" selected>45 lb — standard Olympic bar</option>
+              <option value="35">35 lb — women's / light bar</option>
+            </select>
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="targetKg">Target weight (kg)</label>
+            <input id="targetKg" type="number" inputmode="decimal" min="20" max="680" value="100">
+          </div>
+          <div class="field">
+            <label for="barKg">Bar weight</label>
+            <select id="barKg">
+              <option value="20" selected>20 kg — men's Olympic bar</option>
+              <option value="15">15 kg — women's Olympic bar</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint">Plates assumed: 45/35/25/10/5/2.5 lb or 25/20/15/10/5/2.5/1.25 kg.</p>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Plates per side</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Weight per side</span><b id="rSide">—</b></div>
+          <div class="r-row"><span>Achievable total</span><b id="rTotal">—</b></div>
+          <div class="r-row"><span>Difference from target</span><b id="rDiff">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is a plate calculator?</h2>
+  <p>A plate calculator tells you exactly which weight plates to put on each side of a barbell to reach a target total weight. It sounds trivial until you are mid-workout, heart rate up, trying to work out what 187.5 lb looks like on a 45 lb bar — or converting a programme written in kilograms to the pound plates in your gym. The maths is simple but error-prone under fatigue, and loading the wrong weight (or worse, different weights on each side) wastes sets and can be unsafe. This calculator does the division instantly for standard pound and kilogram plate sets, including women's and men's Olympic bars.</p>
+  <p>It pairs naturally with percentage-based programming: take a training weight from our <a href="/one-rep-max-calculator">one rep max calculator</a> — say 85% of your max — and this page turns it into plates. Our guide on <a href="/guides/how-to-calculate-one-rep-max">how to calculate your one rep max safely</a> explains where those percentages come from.</p>
+
+  <h2>How plates per side are calculated</h2>
+  <p>Subtract the bar, halve the remainder, then load the heaviest plates first (a &ldquo;greedy&rdquo; combination), which uses the fewest plates and keeps the load close to the centre of the bar:</p>
+  <div class="formula">Weight per side = (target weight &minus; bar weight) &divide; 2<br>Load heaviest plates first: 45, 35, 25, 10, 5, 2.5 lb</div>
+  <p>Worked example with the defaults: a 225 lb target on a 45 lb bar leaves 180 lb of plates, 90 lb per side — loaded as <strong>45 + 45</strong>, the classic two-plate bench or squat. Switch to kilograms and the default 100 kg on a 20 kg bar leaves 40 kg per side, loaded as <strong>25 + 15</strong>. If your target cannot be built exactly from standard plates (187 lb, say), the calculator shows the closest loadable total and the difference, so you can round your target or add fractional plates.</p>
+
+  <h2>Barbell plate chart: common weights</h2>
+  <p>On a standard 45 lb bar with pound plates, the loads you will use most:</p>
+  <table class="tbl">
+    <thead><tr><th>Total (lb)</th><th>Per side</th><th>Plates per side</th></tr></thead>
+    <tbody>
+      <tr><td>95</td><td>25</td><td>25</td></tr>
+      <tr><td>135</td><td>45</td><td>45</td></tr>
+      <tr><td>155</td><td>55</td><td>45 + 10</td></tr>
+      <tr><td>185</td><td>70</td><td>45 + 25</td></tr>
+      <tr><td>205</td><td>80</td><td>45 + 35</td></tr>
+      <tr><td>225</td><td>90</td><td>45 + 45</td></tr>
+      <tr><td>275</td><td>115</td><td>45 + 45 + 25</td></tr>
+      <tr><td>315</td><td>135</td><td>45 + 45 + 45</td></tr>
+      <tr><td>365</td><td>160</td><td>45 + 45 + 45 + 25</td></tr>
+      <tr><td>405</td><td>180</td><td>45 + 45 + 45 + 45</td></tr>
+    </tbody>
+  </table>
+  <p>Kilogram gyms use colour-coded bumper or calibrated plates (25 kg red, 20 kg blue, 15 kg yellow, 10 kg green), so 100 kg is 25 + 15 per side and the milestone 140 kg is 25 + 25 + 10. Note that a 45 lb plate is 20.4 kg, not 20 — mixing lb and kg plates on one bar quietly unbalances it.</p>
+
+  <h2>Bars, plates and variations that change the load</h2>
+  <p>Bar weight is the most common loading error. A men's Olympic bar is 20 kg (44 lb, usually rounded to 45 lb in US gyms), a women's Olympic bar is 15 kg (33 lb, often 35 lb in pound gyms), and specialty bars — safety squat, trap/hex, EZ-curl — all weigh something different again; check the end cap or weigh the bar once and remember it. Collars add roughly 0.5–2.5 kg per side depending on type; competition collars are 2.5 kg each and count toward the total, gym spring collars are negligible. Fractional plates (0.25–1 kg, or 0.5–1.25 lb) let you microload presses and make percentage targets exact. If your gym lacks 35 lb plates — many do — some combinations change: 205 lb becomes 45 + 25 + 10 per side instead of 45 + 35.</p>
+
+  <h2>Loading safety: collars, balance and warm-ups</h2>
+  <p>Always load both sides identically and re-check before unracking; a 5 lb difference is easy to miss and twists the bar in your hands or on your back. Use collars whenever plates could slide — deadlifts, rows, any lift where the bar tilts — and load heaviest plates innermost so the mass sits close to you. Build warm-up sets in plate-friendly jumps: for a 225 lb work set, 45 (bar) → 95 → 135 → 185 → 225 uses simple plate changes and doubles as a loading check. Use a spotter or safety arms for heavy bench and squat work, and never strip all plates from one side of a racked bar — it will flip.</p>
+
+  <h2>From target weight to a training plan</h2>
+  <p>Most strength programmes prescribe loads as percentages of one rep max or as small weekly jumps. A practical loop: estimate your max with the <a href="/one-rep-max-calculator">1RM calculator</a>, take the percentage for today's session, round to the nearest loadable weight here, and add 2.5–5 lb (1.25–2.5 kg) when you complete all reps with good form. For accessories and hypertrophy work, exact loading matters less than effort and progression — but knowing your plates still saves the between-set arithmetic. Track what you actually loaded, not just the target, so next week's jump is real.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How many plates is 225 lb?</summary><div class="a"><p>On a 45 lb bar, 225 lb is two 45 lb plates per side (90 lb per side plus the bar). It is the classic &ldquo;two-plate&rdquo; milestone for bench, squat and deadlift.</p></div></details>
+    <details><summary>How much does an Olympic barbell weigh?</summary><div class="a"><p>A men's Olympic bar is 20 kg (about 44–45 lb) and a women's is 15 kg (about 33–35 lb). Specialty bars vary — check the end cap before loading.</p></div></details>
+    <details><summary>What plates do I need for 100 kg?</summary><div class="a"><p>On a 20 kg bar you need 40 kg per side: 25 + 15. On a 15 kg women's bar it is 42.5 kg per side: 25 + 15 + 2.5.</p></div></details>
+    <details><summary>Why can't I load my exact target weight?</summary><div class="a"><p>Standard plates only make certain totals — multiples of 5 lb or 2.5 kg with typical sets. The calculator shows the closest loadable weight; fractional plates close the remaining gap.</p></div></details>
+    <details><summary>Do collars count toward the weight?</summary><div class="a"><p>Competition collars (2.5 kg each) do and are included in meet totals. Light gym spring collars weigh almost nothing and are usually ignored.</p></div></details>
+    <details><summary>Should the heaviest plate go on first?</summary><div class="a"><p>Yes — heaviest innermost, lightest outermost. It keeps the load balanced near the centre of the bar and makes plate changes between sets faster.</p></div></details>
+    <details><summary>How do I convert a kg programme to lb plates?</summary><div class="a"><p>Multiply kilograms by 2.205 to get pounds, round to the nearest loadable 5 lb, then use the calculator. A 100 kg squat is about 220 lb — load 225 (45 + 45 per side) or 215 for a slightly lighter day.</p></div></details>
+    <details><summary>What warm-up jumps should I use?</summary><div class="a"><p>Plate-friendly jumps of roughly 40–50 lb (20 kg) work well: bar, 95, 135, 185, then your 225 lb work set. Smaller jumps as you approach heavy singles.</p></div></details>
+  </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://iwf.sport/weightlifting_/" rel="noopener" target="_blank">International Weightlifting Federation — equipment and competition standards</a></li>
+    <li><a href="https://www.acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines" rel="noopener" target="_blank">ACSM — Physical Activity Guidelines and resistance training resources</a></li>
+    <li><a href="https://www.nsca.com/education/articles/" rel="noopener" target="_blank">NSCA — strength training articles and technique resources</a></li>
+  </ul>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/one-rep-max-calculator"><b>One Rep Max Calculator</b><span>Estimate your max and training %</span></a>
+      <a class="rel-card" href="/guides/how-to-calculate-one-rep-max"><b>How to Calculate Your 1RM</b><span>Safe testing, step by step</span></a>
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Fuel the strength you are building</span></a>
+      <a class="rel-card" href="/lean-body-mass-calculator"><b>Lean Body Mass Calculator</b><span>Muscle mass behind the lifts</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Results here are estimates for general information — talk to a healthcare provider before making decisions about your health, diet or training.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitBodyMetric</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+      <a href="/ffmi-calculator">FFMI Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+      <a href="/reverse-dieting-calculator">Reverse Dieting Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+      <a href="/calories-burned-swimming">Calories Burned Swimming</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+      <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+      <a href="/plate-calculator">Plate Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitBodyMetric. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true;
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  function fmt(v){return (Math.round(v*100)/100).toString();}
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var target=us?(+$('targetLb').value||0):(+$('targetKg').value||0);
+    var bar=us?(+$('barLb').value||0):(+$('barKg').value||0);
+    var unit=us?"lb":"kg";
+    var max=us?1500:680;
+    if(!isFinite(target)||target<bar||target>max||bar<=0){
+      warn();$('rNum').textContent="—";$('rCat').innerHTML="";
+      ['rSide','rTotal','rDiff'].forEach(function(i){$(i).textContent="—"});
+      $('rNote').textContent=target>0&&target<bar?"Target is below the bar weight \u2014 the empty bar is already heavier.":"";
+      return;
+    }
+    var plates=us?[45,35,25,10,5,2.5]:[25,20,15,10,5,2.5,1.25];
+    var perSide=(target-bar)/2;
+    var remaining=perSide, chosen=[];
+    plates.forEach(function(p){
+      while(remaining>=p-1e-9){chosen.push(p);remaining-=p;}
+    });
+    var loaded=chosen.reduce(function(a,b){return a+b},0);
+    var total=bar+loaded*2;
+    var diff=target-total;
+    $('rNum').innerHTML=(chosen.length?chosen.map(fmt).join(" + "):"Bar only")+" <small>"+unit+" / side</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:'+(diff<1e-9?'var(--go)':'var(--mid)')+'">'
+      +(diff<1e-9?"Exact load":"Closest loadable weight")+"</span>";
+    $('rSide').textContent=fmt(loaded)+" "+unit;
+    $('rTotal').textContent=fmt(total)+" "+unit;
+    $('rDiff').textContent=diff<1e-9?"0 "+unit+" (exact)":fmt(diff)+" "+unit+" under target";
+    $('rNote').textContent="Load heaviest plates first, match both sides, and use collars. "
+      +(diff<1e-9?"":"Add fractional plates or round your target to load exactly.");
+  }
+  seg('uUS','uM',function(v){us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  ['targetLb','barLb','targetKg','barKg'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
