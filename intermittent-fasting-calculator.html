@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intermittent Fasting Calculator — Eating Window &amp;amp; Fasting Schedule | FitBodyMetric</title>
+<meta name="description" content="Free intermittent fasting calculator: pick 14:10, 16:8, 18:6, 20:4 or OMAD and your first-meal time to get your eating window, fasting hours and meal times.">
+<link rel="canonical" href="https://fitbodymetric.com/intermittent-fasting-calculator">
+<meta property="og:title" content="Intermittent Fasting Calculator — Eating Window &amp;amp; Fasting Schedule">
+<meta property="og:description" content="Your eating window and fasting hours for 14:10, 16:8, 18:6, 20:4 and OMAD — pick a protocol and first-meal time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/intermittent-fasting-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Intermittent Fasting Calculator — Eating Window &amp;amp; Fasting Schedule">
+<meta name="twitter:description" content="Your eating window and fasting hours for 14:10, 16:8, 18:6, 20:4 and OMAD — pick a protocol and first-meal time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitBodyMetric Intermittent Fasting Calculator", "url": "https://fitbodymetric.com/intermittent-fasting-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free intermittent fasting calculator: pick 14:10, 16:8, 18:6, 20:4 or OMAD and your first-meal time to get your eating window, fasting hours and meal times."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does coffee break a fast?", "acceptedAnswer": {"@type": "Answer", "text": "Black coffee, plain tea and water contain negligible calories and do not meaningfully break a fast. Milk, sugar, creamers and sweetened drinks do — keep them inside your eating window."}}, {"@type": "Question", "name": "What is the best intermittent fasting schedule for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "Start with 14:10 for a week or two, then move to 16:8 if it feels easy. Anchoring the window to the meal you least want to skip — usually dinner — makes adherence far easier."}}, {"@type": "Question", "name": "Will intermittent fasting make me lose muscle?", "acceptedAnswer": {"@type": "Answer", "text": "Not if total calories and protein are adequate and you resistance-train. Muscle loss comes from large deficits and low protein, not from meal timing itself. Check your target with the protein calculator."}}, {"@type": "Question", "name": "Can I take supplements or medication while fasting?", "acceptedAnswer": {"@type": "Answer", "text": "Most medications should be taken as prescribed, with food if the label says so — never skip medication to protect a fast. Fat-soluble vitamins and fish oil absorb better with a meal, so take them inside the window."}}, {"@type": "Question", "name": "Is 16:8 better than counting calories?", "acceptedAnswer": {"@type": "Answer", "text": "They do different jobs: the window controls when you eat, calories control how much. Trials show similar weight loss either way; combining a 16:8 window with a modest calorie deficit is the most reliable approach."}}, {"@type": "Question", "name": "What should I eat to break my fast?", "acceptedAnswer": {"@type": "Answer", "text": "A normal protein-rich meal with fibre — not a binge. After longer fasts (18 hours or more), start moderately and eat again an hour or two later if you are still hungry."}}, {"@type": "Question", "name": "Why do I get headaches when fasting?", "acceptedAnswer": {"@type": "Answer", "text": "Usually dehydration, electrolyte shifts, caffeine withdrawal or simply adapting. Drink water, salt food normally in the window, taper caffeine gradually — and stop fasting if symptoms persist or you feel faint."}}, {"@type": "Question", "name": "Who should avoid intermittent fasting?", "acceptedAnswer": {"@type": "Answer", "text": "Pregnant or breastfeeding women, under-18s, underweight people, anyone with an eating-disorder history, and people on diabetes or certain blood-pressure medication without medical supervision."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fitbodymetric.com/"}, {"@type": "ListItem", "position": 2, "name": "Nutrition calculators", "item": "https://fitbodymetric.com/#nutrition"}, {"@type": "ListItem", "position": 3, "name": "Intermittent Fasting Calculator", "item": "https://fitbodymetric.com/intermittent-fasting-calculator"}]}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">FitBody<b>Metric</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator" aria-current="page">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        <a href="/ffmi-calculator">FFMI Calculator<span>Fat-free mass index &amp; muscularity</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        <a href="/reverse-dieting-calculator">Reverse Dieting Calculator<span>Ramp calories back to maintenance</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        <a href="/calories-burned-swimming">Calories Burned Swimming<span>By stroke, weight &amp; time</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/intermittent-fasting-calculator" aria-current="page">Intermittent Fasting Calculator<span>Eating window &amp; fasting schedule</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        <a href="/plate-calculator">Plate Calculator<span>Plates per side for any barbell weight</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#nutrition">Nutrition calculators</a> &rsaquo; <span>Intermittent Fasting Calculator</span></nav>
+  <h1>Intermittent Fasting Calculator</h1>
+    <p class="sub">Pick a fasting protocol and the time you want to start eating — get your exact eating window, fasting hours and first/last meal times.</p>
+    <p class="reviewed">Time-restricted eating protocols, evidence-checked <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="protocol">Fasting protocol</label>
+          <select id="protocol">
+            <option value="10">14:10 — fast 14 h, eat in 10 h (gentle start)</option>
+            <option value="8" selected>16:8 — fast 16 h, eat in 8 h (most popular)</option>
+            <option value="6">18:6 — fast 18 h, eat in 6 h</option>
+            <option value="4">20:4 — fast 20 h, eat in 4 h (warrior style)</option>
+            <option value="1">OMAD 23:1 — one meal a day</option>
+          </select>
+          <p class="hint">First number = fasting hours, second = eating window.</p>
+        </div>
+        <div class="field">
+          <label for="start">Eating window starts (first meal)</label>
+          <input id="start" type="time" value="12:00">
+          <p class="hint">Anchor it to your life: skip breakfast (start at noon) or skip dinner (start early).</p>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your eating window</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Fasting hours</span><b id="rFast">—</b></div>
+          <div class="r-row"><span>Eating hours</span><b id="rEat">—</b></div>
+          <div class="r-row"><span>First meal</span><b id="rFirst">—</b></div>
+          <div class="r-row"><span>Finish last meal by</span><b id="rLast">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is intermittent fasting?</h2>
+  <p>Intermittent fasting (IF) is an eating pattern that cycles between periods of fasting and eating, rather than prescribing specific foods. The most common form is <strong>time-restricted eating</strong>: you eat all of your meals inside a daily window — say 12:00 PM to 8:00 PM — and fast for the remaining hours, much of it overnight while you sleep. Protocols are written as fasting:eating hours, so <strong>16:8</strong> means 16 hours fasting and an 8-hour eating window. Other schedules exist (alternate-day fasting, the 5:2 diet), but daily time-restricted eating is the version most people can actually stick to, and it is what this calculator schedules.</p>
+  <p>The honest mechanism first: intermittent fasting is not magic, and it does not suspend energy balance. It works for fat loss mainly because a shorter eating window makes it easier to eat fewer calories — one meal and its snacks simply disappear — without counting every bite. If you compress the same calories into the window, weight stays roughly the same. That is why pairing a fasting window with a sensible calorie target from our <a href="/calorie-deficit-calculator">calorie deficit calculator</a> works better than either alone.</p>
+
+  <h2>How your fasting schedule is calculated</h2>
+  <p>Choose a protocol and the time your eating window opens. The calculator adds the eating hours to your start time to find when the window closes, counts the fasting hours as the remainder of the 24-hour day, and suggests finishing your last meal 30–60 minutes before the window ends so you are not eating right up to the deadline:</p>
+  <div class="formula">Window closes = first meal time + eating hours<br>Fasting hours = 24 &minus; eating hours</div>
+  <p>Worked example with the defaults: 16:8 starting at 12:00 PM gives an eating window of <strong>12:00 PM – 8:00 PM</strong>, 16 fasting hours and 8 eating hours, with the last meal finished by about 7:00–7:30 PM. That is the classic &ldquo;skip breakfast&rdquo; pattern: dinner with family stays normal, and the fast runs from evening through the next morning. Prefer breakfast? Start the window at 8:00 AM instead and it closes at 4:00 PM — an early time-restricted schedule some research suggests may suit blood-sugar control, at the cost of evening social meals. Windows that cross midnight (a night-shift worker starting at 8:00 PM, for example) are handled automatically.</p>
+
+  <h2>Fasting protocols compared: 14:10 to OMAD</h2>
+  <table class="tbl">
+    <thead><tr><th>Protocol</th><th>Fasting</th><th>Eating window</th><th>Typical meals</th><th>Who it suits</th></tr></thead>
+    <tbody>
+      <tr><td>14:10</td><td>14 h</td><td>10 h</td><td>3</td><td>Beginners; barely feels like fasting</td></tr>
+      <tr><td>16:8</td><td>16 h</td><td>8 h</td><td>2–3</td><td>Most people; the sustainable default</td></tr>
+      <tr><td>18:6</td><td>18 h</td><td>6 h</td><td>2</td><td>Experienced fasters wanting a bigger deficit</td></tr>
+      <tr><td>20:4</td><td>20 h</td><td>4 h</td><td>1–2</td><td>Warrior-style; hard to hit protein targets</td></tr>
+      <tr><td>OMAD 23:1</td><td>23 h</td><td>1 h</td><td>1</td><td>One meal a day; highest risk of under-eating</td></tr>
+    </tbody>
+  </table>
+  <p>Longer is not automatically better. As the window shrinks, hitting your <a href="/protein-calculator">daily protein target</a> and total calories gets harder, training performance can suffer, and adherence drops. Most of the practical benefit arrives by 14–16 hours; treat 20:4 and OMAD as occasional tools, not a daily identity.</p>
+
+  <h2>What the evidence actually supports</h2>
+  <p>Reviews of time-restricted eating find modest weight loss (largely explained by reduced calorie intake), small improvements in insulin sensitivity and blood pressure in some trials, and — importantly — adherence comparable to conventional calorie restriction, which is the real-world bottleneck for any diet. Claims about autophagy, longevity and cellular repair come mostly from animal studies and short human trials; they are plausible and interesting, not proven reasons to fast. Hunger also adapts: the first week is the hardest, and most people report the morning hunger wave fading once the routine sets in, helped by water, black coffee or plain tea, none of which meaningfully break a fast.</p>
+
+  <h2>Who should not fast — and safety notes</h2>
+  <p>Intermittent fasting is not for everyone. Do not fast, or only fast with medical supervision, if you are <strong>pregnant or breastfeeding</strong>, <strong>under 18</strong>, <strong>underweight</strong>, have a <strong>history of an eating disorder</strong>, or take <strong>diabetes medication</strong> (especially insulin or sulfonylureas) or blood-pressure medication that interacts with food timing — fasting on glucose-lowering drugs can cause dangerous hypoglycaemia. Stop and eat if you feel faint, shaky, confused or unwell; dizziness is information, not weakness. On longer fasts, electrolytes matter: sodium, potassium and magnesium losses can cause headaches and fatigue, so salt your food normally inside the window and drink to thirst — our <a href="/water-intake-calculator">water intake calculator</a> gives a daily baseline. This page is general information, not medical advice.</p>
+
+  <h2>Breaking your fast and eating inside the window</h2>
+  <p>Break the fast with a normal meal, not a feast: protein first (eggs, Greek yogurt, chicken, tofu), fibre and vegetables, then carbohydrates to appetite. A giant first meal after 18+ hours often causes reflux and a blood-sugar rollercoaster that triggers more hunger. Inside the window, structure beats grazing — two or three defined meals with adequate protein, planned with our <a href="/macro-calculator">macro calculator</a>, will outperform eight hours of snacking. Training fasted is fine for most people at moderate intensity; for hard sessions, many lifters prefer training late in the fast and eating soon after, or simply moving the window so a meal precedes training. If fat loss is the goal, our guide on <a href="/guides/how-many-calories-to-lose-weight">how many calories to eat to lose weight</a> pairs directly with this schedule.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>Does coffee break a fast?</summary><div class="a"><p>Black coffee, plain tea and water contain negligible calories and do not meaningfully break a fast. Milk, sugar, creamers and sweetened drinks do — keep them inside your eating window.</p></div></details>
+    <details><summary>What is the best intermittent fasting schedule for beginners?</summary><div class="a"><p>Start with 14:10 for a week or two, then move to 16:8 if it feels easy. Anchoring the window to the meal you least want to skip — usually dinner — makes adherence far easier.</p></div></details>
+    <details><summary>Will intermittent fasting make me lose muscle?</summary><div class="a"><p>Not if total calories and protein are adequate and you resistance-train. Muscle loss comes from large deficits and low protein, not from meal timing itself. Check your target with the <a href="/protein-calculator">protein calculator</a>.</p></div></details>
+    <details><summary>Can I take supplements or medication while fasting?</summary><div class="a"><p>Most medications should be taken as prescribed, with food if the label says so — never skip medication to protect a fast. Fat-soluble vitamins and fish oil absorb better with a meal, so take them inside the window.</p></div></details>
+    <details><summary>Is 16:8 better than counting calories?</summary><div class="a"><p>They do different jobs: the window controls when you eat, calories control how much. Trials show similar weight loss either way; combining a 16:8 window with a modest <a href="/calorie-deficit-calculator">calorie deficit</a> is the most reliable approach.</p></div></details>
+    <details><summary>What should I eat to break my fast?</summary><div class="a"><p>A normal protein-rich meal with fibre — not a binge. After longer fasts (18 hours or more), start moderately and eat again an hour or two later if you are still hungry.</p></div></details>
+    <details><summary>Why do I get headaches when fasting?</summary><div class="a"><p>Usually dehydration, electrolyte shifts, caffeine withdrawal or simply adapting. Drink water, salt food normally in the window, taper caffeine gradually — and stop fasting if symptoms persist or you feel faint.</p></div></details>
+    <details><summary>Who should avoid intermittent fasting?</summary><div class="a"><p>Pregnant or breastfeeding women, under-18s, underweight people, anyone with an eating-disorder history, and people on diabetes or certain blood-pressure medication without medical supervision.</p></div></details>
+  </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMra1905136" rel="noopener" target="_blank">de Cabo &amp; Mattson (2019), Effects of Intermittent Fasting on Health, Aging, and Disease — NEJM</a></li>
+    <li><a href="https://www.cell.com/cell-metabolism/fulltext/S1550-4131(18)30253-5" rel="noopener" target="_blank">Sutton et al. (2018), Early Time-Restricted Feeding Improves Insulin Sensitivity — Cell Metabolism</a></li>
+    <li><a href="https://www.niddk.nih.gov/health-information/weight-management" rel="noopener" target="_blank">NIDDK (NIH) — Weight Management</a></li>
+  </ul>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/calorie-deficit-calculator"><b>Calorie Deficit Calculator</b><span>Set the deficit your window delivers</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Protein, carbs &amp; fat for the window</span></a>
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Protect muscle while fasting</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Your maintenance calories</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Results here are estimates for general information — talk to a healthcare provider before making decisions about your health, diet or training.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitBodyMetric</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+      <a href="/ffmi-calculator">FFMI Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+      <a href="/reverse-dieting-calculator">Reverse Dieting Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+      <a href="/calories-burned-swimming">Calories Burned Swimming</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+      <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+      <a href="/plate-calculator">Plate Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitBodyMetric. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function fmt(mins){
+    mins=((mins%1440)+1440)%1440;
+    var h=Math.floor(mins/60), m=mins%60;
+    var ap=h<12?"AM":"PM"; var h12=h%12; if(h12===0)h12=12;
+    return h12+":"+(m<10?"0":"")+m+" "+ap;
+  }
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var eat=+$('protocol').value;
+    var t=$('start').value;
+    var parts=t?t.split(":"):[];
+    var start=parts.length===2?(+parts[0])*60+(+parts[1]):NaN;
+    if([10,8,6,4,1].indexOf(eat)<0||!isFinite(start)||start<0||start>=1440){
+      warn();$('rNum').textContent="—";$('rCat').innerHTML="";
+      ['rFast','rEat','rFirst','rLast'].forEach(function(i){$(i).textContent="—"});
+      $('rNote').textContent="";return;
+    }
+    var fast=24-eat;
+    var end=start+eat*60;
+    var wraps=end>=1440;
+    $('rNum').innerHTML=fmt(start)+" \u2013 "+fmt(end);
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+fast+":"+eat+" protocol</span>";
+    $('rFast').textContent=fast+" hours";
+    $('rEat').textContent=eat+(eat===1?" hour":" hours");
+    $('rFirst').textContent=fmt(start);
+    $('rLast').textContent=fmt(end-60)+" \u2013 "+fmt(end-30);
+    $('rNote').textContent=(wraps?"Your window crosses midnight \u2014 it ends at "+fmt(end)+" the next day. ":"")
+      +"Water, black coffee and plain tea do not break the fast. Aim to finish your last meal 30\u201360 minutes before the window closes.";
+  }
+  ['protocol','start'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
