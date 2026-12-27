@@ -4,12 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calorie Surplus Calculator — Eat to Gain Weight, With a Goal Date | FitBodyMetric</title>
-<meta name="description" content="Free calorie surplus calculator for bulking and healthy weight gain. Get your daily calorie target, weekly gain rate, and estimated goal date from your TDEE.">
+<meta name="description" content="Free calorie surplus calculator: daily calories to gain weight or build muscle, surplus size, expected pace and goal date from your maintenance calories.">
 <link rel="canonical" href="https://fitbodymetric.com/calorie-surplus-calculator">
-<meta property="og:title" content="Calorie Surplus Calculator — Your Gaining Target">
-<meta property="og:description" content="Daily calorie target and goal date for healthy weight gain.">
+<meta property="og:title" content="Calorie Surplus Calculator — Eat to Gain Weight, With a Goal Date">
+<meta property="og:description" content="Daily calories to gain weight or muscle: surplus size, weekly pace and goal date from your TDEE.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fitbodymetric.com/calorie-surplus-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calorie Surplus Calculator — Eat to Gain Weight, With a Goal Date">
+<meta name="twitter:description" content="Daily calories to gain weight or muscle: surplus size, weekly pace and goal date from your TDEE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -19,6 +22,9 @@
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How big should a calorie surplus be?", "acceptedAnswer": {"@type": "Answer", "text": "For most lifters, 250\u2013500 calories above maintenance. Leaner, newer lifters can use the top of that range; experienced lifters gain muscle slowly and do better near 250, where most of the gain is muscle rather than fat."}}, {"@type": "Question", "name": "How fast should I gain weight when bulking?", "acceptedAnswer": {"@type": "Answer", "text": "About 0.25\u20130.5 lb per week for intermediates, up to roughly 1 lb per week for beginners or the underweight. Faster than that and the extra is mostly fat you will diet off later."}}, {"@type": "Question", "name": "How much protein do I need in a surplus?", "acceptedAnswer": {"@type": "Answer", "text": "Around 0.7\u20131.0 grams per pound of body weight. In a surplus protein needs are slightly lower than in a deficit because calories are plentiful \u2014 but hitting the range still decides how much of the gain is muscle."}}, {"@type": "Question", "name": "Why am I not gaining weight in a surplus?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always the surplus is smaller than you think: TDEE estimates err, portions creep down, and activity rises as you eat more. If the scale has not moved in two to three weeks, add 200 calories and recheck \u2014 the calculator is a starting point, the trend is the truth."}}, {"@type": "Question", "name": "Should I bulk if I am already overweight?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. If body fat is high, a period at maintenance or a small deficit while training hard \u2014 recomp \u2014 builds muscle and loses fat simultaneously, especially for beginners. Bulk from a leaner base and more of the gain is muscle."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fitbodymetric.com/"},{"@type":"ListItem","position":2,"name":"Calories calculators","item":"https://fitbodymetric.com/#calories"},{"@type":"ListItem","position":3,"name":"Calorie Surplus Calculator","item":"https://fitbodymetric.com/calorie-surplus-calculator"}]}
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +87,8 @@
 <main>
 <div class="wrap">
   <div class="tool-hero">
-    <h1>Calorie Surplus Calculator</h1>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#calories">Calories calculators</a> &rsaquo; <span>Calorie Surplus Calculator</span></nav>
+  <h1>Calorie Surplus Calculator</h1>
     <p class="sub">Pick a goal weight and a pace — get your exact daily calorie target, weekly gain rate, and the estimated date you arrive.</p>
     <p class="reviewed">Mifflin-St Jeor + 3,500 cal/lb model <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
   </div>
@@ -174,39 +181,61 @@
 </div>
 
 <article class="content">
-  <h2>Gaining weight on purpose</h2>
-  <p>Building muscle requires raw material, and raw material means eating above maintenance — a calorie surplus. Your maintenance is your <a href="/tdee-calculator">TDEE</a>; add a controlled amount above it and the scale climbs at a predictable rate, because a pound of gained tissue stores roughly 3,500 calories just as a pound of fat does. This calculator applies that model to your numbers: current weight, goal weight, activity, and the pace you choose.</p>
+  <h2>Gaining weight on purpose: what a calorie surplus is</h2>
+  <p>A <strong>calorie surplus</strong> means eating more calories than you burn, so the excess energy is available to build tissue. Whether that tissue is mostly muscle or mostly fat depends on the size of the surplus, your training, protein intake and how lean you already are. This calculator estimates your <a href="/maintenance-calorie-calculator">maintenance calories</a> (your <a href="/tdee-calculator">TDEE</a>), adds a surplus you choose, and converts it into a daily calorie target, expected weekly gain and a goal date. It serves two audiences: underweight adults who need to gain for health, and lifters in a bulking phase who want muscle with minimal fat.</p>
+  <p>The common failure mode is the &ldquo;dirty bulk&rdquo; — a huge surplus that adds fat far faster than muscle can be built, then demands a long diet to remove. Muscle gain is slow even under ideal conditions, so the surplus only needs to be modest.</p>
 
-  <h2>Choosing your pace honestly</h2>
+  <h2>How the surplus is calculated</h2>
+  <p>Your <a href="/bmr-calculator">BMR</a> is estimated with Mifflin-St Jeor, scaled by activity to maintenance, and the surplus is added. Pace uses the standard energy model of roughly 3,500 kcal per pound (about 7,700 kcal per kg):</p>
+  <div class="formula">Maintenance = BMR (Mifflin-St Jeor) &times; activity multiplier (1.2 to 1.9)<br>Daily target = maintenance + surplus (250 / 500 / 750 kcal)<br>Expected gain &asymp; surplus &times; 7 &divide; 3,500 lb per week</div>
+  <p>Worked example with this page's defaults — a 30-year-old man, 173 cm, 160 lb (73 kg), moderately active, goal 175 lb: maintenance is about 2,583 kcal. The preselected lean surplus of 250 kcal gives a target of roughly <strong>2,833 kcal/day</strong> and about 0.5 lb (0.23 kg) of gain per week, reaching the goal in around 30 weeks. The standard 500-kcal surplus would target about 3,083 kcal and roughly 1 lb per week — faster on the scale, with a larger share as fat for most trained lifters.</p>
+
+  <h2>Choosing your surplus: pace table</h2>
   <table class="tbl">
-    <thead><tr><th>Surplus</th><th>Gain rate</th><th>Best for</th></tr></thead>
+    <thead><tr><th>Surplus</th><th>Expected gain</th><th>Best for</th><th>Trade-off</th></tr></thead>
     <tbody>
-      <tr><td>250 cal/day</td><td>~0.5 lb/week</td><td>Lean bulk — most gain is muscle</td></tr>
-      <tr><td>500 cal/day</td><td>~1 lb/week</td><td>Beginners, underweight, fast metabolism</td></tr>
-      <tr><td>750 cal/day</td><td>~1.5 lb/week</td><td>Hard gainers only — expect fat gain too</td></tr>
+      <tr><td>Lean — 250 kcal/day</td><td>~0.5 lb (0.23 kg)/week</td><td>Trained lifters, lean bulking</td><td>Slow; needs consistent tracking</td></tr>
+      <tr><td>Standard — 500 kcal/day</td><td>~1 lb (0.45 kg)/week</td><td>Beginners, underweight adults</td><td>Noticeable fat gain over months</td></tr>
+      <tr><td>Aggressive — 750 kcal/day</td><td>~1.5 lb (0.68 kg)/week</td><td>Significant underweight, hard gainers</td><td>Most extra gain is fat for lifters</td></tr>
     </tbody>
   </table>
-  <p>Muscle builds slowly — a trained lifter might add a quarter to half a pound of it per week in a good phase. Eating far beyond that rate does not speed muscle up; it just adds fat you will spend the next phase dieting off. The lean 250-calorie surplus is the default here for a reason. The exceptions are genuine beginners and the underweight, who can partition a bigger surplus into muscle.</p>
+  <p>As a rate check, gaining around 0.25–0.5% of body weight per week suits most muscle-focused goals; beginners and underweight adults can justify the top of that range or a little above, while advanced lifters should sit at the bottom. If your <a href="/bmi-calculator">BMI</a> is already in the overweight range or above, a surplus is usually the wrong tool — recomposition at maintenance or a small <a href="/calorie-deficit-calculator">deficit</a> first generally produces a better outcome than bulking from a high body fat.</p>
 
   <h2>Making the gain muscle, not just mass</h2>
-  <p>Three things decide what the surplus becomes. Training: progressive resistance work gives the calories somewhere to go — track your strength with the <a href="/one-rep-max-calculator">one rep max calculator</a>. Protein: roughly 0.7–1.0 g per pound daily, which the <a href="/protein-calculator">protein calculator</a> sizes for you. And patience with the scale: weigh weekly, average the readings, and if two to three weeks pass without movement, add 200 calories — your real TDEE was higher than the estimate. Recalculate every 10–15 lb gained, because maintenance rises as you do.</p>
+  <p>Three inputs decide the quality of the gain. <strong>Progressive resistance training</strong> is the signal that tells the surplus where to go; without it, extra calories are stored, not built with. <strong>Protein</strong> around 1.6–2.2 g per kg of body weight per day supplies the building material — see <a href="/guides/how-much-protein-per-day">how much protein you need</a> and split the rest of the target with the <a href="/macro-calculator">macro calculator</a>. <strong>Surplus size</strong> caps the fat side: muscle protein synthesis saturates, so beyond a modest surplus the extra energy has nowhere productive to go. Sleep and consistency over months do the rest; bulking is a slow project measured in seasons, not weeks.</p>
+
+  <h2>Why gain slows, stalls or overshoots</h2>
+  <p>Maintenance is a moving target: as you gain, a larger body burns more, so the same intake becomes a smaller surplus and gain decelerates — recalculate after every 5 kg. The reverse error is more common at the start: the activity multiplier was overestimated, so the &ldquo;surplus&rdquo; is actually maintenance and nothing happens for weeks. Judge by weekly average weight over two to three weeks, not daily readings, which water and gut content swing widely. No gain after three consistent weeks: add 100–200 kcal. Gaining much faster than the table with waist climbing quickly: trim 100–200 kcal. For genuinely underweight adults, unexplained inability to gain despite a verified surplus warrants a medical check rather than ever-larger meals.</p>
+
+  <h2>From your surplus target to a plan</h2>
+  <p>Eat the target as a weekly average, train progressively, and track weekly average weight plus a waist measurement. Hitting the predicted pace with a stable waist: continue. When you reach the goal weight — or body fat has risen enough that the next phase should be fat loss — step back to your new <a href="/maintenance-calorie-calculator">maintenance calories</a> for a few weeks before dieting, rather than swinging straight into a deficit. If the goal was health-related weight gain, holding the new weight at maintenance is the finish line, not a pause.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
-    <details><summary>How big should a calorie surplus be?</summary><div class="a"><p>For most lifters, 250–500 calories above maintenance. Leaner, newer lifters can use the top of that range; experienced lifters gain muscle slowly and do better near 250, where most of the gain is muscle rather than fat.</p></div></details>
-    <details><summary>How fast should I gain weight when bulking?</summary><div class="a"><p>About 0.25–0.5 lb per week for intermediates, up to roughly 1 lb per week for beginners or the underweight. Faster than that and the extra is mostly fat you will diet off later.</p></div></details>
-    <details><summary>How much protein do I need in a surplus?</summary><div class="a"><p>Around 0.7–1.0 grams per pound of body weight. In a surplus protein needs are slightly lower than in a deficit because calories are plentiful — but hitting the range still decides how much of the gain is muscle.</p></div></details>
-    <details><summary>Why am I not gaining weight in a surplus?</summary><div class="a"><p>Almost always the surplus is smaller than you think: TDEE estimates err, portions creep down, and activity rises as you eat more. If the scale has not moved in two to three weeks, add 200 calories and recheck — the calculator is a starting point, the trend is the truth.</p></div></details>
-    <details><summary>Should I bulk if I am already overweight?</summary><div class="a"><p>Usually not. If body fat is high, a period at maintenance or a small deficit while training hard — recomp — builds muscle and loses fat simultaneously, especially for beginners. Bulk from a leaner base and more of the gain is muscle.</p></div></details>
+    <details><summary>How big should a calorie surplus be?</summary><div class="a"><p>250 kcal/day for a lean bulk, 500 for beginners or underweight adults. Beyond that, extra gain is mostly fat for trained lifters because muscle building is rate-limited.</p></div></details>
+    <details><summary>How fast should I gain weight when bulking?</summary><div class="a"><p>Around 0.25–0.5% of body weight per week — roughly 0.5 lb/week at a 250-kcal surplus. Faster scale gains are usually fat and water, not extra muscle.</p></div></details>
+    <details><summary>How much protein do I need in a surplus?</summary><div class="a"><p>About 1.6–2.2 g per kg of body weight daily, alongside progressive resistance training. Use the <a href="/protein-calculator">protein calculator</a> for your target.</p></div></details>
+    <details><summary>Why am I not gaining weight in a surplus?</summary><div class="a"><p>Usually maintenance was underestimated (activity level too low) or intake is over-tracked. Verify two to three weeks of intake and weekly average weight, then add 100–200 kcal.</p></div></details>
+    <details><summary>Should I bulk if I am already overweight?</summary><div class="a"><p>Generally no. At higher body fat, maintenance-level recomposition or a small deficit first usually beats bulking, which adds fat you then have to diet off.</p></div></details>
+    <details><summary>Is a surplus safe if I am underweight?</summary><div class="a"><p>Gradual gain at 250–500 kcal above maintenance is the standard approach, but significant or unexplained underweight should be assessed by a clinician before self-prescribing a large surplus.</p></div></details>
+    <details><summary>Will a surplus make me fat?</summary><div class="a"><p>Some fat gain is normal, but a modest 250-kcal surplus with hard training and enough protein keeps the ratio favourable. Waist measurement tells you if the surplus is too big.</p></div></details>
+    <details><summary>What do I do after reaching my goal weight?</summary><div class="a"><p>Hold at your new <a href="/maintenance-calorie-calculator">maintenance calories</a> for several weeks. If fat loss is next, use the <a href="/calorie-deficit-calculator">deficit calculator</a> from that new baseline.</p></div></details>
   </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="noopener" target="_blank">Mifflin et al. (1990) — A new predictive equation for resting energy expenditure</a></li>
+    <li><a href="https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner" rel="noopener" target="_blank">NIDDK (NIH) — Body Weight Planner</a></li>
+    <li><a href="https://www.eatright.org/health/wellness/weight-and-body-positivity" rel="noopener" target="_blank">Academy of Nutrition and Dietetics — Weight and body positivity resources</a></li>
+  </ul>
 
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
-      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Daily grams by goal</span></a>
-      <a class="rel-card" href="/one-rep-max-calculator"><b>One Rep Max Calculator</b><span>Estimate your max from any set</span></a>
-      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Your calorie budget</span></a>
-      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Protein, carbs & fat in grams</span></a>
+      <a class="rel-card" href="/maintenance-calorie-calculator"><b>Maintenance Calories</b><span>The baseline your surplus builds on</span></a>
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Building material for the gain</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Split your surplus target into macros</span></a>
+      <a class="rel-card" href="/one-rep-max-calculator"><b>One Rep Max Calculator</b><span>Track the strength the bulk should build</span></a>
     </div>
   </section>
 </article>
