@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reverse Dieting Calculator — Weeks &amp;amp; Calories to Maintenance | FitBodyMetric</title>
+<meta name="description" content="Free reverse dieting calculator: enter current calories, maintenance calories and weekly increase to see weeks back to maintenance and your ramp-up plan.">
+<link rel="canonical" href="https://fitbodymetric.com/reverse-dieting-calculator">
+<meta property="og:title" content="Reverse Dieting Calculator — Weeks &amp;amp; Calories to Maintenance">
+<meta property="og:description" content="Plan your post-diet calorie ramp: weeks to maintenance, weekly increases and the date you get back to eating at maintenance.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/reverse-dieting-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reverse Dieting Calculator — Weeks &amp;amp; Calories to Maintenance">
+<meta name="twitter:description" content="Plan your post-diet calorie ramp: weeks to maintenance, weekly increases and the date you get back to eating at maintenance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitBodyMetric Reverse Dieting Calculator", "url": "https://fitbodymetric.com/reverse-dieting-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free reverse dieting calculator: enter current calories, maintenance calories and weekly increase to see weeks back to maintenance and your ramp-up plan."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast should I reverse diet?", "acceptedAnswer": {"@type": "Answer", "text": "Most people do well adding 50–150 calories per week. Choose 50 after a long or very lean diet, 100 as the default, and 150 after a short, mild deficit or if hunger and fatigue are severe."}}, {"@type": "Question", "name": "Will I gain weight reverse dieting?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a little, mostly water and glycogen in the first two weeks as carbohydrate returns. Fat gain should be minimal if the ramp is gradual and your maintenance estimate is realistic; judge by the seven-day average, not single weigh-ins."}}, {"@type": "Question", "name": "Does reverse dieting fix a damaged metabolism?", "acceptedAnswer": {"@type": "Answer", "text": "Metabolism is not damaged by dieting — it adapts, and the adaptation reverses as calories and body weight return. A gradual ramp manages hunger and habits during that reversal; it does not create a permanently higher metabolic rate."}}, {"@type": "Question", "name": "How do I know my maintenance calories?", "acceptedAnswer": {"@type": "Answer", "text": "Estimate with the TDEE calculator at your new weight, then treat the end of the ramp as a test: if weight is stable for two to three weeks at that intake, it is your maintenance."}}, {"@type": "Question", "name": "Reverse diet or go straight to maintenance?", "acceptedAnswer": {"@type": "Answer", "text": "After a long or aggressive diet, a ramp usually controls regain better. After a short, gentle deficit, going straight to maintenance is fine and simpler. The longer and leaner the diet, the stronger the case for ramping."}}, {"@type": "Question", "name": "What macros should I add calories as?", "acceptedAnswer": {"@type": "Answer", "text": "Keep protein constant and add mostly carbohydrate, with some fat if your dieting intake was very low in fat. Carbohydrate restores glycogen and training performance fastest; the macro calculator can split the totals."}}, {"@type": "Question", "name": "What if my weight keeps rising during the ramp?", "acceptedAnswer": {"@type": "Answer", "text": "Hold calories flat for one to two weeks instead of cutting. If the seven-day average still climbs, your maintenance estimate was too high — settle at the intake where weight stabilises and call that maintenance."}}, {"@type": "Question", "name": "How long should I stay at maintenance afterwards?", "acceptedAnswer": {"@type": "Answer", "text": "At least a few weeks, and ideally as long as the diet lasted before dieting again. Maintenance phases consolidate habits, restore training quality and make the next deficit far more tolerable."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fitbodymetric.com/"}, {"@type": "ListItem", "position": 2, "name": "Calories calculators", "item": "https://fitbodymetric.com/#calories"}, {"@type": "ListItem", "position": 3, "name": "Reverse Dieting Calculator", "item": "https://fitbodymetric.com/reverse-dieting-calculator"}]}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">FitBody<b>Metric</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator" aria-current="page">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        <a href="/ffmi-calculator">FFMI Calculator<span>Fat-free mass index &amp; muscularity</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        <a href="/reverse-dieting-calculator" aria-current="page">Reverse Dieting Calculator<span>Ramp calories back to maintenance</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        <a href="/calories-burned-swimming">Calories Burned Swimming<span>By stroke, weight &amp; time</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator<span>Eating window &amp; fasting schedule</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        <a href="/plate-calculator">Plate Calculator<span>Plates per side for any barbell weight</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#calories">Calories calculators</a> &rsaquo; <span>Reverse Dieting Calculator</span></nav>
+  <h1>Reverse Dieting Calculator</h1>
+    <p class="sub">Coming off a diet? See how long a gradual calorie ramp back to maintenance takes, and what you will be eating along the way.</p>
+    <p class="reviewed">Post-diet metabolic adaptation research <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="cur">Current daily calories</label>
+          <input id="cur" type="number" inputmode="numeric" min="800" max="6000" value="1800">
+          <p class="hint">What you are eating now, at the end of your diet</p>
+        </div>
+        <div class="field">
+          <label for="maint">Maintenance calories</label>
+          <input id="maint" type="number" inputmode="numeric" min="1000" max="7000" value="2500">
+          <p class="hint">Estimate with the TDEE calculator if unsure</p>
+        </div>
+        <div class="field">
+          <label for="step">Weekly calorie increase</label>
+          <select id="step">
+            <option value="50">Slow — +50 cal/week</option>
+            <option value="100" selected>Standard — +100 cal/week</option>
+            <option value="150">Faster — +150 cal/week</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Weeks to maintenance</p>
+        <p class="r-num" id="rNum">— <small>weeks</small></p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Total increase</span><b id="rTotal">—</b></div>
+          <div class="r-row"><span>Calories after 4 weeks</span><b id="rW4">—</b></div>
+          <div class="r-row"><span>Back at maintenance around</span><b id="rDate">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is reverse dieting?</h2>
+  <p>Reverse dieting is the practice of raising calories gradually after a fat-loss phase instead of jumping straight back to maintenance — or, as often happens, rebounding well past it. The idea comes from physique coaching: after weeks or months in a <a href="/calorie-deficit-calculator">calorie deficit</a>, hunger is high, energy expenditure has adapted downward, and an abrupt return to old eating habits can regain fat quickly. A planned ramp of roughly 50&ndash;150 calories per week gives appetite, training performance and daily movement time to normalise while you find your true new maintenance intake at your lighter body weight.</p>
+  <p>Honesty first: direct research on reverse dieting as a formal protocol is limited. What is well established is the physiology underneath it — metabolic adaptation during dieting, increased hunger hormones, and the tendency to regain weight after a diet ends. Reverse dieting is best understood as a structured transition strategy built on that physiology, not a metabolic trick that lets you eat unlimited calories.</p>
+
+  <h2>How the reverse diet calculation works</h2>
+  <p>The maths is simple; the discipline is in holding each step for a full week and judging progress by your seven-day average weight rather than daily noise:</p>
+  <div class="formula">Calorie gap = maintenance calories &minus; current calories<br>Weeks to maintenance = calorie gap &divide; weekly increase (rounded up)</div>
+  <p>Worked example with the defaults: you finish a diet eating 1,800 calories and estimate maintenance at 2,500 — check that figure with the <a href="/tdee-calculator">TDEE calculator</a> or, better, from your pre-diet intake adjusted for your new weight. The gap is 700 calories. At the standard increase of 100 calories per week, the ramp takes <strong>7 weeks</strong>: 1,900, 2,000, 2,100, 2,200 after four weeks, and so on up to 2,500. A slower 50-calorie ramp stretches this to 14 weeks; a faster 150-calorie ramp finishes in 5. None is universally correct — the right speed is the one that keeps your weight trend roughly stable while hunger and training quality recover.</p>
+
+  <h2>Choosing your weekly increase</h2>
+  <table class="tbl">
+    <thead><tr><th>Ramp speed</th><th>Weekly increase</th><th>700-cal gap takes</th><th>Best suited to</th></tr></thead>
+    <tbody>
+      <tr><td>Slow</td><td>+50 cal/week</td><td>14 weeks</td><td>Competitors, very lean dieters, anyone anxious about regain</td></tr>
+      <tr><td>Standard</td><td>+100 cal/week</td><td>7 weeks</td><td>Most people finishing a moderate diet</td></tr>
+      <tr><td>Faster</td><td>+150 cal/week</td><td>5 weeks</td><td>Short or mild diets, high training loads, strong hunger signals</td></tr>
+    </tbody>
+  </table>
+  <p>Add the extra calories mostly as carbohydrate and a little fat, keeping protein steady at your dieting level — around 1.6&ndash;2.2 g per kilogram, per the <a href="/protein-calculator">protein calculator</a>. Carbohydrate refills glycogen, which restores training performance and, unavoidably, a kilogram or two of water weight in the first fortnight. That early scale rise is not fat regain and is the point where most people panic and abandon the process.</p>
+
+  <h2>What to expect: weight, hunger and adaptation</h2>
+  <p>During a diet, the body adapts: resting metabolism falls slightly beyond what lost mass predicts, spontaneous movement (NEAT) drops, and hunger hormones rise. As calories return, these adaptations unwind over weeks — you move more without noticing, training output climbs, and food preoccupation fades. Expect scale weight to rise 0.5&ndash;2 kg early from glycogen, water and gut content, then flatten. If your seven-day average is still climbing steadily after week three, your maintenance estimate is probably too high or the ramp too fast: hold calories flat for a week or two rather than cutting. If weight is still falling, speed the ramp up — you are simply still dieting. Our guide on <a href="/guides/how-many-calories-to-lose-weight">how many calories to eat to lose weight</a> covers the deficit side of the same energy-balance picture.</p>
+
+  <h2>Who reverse dieting is — and is not — for</h2>
+  <p>It suits people finishing a long or aggressive diet, physique athletes post-competition, and anyone whose past diets ended in rapid regain. It is unnecessary after a short, mild deficit: if you dieted gently for six weeks, stepping straight to <a href="/maintenance-calorie-calculator">maintenance calories</a> — a &ldquo;diet break&rdquo; approach — is simpler and equally sensible. It is also not a treatment for disordered eating, and anyone who has dieted to very low body fat, lost their menstrual cycle, or feels unable to raise calories without distress should work with a clinician or registered dietitian rather than a calculator. Finally, reverse dieting does not raise maintenance above what your body size and activity support; claims of eating far more than before the diet at the same weight usually reflect restored movement and training, not a permanently faster metabolism.</p>
+
+  <h2>From your result to a plan</h2>
+  <p>Pick your ramp speed, set a weekly weigh-in routine (daily weights, judged as a seven-day average), and keep training progressive so the extra fuel has somewhere to go — this is the ideal window to chase strength, using the <a href="/one-rep-max-calculator">one rep max calculator</a> to track it. When you reach estimated maintenance and weight is stable for two to three weeks, you have found your real maintenance: record it, because it anchors every future phase. From there, hold a maintenance block, or move into a small <a href="/calorie-surplus-calculator">calorie surplus</a> if muscle gain is the goal. Read <a href="/guides/tdee-vs-bmr">TDEE vs BMR</a> if you want the expenditure side explained before setting the next phase.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How fast should I reverse diet?</summary><div class="a"><p>Most people do well adding 50&ndash;150 calories per week. Choose 50 after a long or very lean diet, 100 as the default, and 150 after a short, mild deficit or if hunger and fatigue are severe.</p></div></details>
+    <details><summary>Will I gain weight reverse dieting?</summary><div class="a"><p>Usually a little, mostly water and glycogen in the first two weeks as carbohydrate returns. Fat gain should be minimal if the ramp is gradual and your maintenance estimate is realistic; judge by the seven-day average, not single weigh-ins.</p></div></details>
+    <details><summary>Does reverse dieting fix a damaged metabolism?</summary><div class="a"><p>Metabolism is not damaged by dieting — it adapts, and the adaptation reverses as calories and body weight return. A gradual ramp manages hunger and habits during that reversal; it does not create a permanently higher metabolic rate.</p></div></details>
+    <details><summary>How do I know my maintenance calories?</summary><div class="a"><p>Estimate with the <a href="/tdee-calculator">TDEE calculator</a> at your new weight, then treat the end of the ramp as a test: if weight is stable for two to three weeks at that intake, it is your maintenance.</p></div></details>
+    <details><summary>Reverse diet or go straight to maintenance?</summary><div class="a"><p>After a long or aggressive diet, a ramp usually controls regain better. After a short, gentle deficit, going straight to <a href="/maintenance-calorie-calculator">maintenance</a> is fine and simpler. The longer and leaner the diet, the stronger the case for ramping.</p></div></details>
+    <details><summary>What macros should I add calories as?</summary><div class="a"><p>Keep protein constant and add mostly carbohydrate, with some fat if your dieting intake was very low in fat. Carbohydrate restores glycogen and training performance fastest; the <a href="/macro-calculator">macro calculator</a> can split the totals.</p></div></details>
+    <details><summary>What if my weight keeps rising during the ramp?</summary><div class="a"><p>Hold calories flat for one to two weeks instead of cutting. If the seven-day average still climbs, your maintenance estimate was too high — settle at the intake where weight stabilises and call that maintenance.</p></div></details>
+    <details><summary>How long should I stay at maintenance afterwards?</summary><div class="a"><p>At least a few weeks, and ideally as long as the diet lasted before dieting again. Maintenance phases consolidate habits, restore training quality and make the next deficit far more tolerable.</p></div></details>
+  </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner" rel="noopener" target="_blank">NIDDK (NIH) — Body Weight Planner</a></li>
+    <li><a href="https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html" rel="noopener" target="_blank">CDC — Steps for Losing Weight</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/29083700/" rel="noopener" target="_blank">Trexler, Smith-Ryan &amp; Norton (2014) — Metabolic adaptation to weight loss, Journal of the International Society of Sports Nutrition</a></li>
+  </ul>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/maintenance-calorie-calculator"><b>Maintenance Calories</b><span>The target your ramp is heading for</span></a>
+      <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Estimate maintenance from activity</span></a>
+      <a class="rel-card" href="/calorie-surplus-calculator"><b>Calorie Surplus Calculator</b><span>When you are ready to gain muscle</span></a>
+      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Split the extra calories sensibly</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Results here are estimates for general information — talk to a healthcare provider before making decisions about your health, diet or training.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitBodyMetric</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+      <a href="/ffmi-calculator">FFMI Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+      <a href="/reverse-dieting-calculator">Reverse Dieting Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+      <a href="/calories-burned-swimming">Calories Burned Swimming</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+      <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+      <a href="/plate-calculator">Plate Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitBodyMetric. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var cur=+$('cur').value||0, maint=+$('maint').value||0, step=+$('step').value||100;
+    if(cur<800||cur>6000||maint<1000||maint>7000){warn();$('rNum').innerHTML="\u2014 <small>weeks</small>";$('rCat').innerHTML="";['rTotal','rW4','rDate'].forEach(function(i){$(i).textContent="\u2014"});$('rNote').textContent="";return;}
+    if(cur>=maint){
+      $('rNum').innerHTML="0 <small>weeks</small>";
+      $('rCat').innerHTML='<span class="pill" style="background:var(--go)">Already at maintenance</span>';
+      $('rTotal').textContent="0 cal/day";
+      $('rW4').textContent=cur.toLocaleString()+" cal/day";
+      $('rDate').textContent="Now";
+      $('rNote').textContent="Your current intake is already at or above maintenance, so there is nothing to reverse. If weight is stable, this is your maintenance \u2014 update the maintenance field to match reality.";
+      return;
+    }
+    var gap=maint-cur;
+    var weeks=Math.ceil(gap/step);
+    var w4=Math.min(maint,cur+step*4);
+    var end=new Date(); end.setDate(end.getDate()+weeks*7);
+    var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    $('rNum').innerHTML=weeks+" <small>weeks</small>";
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">+'+step+' cal/week ramp</span>';
+    $('rTotal').textContent="+"+gap.toLocaleString()+" cal/day";
+    $('rW4').textContent=w4.toLocaleString()+" cal/day";
+    $('rDate').textContent=end.getDate()+" "+months[end.getMonth()]+" "+end.getFullYear();
+    $('rNote').textContent="Hold each step for a full week and judge by your 7-day average weight. A small initial rise is mostly water and glycogen, not fat.";
+  }
+  ['cur','maint'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('step').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FFMI Calculator — Fat-Free Mass Index &amp;amp; Adjusted FFMI | FitBodyMetric</title>
+<meta name="description" content="Free FFMI calculator: enter height, weight and body fat percentage for your fat-free mass index, adjusted FFMI, fat-free mass and how your muscularity compares.">
+<link rel="canonical" href="https://fitbodymetric.com/ffmi-calculator">
+<meta property="og:title" content="FFMI Calculator — Fat-Free Mass Index &amp;amp; Adjusted FFMI">
+<meta property="og:description" content="Your fat-free mass index and height-adjusted FFMI from height, weight and body fat — the muscularity number BMI cannot give you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fitbodymetric.com/ffmi-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FFMI Calculator — Fat-Free Mass Index &amp;amp; Adjusted FFMI">
+<meta name="twitter:description" content="Your fat-free mass index and height-adjusted FFMI from height, weight and body fat — the muscularity number BMI cannot give you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "FitBodyMetric FFMI Calculator", "url": "https://fitbodymetric.com/ffmi-calculator", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free FFMI calculator: enter height, weight and body fat percentage for your fat-free mass index, adjusted FFMI, fat-free mass and how your muscularity compares."}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good FFMI for a man?", "acceptedAnswer": {"@type": "Answer", "text": "An adjusted FFMI of 20–22 is above average and visibly muscular; 22–23 is excellent, and 23–25 is superior, near the top of what drug-free athletes achieve. The average untrained man sits around 18–20."}}, {"@type": "Question", "name": "What is the maximum natural FFMI?", "acceptedAnswer": {"@type": "Answer", "text": "About 25 adjusted for men, based on Kouri et al.'s athlete data. It is a statistical ceiling, not a hard biological limit — genetics and body-fat measurement error mean individuals can sit slightly above it naturally."}}, {"@type": "Question", "name": "How is FFMI different from BMI?", "acceptedAnswer": {"@type": "Answer", "text": "BMI uses total weight and cannot separate muscle from fat; FFMI uses only fat-free mass, so it measures muscularity. A bodybuilder can be \"obese\" by BMI with an elite FFMI and low body fat."}}, {"@type": "Question", "name": "Why is FFMI adjusted for height?", "acceptedAnswer": {"@type": "Answer", "text": "Taller people carry more lean mass per unit of height, so raw FFMI flatters them. The adjustment normalises everyone to 1.80 m using the 6.1 coefficient from the original research, making comparisons fairer."}}, {"@type": "Question", "name": "What body fat percentage should I enter?", "acceptedAnswer": {"@type": "Answer", "text": "Your best honest estimate — from the Navy tape method, calipers or a DEXA scan. FFMI is very sensitive to this input, so an optimistic body fat guess produces an inflated FFMI."}}, {"@type": "Question", "name": "Can women use the FFMI calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — switch the sex toggle and the category bands adjust. Women's adjusted FFMI typically runs about four points below men's at the same training level, reflecting differences in muscle mass and essential fat."}}, {"@type": "Question", "name": "How fast can FFMI increase?", "acceptedAnswer": {"@type": "Answer", "text": "Beginners can gain a point or more in their first year of serious training. Intermediate natural lifters should expect a few tenths per year, and advanced lifters less — which is why quarterly, not weekly, tracking makes sense."}}, {"@type": "Question", "name": "Does a high FFMI mean I am healthy?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. FFMI measures muscularity, not cardiovascular fitness, visceral fat or metabolic health. Read it alongside waist size, body fat percentage and general fitness markers."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fitbodymetric.com/"}, {"@type": "ListItem", "position": 2, "name": "Body calculators", "item": "https://fitbodymetric.com/#body"}, {"@type": "ListItem", "position": 3, "name": "FFMI Calculator", "item": "https://fitbodymetric.com/ffmi-calculator"}]}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/">FitBody<b>Metric</b></a>
+    <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="siteNav" aria-label="Menu">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Calculators">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Body <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/bmi-calculator">BMI Calculator<span>Body mass index &amp; weight category</span></a>
+        <a href="/body-fat-calculator">Body Fat Calculator<span>Navy tape method, no equipment</span></a>
+        <a href="/lean-body-mass-calculator">Lean Body Mass Calculator<span>Everything you weigh that isn't fat</span></a>
+        <a href="/ideal-weight-calculator">Ideal Weight Calculator<span>Four formulas, honestly compared</span></a>
+        <a href="/waist-ratio-calculator" aria-current="page">Waist Ratio Calculator<span>Waist-to-hip &amp; waist-to-height</span></a>
+        <a href="/ffmi-calculator" aria-current="page">FFMI Calculator<span>Fat-free mass index &amp; muscularity</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Calories <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/tdee-calculator">TDEE Calculator<span>Total daily energy expenditure</span></a>
+        <a href="/bmr-calculator">BMR Calculator<span>Your resting metabolic rate</span></a>
+        <a href="/maintenance-calorie-calculator">Maintenance Calories<span>Calories to stay the same weight</span></a>
+        <a href="/calorie-deficit-calculator">Calorie Deficit Calculator<span>Daily target &amp; goal date</span></a>
+        <a href="/calorie-surplus-calculator">Calorie Surplus Calculator<span>Eat to gain, with a goal date</span></a>
+        <a href="/reverse-dieting-calculator">Reverse Dieting Calculator<span>Ramp calories back to maintenance</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Activity <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/calories-burned-walking">Calories Burned Walking<span>By weight, pace &amp; time</span></a>
+        <a href="/calories-burned-running">Calories Burned Running<span>Per mile and per session</span></a>
+        <a href="/calories-burned-cycling">Calories Burned Cycling<span>Road or stationary riding</span></a>
+        <a href="/steps-to-calories">Steps to Calories<span>Convert your daily step count</span></a>
+        <a href="/running-pace-calculator">Running Pace Calculator<span>Pace, splits &amp; race projections</span></a>
+        <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator<span>Your five training zones in bpm</span></a>
+        <a href="/calories-burned-swimming">Calories Burned Swimming<span>By stroke, weight &amp; time</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Nutrition <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/macro-calculator">Macro Calculator<span>Protein, carbs &amp; fat in grams</span></a>
+        <a href="/protein-calculator">Protein Calculator<span>Daily grams by goal</span></a>
+        <a href="/water-intake-calculator">Water Intake Calculator<span>Daily hydration target</span></a>
+        <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator<span>Eating window &amp; fasting schedule</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false">Strength <span class="car">&#9660;</span></button>
+        <div class="mega">
+        <a href="/one-rep-max-calculator">One Rep Max Calculator<span>Estimate your max from any set</span></a>
+        <a href="/plate-calculator">Plate Calculator<span>Plates per side for any barbell weight</span></a>
+        </div>
+      </div>
+      <a class="nav-all" href="/">All calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="tool-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#body">Body calculators</a> &rsaquo; <span>FFMI Calculator</span></nav>
+  <h1>FFMI Calculator</h1>
+    <p class="sub">How much muscle you actually carry for your height — fat-free mass index, with the height adjustment researchers use, from height, weight and body fat percentage.</p>
+    <p class="reviewed">Kouri et al. FFMI research <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
+  </div>
+
+  <div class="calc">
+    <div class="calc-grid">
+      <div class="calc-inputs">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" id="uUS" aria-pressed="true">US units</button>
+          <button type="button" id="uM" aria-pressed="false">Metric</button>
+        </div>
+        <div class="seg" role="group" aria-label="Sex">
+          <button type="button" id="sM" aria-pressed="true">Male</button>
+          <button type="button" id="sF" aria-pressed="false">Female</button>
+        </div>
+        <div id="usFields">
+          <div class="field">
+            <label for="hft">Height</label>
+            <div class="duo">
+              <input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="Height feet">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" value="10" aria-label="Height inches">
+            </div>
+            <p class="hint">feet / inches</p>
+          </div>
+          <div class="field">
+            <label for="wlb">Weight (lb)</label>
+            <input id="wlb" type="number" inputmode="decimal" min="70" max="700" value="180">
+          </div>
+        </div>
+        <div id="mFields" hidden>
+          <div class="field">
+            <label for="hcm">Height (cm)</label>
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="230" value="178">
+          </div>
+          <div class="field">
+            <label for="wkg">Weight (kg)</label>
+            <input id="wkg" type="number" inputmode="decimal" min="30" max="320" value="81.6">
+          </div>
+        </div>
+        <div class="field">
+          <label for="bf">Body fat (%)</label>
+          <input id="bf" type="number" inputmode="decimal" min="2" max="60" value="15">
+          <p class="hint">Estimate it with our body fat calculator if unsure</p>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <p class="r-label">Your FFMI</p>
+        <p class="r-num" id="rNum">—</p>
+        <p class="r-note" id="rWarn" role="alert" hidden></p>
+        <p class="r-cat" id="rCat"></p>
+        <div class="r-rows">
+          <div class="r-row"><span>Fat-free mass</span><b id="rFfm">—</b></div>
+          <div class="r-row"><span>Adjusted FFMI (to 1.80 m)</span><b id="rAdj">—</b></div>
+          <div class="r-row"><span>Fat mass</span><b id="rFat">—</b></div>
+        </div>
+        <p class="r-note" id="rNote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<article class="content">
+  <h2>What is FFMI (fat-free mass index)?</h2>
+  <p>Fat-free mass index (FFMI) measures how much lean tissue — muscle, bone, organs and water — you carry relative to your height. Where <a href="/bmi-calculator">BMI</a> divides total weight by height squared and cannot tell muscle from fat, FFMI divides only your <strong>fat-free mass</strong> by height squared, so it describes muscularity rather than size. It was developed by Kouri and colleagues in a 1995 study of athletes, originally to examine the upper limits of muscle mass in drug-free lifters, and it has since become the standard way to compare muscularity between people of different heights and to track whether a training block is actually adding lean tissue.</p>
+  <p>FFMI answers a question the scale cannot: when your weight rises during a bulk or falls during a cut, is the change muscle or fat? Paired with a <a href="/body-fat-calculator">body fat percentage estimate</a> and your <a href="/lean-body-mass-calculator">lean body mass</a>, it turns vague progress into a number you can trend over months.</p>
+
+  <h2>How FFMI is calculated</h2>
+  <p>First find fat-free mass by removing fat from total weight, then scale it to height. Because taller people naturally carry more lean mass per unit of height, researchers also use an <strong>adjusted FFMI</strong> normalised to a height of 1.80 m, which is the fairer figure for comparing two different people:</p>
+  <div class="formula">Fat-free mass (kg) = weight (kg) &times; (1 &minus; body fat % &divide; 100)<br>FFMI = fat-free mass (kg) &divide; height (m)&sup2;<br>Adjusted FFMI = FFMI + 6.1 &times; (1.80 &minus; height in m)</div>
+  <p>Worked example with the default values: a man of 5&prime;10&Prime; (1.78 m) weighing 180 lb (81.6 kg) at 15% body fat has a fat-free mass of 81.6 &times; 0.85 = 69.4 kg. His FFMI is 69.4 &divide; (1.778 &times; 1.778) = <strong>22.0</strong>, and adjusted to 1.80 m it is 22.0 + 6.1 &times; 0.022 = <strong>22.1</strong> — the &ldquo;excellent&rdquo; band in the table below, typical of a trained natural lifter who is fairly lean.</p>
+
+  <h2>FFMI categories: what is a good score?</h2>
+  <p>The bands below are the commonly used guide ranges for adjusted FFMI. They are descriptive, not medical thresholds: FFMI says nothing about health risk the way waist size or blood pressure does.</p>
+  <table class="tbl">
+    <thead><tr><th>Category</th><th>Men (adjusted FFMI)</th><th>Women (adjusted FFMI)</th></tr></thead>
+    <tbody>
+      <tr><td>Below average</td><td>Under 18</td><td>Under 14</td></tr>
+      <tr><td>Average</td><td>18 &ndash; 20</td><td>14 &ndash; 16</td></tr>
+      <tr><td>Above average</td><td>20 &ndash; 22</td><td>16 &ndash; 18</td></tr>
+      <tr><td>Excellent</td><td>22 &ndash; 23</td><td>18 &ndash; 19</td></tr>
+      <tr><td>Superior</td><td>23 &ndash; 25</td><td>19 &ndash; 21</td></tr>
+      <tr><td>Exceptional</td><td>Above 25</td><td>Above 21</td></tr>
+    </tbody>
+  </table>
+  <p>In Kouri&rsquo;s original sample, drug-free athletes clustered below an adjusted FFMI of about 25, while steroid users exceeded it — which is why 25 is often quoted as an approximate natural ceiling for men. Treat it as a soft statistical boundary, not a verdict on any individual: exceptional genetics, measurement error in body fat, and very lean contest condition can all push a natural lifter slightly past it.</p>
+
+  <h2>FFMI by sex, age and training level</h2>
+  <p>Women&rsquo;s FFMI bands sit about four points below men&rsquo;s, reflecting lower average muscle mass and higher essential body fat; the female ranges are less firmly standardised than the male ones, so use them as orientation rather than a grade. Age matters too: untrained adults lose lean mass gradually from their thirties onward, so holding an FFMI steady into your fifties and sixties already represents successful resistance training. Beginners typically gain FFMI fastest in their first year of lifting, when muscle comes easily; after that, gains of a few tenths of a point per year are realistic for intermediate and advanced natural lifters. Our <a href="/guides/bmi-vs-body-fat">BMI vs body fat guide</a> explains why composition numbers like FFMI outperform weight alone for judging these changes.</p>
+
+  <h2>Accuracy and limitations</h2>
+  <p>FFMI inherits every error in your body fat input. Underestimate body fat by three percentage points — easy with a bathroom scale or an optimistic mirror — and FFMI inflates by roughly 0.7, enough to jump a category. The Navy tape method, calipers in practiced hands, or a DEXA scan all beat guessing; whatever method you choose, use the same one each time so the trend stays honest. FFMI also cannot distinguish contractile muscle from water, glycogen and organ mass, so creatine loading or a high-carb week can nudge it upward without any new muscle. Finally, a high FFMI is not automatically healthy: it says nothing about visceral fat, fitness or blood markers, which is why it belongs alongside the <a href="/waist-ratio-calculator">waist ratio</a> and <a href="/heart-rate-zone-calculator">cardio fitness</a> picture, not instead of them.</p>
+
+  <h2>From your FFMI result to a plan</h2>
+  <p>To raise FFMI you need the two levers that build lean mass: progressive resistance training and enough food and protein to support it. Set intake from your <a href="/tdee-calculator">TDEE</a> with a small <a href="/calorie-surplus-calculator">calorie surplus</a> if you are lean, or eat at maintenance and recompose if you are newer to training. Target roughly 1.6&ndash;2.2 g of protein per kilogram of body weight — the <a href="/protein-calculator">protein calculator</a> and our guide on <a href="/guides/how-much-protein-per-day">daily protein</a> give exact figures — and track FFMI every two to three months rather than weekly. If you are cutting, the goal flips: hold FFMI steady while body fat falls, using a modest <a href="/calorie-deficit-calculator">deficit</a> and keeping training loads up. Losing weight while FFMI holds is a successful cut; losing both is a diet to fix.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a good FFMI for a man?</summary><div class="a"><p>An adjusted FFMI of 20&ndash;22 is above average and visibly muscular; 22&ndash;23 is excellent, and 23&ndash;25 is superior, near the top of what drug-free athletes achieve. The average untrained man sits around 18&ndash;20.</p></div></details>
+    <details><summary>What is the maximum natural FFMI?</summary><div class="a"><p>About 25 adjusted for men, based on Kouri et al.&rsquo;s athlete data. It is a statistical ceiling, not a hard biological limit — genetics and body-fat measurement error mean individuals can sit slightly above it naturally.</p></div></details>
+    <details><summary>How is FFMI different from BMI?</summary><div class="a"><p><a href="/bmi-calculator">BMI</a> uses total weight and cannot separate muscle from fat; FFMI uses only fat-free mass, so it measures muscularity. A bodybuilder can be &ldquo;obese&rdquo; by BMI with an elite FFMI and low body fat.</p></div></details>
+    <details><summary>Why is FFMI adjusted for height?</summary><div class="a"><p>Taller people carry more lean mass per unit of height, so raw FFMI flatters them. The adjustment normalises everyone to 1.80 m using the 6.1 coefficient from the original research, making comparisons fairer.</p></div></details>
+    <details><summary>What body fat percentage should I enter?</summary><div class="a"><p>Your best honest estimate — from the <a href="/body-fat-calculator">Navy tape method</a>, calipers or a DEXA scan. FFMI is very sensitive to this input, so an optimistic body fat guess produces an inflated FFMI.</p></div></details>
+    <details><summary>Can women use the FFMI calculator?</summary><div class="a"><p>Yes — switch the sex toggle and the category bands adjust. Women&rsquo;s adjusted FFMI typically runs about four points below men&rsquo;s at the same training level, reflecting differences in muscle mass and essential fat.</p></div></details>
+    <details><summary>How fast can FFMI increase?</summary><div class="a"><p>Beginners can gain a point or more in their first year of serious training. Intermediate natural lifters should expect a few tenths per year, and advanced lifters less — which is why quarterly, not weekly, tracking makes sense.</p></div></details>
+    <details><summary>Does a high FFMI mean I am healthy?</summary><div class="a"><p>Not by itself. FFMI measures muscularity, not cardiovascular fitness, visceral fat or metabolic health. Read it alongside waist size, body fat percentage and general fitness markers.</p></div></details>
+  </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/7496846/" rel="noopener" target="_blank">Kouri et al. (1995) — Fat-free mass index in users and nonusers of anabolic-androgenic steroids, Clinical Journal of Sport Medicine</a></li>
+    <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK537102/" rel="noopener" target="_blank">StatPearls (NCBI) — Body Composition</a></li>
+    <li><a href="https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html" rel="noopener" target="_blank">CDC — Adult BMI Categories</a></li>
+  </ul>
+
+  <section class="related">
+    <h2>Next steps</h2>
+    <div class="rel-grid">
+      <a class="rel-card" href="/body-fat-calculator"><b>Body Fat Calculator</b><span>The input FFMI depends on most</span></a>
+      <a class="rel-card" href="/lean-body-mass-calculator"><b>Lean Body Mass Calculator</b><span>Everything you weigh that is not fat</span></a>
+      <a class="rel-card" href="/protein-calculator"><b>Protein Calculator</b><span>Daily protein to build lean mass</span></a>
+      <a class="rel-card" href="/one-rep-max-calculator"><b>One Rep Max Calculator</b><span>Turn reps into a strength estimate</span></a>
+    </div>
+  </section>
+</article>
+
+<p class="disclaim"><strong>Not medical advice.</strong> Results here are estimates for general information — talk to a healthcare provider before making decisions about your health, diet or training.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div>
+      <h4>FitBodyMetric</h4>
+      <p>Fast, free body metrics calculators built on published, peer-reviewed formulas. No signup, no spam &mdash; just your numbers.</p>
+    </div>
+    <div>
+      <h4>Body</h4>
+      <a href="/bmi-calculator">BMI Calculator</a>
+      <a href="/body-fat-calculator">Body Fat Calculator</a>
+      <a href="/lean-body-mass-calculator">Lean Body Mass Calculator</a>
+      <a href="/ideal-weight-calculator">Ideal Weight Calculator</a>
+      <a href="/waist-ratio-calculator">Waist Ratio Calculator</a>
+      <a href="/ffmi-calculator">FFMI Calculator</a>
+    </div>
+    <div>
+      <h4>Calories</h4>
+      <a href="/tdee-calculator">TDEE Calculator</a>
+      <a href="/bmr-calculator">BMR Calculator</a>
+      <a href="/maintenance-calorie-calculator">Maintenance Calories</a>
+      <a href="/calorie-deficit-calculator">Calorie Deficit Calculator</a>
+      <a href="/calorie-surplus-calculator">Calorie Surplus Calculator</a>
+      <a href="/reverse-dieting-calculator">Reverse Dieting Calculator</a>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <a href="/calories-burned-walking">Calories Burned Walking</a>
+      <a href="/calories-burned-running">Calories Burned Running</a>
+      <a href="/calories-burned-cycling">Calories Burned Cycling</a>
+      <a href="/steps-to-calories">Steps to Calories</a>
+      <a href="/running-pace-calculator">Running Pace Calculator</a>
+      <a href="/heart-rate-zone-calculator">Heart Rate Zone Calculator</a>
+      <a href="/calories-burned-swimming">Calories Burned Swimming</a>
+    </div>
+    <div>
+      <h4>Nutrition</h4>
+      <a href="/macro-calculator">Macro Calculator</a>
+      <a href="/protein-calculator">Protein Calculator</a>
+      <a href="/water-intake-calculator">Water Intake Calculator</a>
+      <a href="/intermittent-fasting-calculator">Intermittent Fasting Calculator</a>
+    </div>
+    <div>
+      <h4>Strength</h4>
+      <a href="/one-rep-max-calculator">One Rep Max Calculator</a>
+      <a href="/plate-calculator">Plate Calculator</a>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <a href="/about">About</a>
+      <a href="/methodology">How we calculate</a>
+      <a href="/contact">Contact</a>
+      <a href="/medical-disclaimer">Medical disclaimer</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 FitBodyMetric. Educational use only &mdash; not a substitute for professional medical advice.</div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var us=true, male=true;
+  function convertUnits(toUs){
+    function val(id){var e=$(id);return e&&e.value!==""?+e.value:null}
+    function set(id,v){var e=$(id);if(e&&v!==null&&isFinite(v))e.value=v}
+    if(toUs){
+      var cm=val('hcm');
+      if(cm!==null){var tot=Math.round(cm/2.54),ft=Math.floor(tot/12);set('hft',ft);set('hin',tot-ft*12);}
+      var kg=val('wkg'); if(kg!==null)set('wlb',Math.round(kg*2.20462));
+    }else{
+      var ft2=val('hft'),in2=val('hin');
+      if(ft2!==null||in2!==null)set('hcm',Math.round(((ft2||0)*12+(in2||0))*2.54));
+      var lb=val('wlb'); if(lb!==null)set('wkg',Math.round(lb/2.20462*10)/10);
+    }
+  }
+  function warn(){var w=$('rWarn');if(w){w.textContent="Check your inputs \u2014 enter values in a realistic range to see your result.";w.hidden=false;}}
+  function seg(a,b,fn){$(a).onclick=function(){fn(true);$(a).setAttribute('aria-pressed',true);$(b).setAttribute('aria-pressed',false);calc()};$(b).onclick=function(){fn(false);$(b).setAttribute('aria-pressed',true);$(a).setAttribute('aria-pressed',false);calc()};}
+  function category(adj){
+    if(male){
+      if(adj<18)return "Below average";
+      if(adj<20)return "Average";
+      if(adj<22)return "Above average";
+      if(adj<23)return "Excellent";
+      if(adj<=25)return "Superior";
+      return "Exceptional";
+    }
+    if(adj<14)return "Below average";
+    if(adj<16)return "Average";
+    if(adj<18)return "Above average";
+    if(adj<19)return "Excellent";
+    if(adj<=21)return "Superior";
+    return "Exceptional";
+  }
+  function calc(){
+    var _w=$('rWarn');if(_w){_w.hidden=true;_w.textContent="";}
+    var hM, kg;
+    if(us){hM=((+$('hft').value||0)*12+(+$('hin').value||0))*0.0254;kg=(+$('wlb').value||0)/2.20462;}
+    else{hM=(+$('hcm').value||0)/100;kg=+$('wkg').value||0;}
+    var bf=+$('bf').value;
+    if(hM<1.2||hM>2.3||kg<30||kg>320||!(bf>=2&&bf<=60)){warn();$('rNum').textContent="\u2014";$('rCat').innerHTML="";['rFfm','rAdj','rFat'].forEach(function(i){$(i).textContent="\u2014"});$('rNote').textContent="";return;}
+    var ffm=kg*(1-bf/100), fat=kg-ffm;
+    var ffmi=ffm/(hM*hM);
+    var adj=ffmi+6.1*(1.8-hM);
+    var cat=category(adj);
+    $('rNum').textContent=ffmi.toFixed(1);
+    $('rCat').innerHTML='<span class="pill" style="background:var(--go)">'+cat+' muscularity</span>';
+    $('rFfm').textContent=us?(ffm*2.20462).toFixed(1)+" lb ("+ffm.toFixed(1)+" kg)":ffm.toFixed(1)+" kg";
+    $('rAdj').textContent=adj.toFixed(1);
+    $('rFat').textContent=us?(fat*2.20462).toFixed(1)+" lb ("+fat.toFixed(1)+" kg)":fat.toFixed(1)+" kg";
+    $('rNote').textContent=adj>25&&male?"Above 25 is beyond what Kouri et al. observed in drug-free athletes \u2014 usually a body-fat underestimate. Recheck your body fat input.":"FFMI is only as accurate as your body fat estimate. A 3-point body fat error moves FFMI by roughly 0.7.";
+  }
+  seg('uUS','uM',function(v){if(v!==us)convertUnits(v);us=v;$('usFields').hidden=!v;$('mFields').hidden=v});
+  seg('sM','sF',function(v){male=v});
+  ['hft','hin','wlb','hcm','wkg','bf'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
