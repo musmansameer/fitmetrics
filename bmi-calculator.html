@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BMI Calculator — Check Your Body Mass Index (US Units) | FitBodyMetric</title>
-<meta name="description" content="Free BMI calculator for adults. Enter your height and weight in US or metric units to get your body mass index, weight category, and healthy weight range instantly.">
+<title>BMI Calculator — Body Mass Index, Categories &amp; Healthy Weight Range | FitBodyMetric</title>
+<meta name="description" content="Free BMI calculator for adults: enter height and weight (US or metric) for your body mass index, WHO weight category, healthy weight range, and what your result means.">
 <link rel="canonical" href="https://fitbodymetric.com/bmi-calculator">
-<meta property="og:title" content="BMI Calculator — Check Your Body Mass Index">
+<meta property="og:title" content="BMI Calculator — Body Mass Index, Categories &amp; Healthy Weight Range">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BMI Calculator — Body Mass Index, Categories &amp; Healthy Weight Range">
+<meta name="twitter:description" content="Instant BMI, WHO weight category and healthy weight range for adults. US and metric units, no signup.">
 <meta property="og:description" content="Instant BMI, weight category, and your healthy weight range. No signup, results as you type.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fitbodymetric.com/bmi-calculator">
@@ -15,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"FitBodyMetric BMI Calculator","url":"https://fitbodymetric.com/bmi-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free body mass index calculator for adults with US and metric units, weight categories, and healthy weight range."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"FitBodyMetric BMI Calculator","url":"https://fitbodymetric.com/bmi-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free body mass index (BMI) calculator for adults: height and weight in US or metric units, WHO weight categories, healthy weight range, formula and interpretation.","featureList":["BMI from height and weight","US and metric unit conversion","WHO adult weight categories","Healthy weight range for your height"],"about":{"@type":"Thing","name":"Body mass index","sameAs":"https://en.wikipedia.org/wiki/Body_mass_index"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -23,8 +26,11 @@
 {"@type":"Question","name":"How do I calculate BMI with pounds and inches?","acceptedAnswer":{"@type":"Answer","text":"Multiply your weight in pounds by 703, then divide by your height in inches squared. For example, at 160 lb and 68 inches: 160 × 703 ÷ (68 × 68) = 24.3."}},
 {"@type":"Question","name":"Is BMI accurate for muscular people?","acceptedAnswer":{"@type":"Answer","text":"BMI does not distinguish muscle from fat, so very muscular people can be classified as overweight while carrying little body fat. Pairing BMI with a body fat percentage estimate gives a more complete picture."}},
 {"@type":"Question","name":"Does BMI differ for men and women?","acceptedAnswer":{"@type":"Answer","text":"The adult BMI formula and categories are the same for men and women. However, women naturally carry more body fat than men at the same BMI, which is one of the known limitations of the index."}},
-{"@type":"Question","name":"What BMI is considered obese?","acceptedAnswer":{"@type":"Answer","text":"A BMI of 30 or higher is classified as obesity. It is further divided into Class 1 (30 to 34.9), Class 2 (35 to 39.9), and Class 3 (40 and above), sometimes called severe obesity."}}
+{"@type":"Question","name":"What BMI is considered obese?","acceptedAnswer":{"@type":"Answer","text":"A BMI of 30 or higher is classified as obesity. It is further divided into Class 1 (30 to 34.9), Class 2 (35 to 39.9), and Class 3 (40 and above), sometimes called severe obesity."}},{"@type":"Question","name":"What is a good BMI by age?","acceptedAnswer":{"@type":"Answer","text":"The adult categories do not change with age: 18.5 to 24.9 is the healthy range from age 20 onward. In practice, older adults often carry less muscle at the same BMI, so waist size and strength matter more with age. Our healthy BMI by age guide covers the detail."}},{"@type":"Question","name":"Can BMI be used for children and teenagers?","acceptedAnswer":{"@type":"Answer","text":"Not with adult cut-offs. For ages 2 to 19, BMI is plotted as a percentile for age and sex on CDC growth charts. This calculator is designed for adults 20 and older."}},{"@type":"Question","name":"How much weight do I need to lose to reach a healthy BMI?","acceptedAnswer":{"@type":"Answer","text":"The calculator shows the healthy weight range for your height; the gap between your current weight and the top of that range (BMI 24.9) is the minimum to reach the healthy category. A calorie deficit of about 500 kcal per day typically loses roughly 0.45 kg (1 lb) per week."}}
 ]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fitbodymetric.com/"},{"@type":"ListItem","position":2,"name":"Body calculators","item":"https://fitbodymetric.com/#body"},{"@type":"ListItem","position":3,"name":"BMI Calculator","item":"https://fitbodymetric.com/bmi-calculator"}]}
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4169540541913064" crossorigin="anonymous"></script>
 </head>
@@ -87,9 +93,10 @@
 <main>
 <div class="wrap">
   <div class="tool-hero">
-    <h1>BMI Calculator</h1>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#body">Body calculators</a> &rsaquo; <span>BMI Calculator</span></nav>
+  <h1>BMI Calculator</h1>
     <p class="sub">Enter your height and weight to get your body mass index, your weight category, and the healthy weight range for your height — instantly, as you type.</p>
-    <p class="reviewed">Formulas per CDC &amp; WHO adult standards <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated August 2026</p>
+    <p class="reviewed">Formulas per CDC &amp; WHO adult standards <span class="dot"></span> Reviewed by Roseby Dolaza, Certified Nutrition Coach <span class="dot"></span> Updated December 2026</p>
   </div>
 
   <div class="calc">
@@ -154,57 +161,72 @@
 </div>
 
 <article class="content">
-  <h2>What is BMI?</h2>
-  <p>Body mass index (BMI) is a screening number that relates your weight to your height. Health agencies including the CDC and WHO use it as a quick, population-level way to sort adults into weight categories that correlate with health risk. It takes ten seconds to calculate and requires nothing but a scale and a tape measure — which is exactly why it remains the most widely used body metric in the world, despite its well-known limitations.</p>
-  <p>BMI is not a diagnosis. It cannot see how much of your weight is muscle, where your body stores fat, or how fit you are. Treat it as a first data point, and pair it with a <a href="/body-fat-calculator">body fat percentage estimate</a> and a waist measurement for a much more complete picture.</p>
+  <h2>What is BMI (body mass index)?</h2>
+  <p>Body mass index (BMI) is a screening number that relates your weight to your height. Health agencies including the <strong>CDC</strong> and the <strong>World Health Organization (WHO)</strong> use it as a quick, population-level way to sort adults into weight categories — underweight, healthy weight, overweight and obesity — that correlate with risks such as type 2 diabetes, cardiovascular disease and high blood pressure. It takes ten seconds to calculate and requires nothing but a scale and a tape measure, which is exactly why it remains the most widely used body metric in the world, despite its well-known limitations.</p>
+  <p>BMI is not a diagnosis and it does not measure body fat directly. It cannot see how much of your weight is muscle, where your body stores fat, or how fit you are. Treat it as a first data point, then pair it with a <a href="/body-fat-calculator">body fat percentage estimate</a> and a <a href="/waist-ratio-calculator">waist measurement</a> for a much more complete picture — our <a href="/guides/bmi-vs-body-fat">BMI vs body fat guide</a> explains when each number is more accurate.</p>
 
-  <h2>How BMI is calculated</h2>
-  <p>The formula divides weight by height squared. In metric units it is weight in kilograms divided by height in meters squared. For US units, a conversion factor of 703 is applied:</p>
-  <div class="formula">BMI = 703 × weight (lb) ÷ height (in)²<br>BMI = weight (kg) ÷ height (m)²</div>
-  <p>Example: a 5'8" adult weighing 160 lb is 68 inches tall. 160 × 703 ÷ (68 × 68) = <strong>24.3</strong>, which lands at the top of the healthy range.</p>
+  <h2>How BMI is calculated: the formula</h2>
+  <p>The BMI formula divides weight by height squared. In metric units it is kilograms divided by metres squared; in US units a conversion factor of 703 is applied to pounds and inches:</p>
+  <div class="formula">BMI = weight (kg) &divide; height (m)&sup2;<br>BMI = 703 &times; weight (lb) &divide; height (in)&sup2;</div>
+  <p>Worked example: a 5&prime;8&Prime; adult weighing 160 lb is 68 inches tall, so 160 &times; 703 &divide; (68 &times; 68) = <strong>24.3</strong> — the top of the healthy range. The same person in metric units is 72.6 kg at 1.73 m: 72.6 &divide; (1.73 &times; 1.73) = 24.3. The calculator above does this instantly and converts between US and metric units as you toggle, and it also shows the <strong>healthy weight range for your height</strong> (the weights that produce a BMI of 18.5 to 24.9). For a full height-by-height table, see our <a href="/guides/ideal-weight-chart">ideal weight chart</a> or the <a href="/ideal-weight-calculator">ideal weight calculator</a>.</p>
 
-  <h2>BMI categories for adults</h2>
-  <p>These categories apply to adults 20 and older, and are the same for men and women:</p>
+  <h2>BMI categories for adults (WHO classification)</h2>
+  <p>These adult BMI categories apply from age 20 and are the same for men and women:</p>
   <table class="tbl">
-    <thead><tr><th>BMI</th><th>Category</th></tr></thead>
+    <thead><tr><th>BMI range</th><th>Weight category</th><th>What it generally signals</th></tr></thead>
     <tbody>
-      <tr><td><span class="zone" style="background:var(--under)"></span>Below 18.5</td><td>Underweight</td></tr>
-      <tr><td><span class="zone" style="background:var(--go)"></span>18.5 – 24.9</td><td>Healthy weight</td></tr>
-      <tr><td><span class="zone" style="background:var(--mid)"></span>25.0 – 29.9</td><td>Overweight</td></tr>
-      <tr><td><span class="zone" style="background:var(--hot)"></span>30.0 – 34.9</td><td>Obesity, Class 1</td></tr>
-      <tr><td><span class="zone" style="background:var(--hot)"></span>35.0 – 39.9</td><td>Obesity, Class 2</td></tr>
-      <tr><td><span class="zone" style="background:var(--hot)"></span>40.0 and above</td><td>Obesity, Class 3</td></tr>
+      <tr><td><span class="zone" style="background:var(--under)"></span>Below 18.5</td><td>Underweight</td><td>Possible undernutrition; worth discussing with a clinician</td></tr>
+      <tr><td><span class="zone" style="background:var(--go)"></span>18.5 – 24.9</td><td>Healthy weight</td><td>Lowest average risk range for most adults</td></tr>
+      <tr><td><span class="zone" style="background:var(--mid)"></span>25.0 – 29.9</td><td>Overweight</td><td>Risk rises, especially with a large waist</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>30.0 – 34.9</td><td>Obesity, Class 1</td><td>Elevated risk of diabetes and heart disease</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>35.0 – 39.9</td><td>Obesity, Class 2</td><td>High risk; medical guidance recommended</td></tr>
+      <tr><td><span class="zone" style="background:var(--hot)"></span>40.0 and above</td><td>Obesity, Class 3</td><td>Severe obesity; specialist support recommended</td></tr>
     </tbody>
   </table>
+  <p>Two important exceptions: for many Asian populations, health risk rises at lower BMI values, and the WHO suggests public-health action points of 23 and 27.5 instead of 25 and 30. And BMI is <strong>not used with adult cut-offs for children and teenagers</strong> — ages 2 to 19 are assessed with BMI-for-age percentiles on CDC growth charts. Pregnancy is another exception: BMI categories do not apply during pregnancy.</p>
+
+  <h2>Healthy BMI by age and sex</h2>
+  <p>The healthy BMI range itself — 18.5 to 24.9 — does not change with age or sex for adults. What changes is what a given BMI is made of. Women naturally carry more body fat than men at the same BMI, and older adults typically carry less muscle mass, so two people with an identical BMI of 24 can have very different body composition and risk. That is why waist circumference and strength become more informative with age. Our <a href="/guides/healthy-bmi-by-age">healthy BMI by age guide</a> includes the full chart by age and height.</p>
 
   <h2>What BMI gets wrong — and how to correct for it</h2>
-  <p>BMI's blind spot is body composition. Muscle is denser than fat, so a 5'10" lifter at 200 lb and a sedentary adult at the same height and weight get the identical BMI of 28.7 — "overweight" — while carrying completely different health risk. The reverse problem also exists: older adults can sit in the "healthy" BMI range while carrying low muscle mass and high body fat.</p>
+  <p>BMI's blind spot is body composition. Muscle is denser than fat, so a 5&prime;10&Prime; lifter at 200 lb and a sedentary adult at the same height and weight get the identical BMI of 28.7 — &ldquo;overweight&rdquo; — while carrying completely different health risk. Athletes and bodybuilders are the classic false positives. The reverse problem also exists: older or inactive adults can sit inside the &ldquo;healthy&rdquo; BMI range while carrying low muscle mass and high body fat, sometimes called normal-weight obesity.</p>
   <p>Three quick corrections make the number far more useful:</p>
   <ul>
-    <li><strong>Add body fat percentage.</strong> The <a href="/body-fat-calculator">Navy tape method</a> takes two minutes and separates muscle from fat mass.</li>
-    <li><strong>Measure your waist.</strong> A waist over 40 inches (men) or 35 inches (women) signals elevated risk regardless of BMI.</li>
+    <li><strong>Add body fat percentage.</strong> The <a href="/body-fat-calculator">Navy tape method</a> takes two minutes and separates fat mass from <a href="/lean-body-mass-calculator">lean body mass</a>.</li>
+    <li><strong>Measure your waist.</strong> A waist over 40 inches (102 cm) for men or 35 inches (88 cm) for women signals elevated cardiometabolic risk regardless of BMI, and a <a href="/guides/how-to-lose-belly-fat">waist-to-height ratio</a> under 0.5 is a simple target for most adults.</li>
     <li><strong>Track the trend, not the snapshot.</strong> BMI moving steadily up or down over months tells you more than any single reading.</li>
   </ul>
 
-  <h2>From BMI to a plan</h2>
-  <p>If your result is outside the healthy range and you want to change it, the sequence is: find your <a href="/tdee-calculator">TDEE (maintenance calories)</a>, set a modest deficit or surplus from that number, and split those calories into <a href="/macro-calculator">protein, carbs, and fat targets</a>. A sustainable rate of change is 0.5–1% of body weight per week — faster than that and you're mostly losing water and muscle, not fat.</p>
+  <h2>From your BMI result to a plan</h2>
+  <p>If your result is outside the healthy range and you want to change it, work from energy balance rather than the BMI number itself. Find your <a href="/tdee-calculator">TDEE (total daily energy expenditure)</a> — see <a href="/guides/tdee-vs-bmr">TDEE vs BMR</a> if the terms are new — then set a modest <a href="/calorie-deficit-calculator">calorie deficit</a> to lose weight or a <a href="/calorie-surplus-calculator">calorie surplus</a> to gain it, and split those calories into <a href="/macro-calculator">protein, carbohydrate and fat targets</a>. A sustainable rate of change is about 0.5–1% of body weight per week; faster than that and you are mostly losing water and muscle, not fat. Our guide on <a href="/guides/how-many-calories-to-lose-weight">how many calories to eat to lose weight</a> walks through the numbers.</p>
+  <p>If your BMI is below 18.5, above 35, or changing quickly without explanation, treat the result as a prompt to talk to a healthcare provider rather than a self-diagnosis.</p>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
     <details><summary>What is a healthy BMI for adults?</summary><div class="a"><p>For adults 20 and older, 18.5 to 24.9 is the healthy weight range. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is classified as obesity.</p></div></details>
     <details><summary>How do I calculate BMI with pounds and inches?</summary><div class="a"><p>Multiply your weight in pounds by 703, then divide by your height in inches squared. At 160 lb and 68 inches: 160 × 703 ÷ 4,624 = 24.3.</p></div></details>
-    <details><summary>Is BMI accurate for muscular people?</summary><div class="a"><p>No — BMI can't tell muscle from fat, so muscular people often read as "overweight" with low body fat. Cross-check with a body fat percentage estimate.</p></div></details>
+    <details><summary>Is BMI accurate for muscular people?</summary><div class="a"><p>No — BMI can't tell muscle from fat, so muscular people often read as &ldquo;overweight&rdquo; with low body fat. Cross-check with a <a href="/body-fat-calculator">body fat percentage estimate</a>.</p></div></details>
     <details><summary>Does BMI differ for men and women?</summary><div class="a"><p>The formula and categories are identical for both. Women naturally carry more body fat at the same BMI, which is one of the index's known limitations.</p></div></details>
     <details><summary>What BMI is considered obese?</summary><div class="a"><p>30 or higher. Class 1 is 30–34.9, Class 2 is 35–39.9, and Class 3 is 40 and above.</p></div></details>
+    <details><summary>What is a good BMI by age?</summary><div class="a"><p>The adult categories do not change with age: 18.5 to 24.9 is the healthy range from age 20 onward. In practice, older adults often carry less muscle at the same BMI, so waist size and strength matter more with age. See our <a href="/guides/healthy-bmi-by-age">healthy BMI by age guide</a>.</p></div></details>
+    <details><summary>Can BMI be used for children and teenagers?</summary><div class="a"><p>Not with adult cut-offs. For ages 2 to 19, BMI is plotted as a percentile for age and sex on CDC growth charts. This calculator is designed for adults 20 and older.</p></div></details>
+    <details><summary>How much weight do I need to lose to reach a healthy BMI?</summary><div class="a"><p>The calculator shows the healthy weight range for your height; the gap between your current weight and the top of that range (BMI 24.9) is the minimum to reach the healthy category. A <a href="/calorie-deficit-calculator">deficit of about 500 kcal per day</a> typically loses roughly 0.45 kg (1 lb) per week.</p></div></details>
   </div>
+
+  <h2>References</h2>
+  <ul>
+    <li><a href="https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html" rel="noopener" target="_blank">CDC — Adult BMI Categories</a></li>
+    <li><a href="https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight" rel="noopener" target="_blank">WHO — Obesity and overweight fact sheet</a></li>
+    <li><a href="https://www.nhlbi.nih.gov/health/educational/lose_wt/BMI/bmicalc.htm" rel="noopener" target="_blank">NHLBI (NIH) — Body Mass Index table and calculator</a></li>
+  </ul>
 
   <section class="related">
     <h2>Next steps</h2>
     <div class="rel-grid">
       <a class="rel-card" href="/tdee-calculator"><b>TDEE Calculator</b><span>Find the calories you burn per day</span></a>
       <a class="rel-card" href="/body-fat-calculator"><b>Body Fat Calculator</b><span>See what BMI can't — your composition</span></a>
-      <a class="rel-card" href="/macro-calculator"><b>Macro Calculator</b><span>Turn calories into protein, carbs &amp; fat</span></a>
-      <a class="rel-card" href="/bmr-calculator"><b>BMR Calculator</b><span>Your resting metabolic rate</span></a>
+      <a class="rel-card" href="/ideal-weight-calculator"><b>Ideal Weight Calculator</b><span>Your healthy weight range by height</span></a>
+      <a class="rel-card" href="/waist-ratio-calculator"><b>Waist Ratio Calculator</b><span>Waist-to-hip and waist-to-height risk</span></a>
     </div>
   </section>
 </article>
